@@ -1,0 +1,34 @@
+{
+ "id": "f30",
+ "set": "fresh",
+ "slot": "S3",
+ "group": "solo",
+ "mood": "irritated",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Tatum",
+ "purpose": "refinance",
+ "property": "townhouse",
+ "timeline": "in the next month or two",
+ "income": "$60,000 to $80,000",
+ "call_time": "2026-12-08 10:40",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-12-10",
+   "2026-12-11"
+  ],
+  "start": "12:00",
+  "end": "13:00",
+  "words": "Thursday, December 10 or Friday, December 11, at lunch between 12 and 1"
+ },
+ "rules": [
+  "You decide this on your own. You are busy right now.",
+  "Ask for a call Thursday, December 10 or Friday, December 11, at lunch between 12 and 1, and accept a time inside that."
+ ]
+}

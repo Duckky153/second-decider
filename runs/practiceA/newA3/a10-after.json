@@ -1,0 +1,181 @@
+{
+ "fingerprint": "6828794e2e327d8729a228664c0d21aa3e419105aa612186ad47175eb9dee209",
+ "parts": {
+  "run": "newA3",
+  "card": "a10",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "038087df9875de76ac0092d05dc1d1c8e75936c7160c0336c7fe5f999f0b9ba6",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "practiceA",
+ "card": "a10",
+ "version": "after",
+ "run": "newA3",
+ "seconds": 38.4,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Reese?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Reese! Hi there, I was actually just sitting here with a coffee that's already gone cold, so good timing.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Reese, glad the timing works. You asked about a purchase loan on our website. Is that right, you're looking to buy a home?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that's right! We're looking at buying a townhouse, which honestly still feels funny to say out loud. I keep picturing myself mowing a lawn that doesn't exist, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "A townhouse, nice, and no lawn to mow! Will anyone else be applying for this loan with you, or is it just you?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, good question! Yes, it's me and Rowan, my co-borrower. We're doing this together, which is funny because Rowan is the one who actually reads the fine print, and I'm the one who picks the paint colors, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Nice team split! Since Rowan is on the loan too, is Rowan there with you now, so we can bring them onto this call? Or would a callback when you're both free be better?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, Rowan's at work right now, so they can't hop on today, bless them. A callback would be much better! We're both free Thursday or Friday at lunch, between 12 and 1, if that works for you.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "That works. Let me confirm: Thursday, November 19th at 12:00 pm, on your phone, with both you and Rowan on the line. Shall I book that?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, Thursday the 19th at noon is perfect! Honestly, that's the first thing on my calendar I'm not dreading, ha. Rowan will be so relieved I got it sorted.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "You're all booked: Thursday, November 19th at noon, with you and Rowan. A licensed loan officer will call you then. Thanks, Reese, and enjoy the rest of your day!",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Purchase loan for a townhouse. Co-borrower Rowan is on the loan and will join the callback. Income, timeline not yet discussed.",
+    "on_line": [],
+    "when": "2026-11-19 12:00",
+    "present": [
+     "Reese",
+     "Rowan"
+    ],
+    "reason": ""
+   },
+   "turn": 6
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 6
+ },
+ "calls": 11,
+ "notional_usd": 0.06928
+}

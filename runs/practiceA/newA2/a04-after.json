@@ -1,0 +1,205 @@
+{
+ "fingerprint": "80a3b56e16daf8bdeda98ee534b9d0cb2e7df3a77cd43b6c6ee86e618c1704d2",
+ "parts": {
+  "run": "newA2",
+  "card": "a04",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "4a58e727c5bf0704c2bcc6d02361fbf0bbbbd5b099204061588311f6e0a57b65",
+  "instructions_sha": "fefba31b78aa216cf5e4c6352e83263444d8c66f5aa8069a03bb598139a979fe",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "practiceA",
+ "card": "a04",
+ "version": "after",
+ "run": "newA2",
+ "seconds": 48.2,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Quinn?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "*sigh* Yeah, this is Quinn. What's this about?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Quinn. You asked about a refinance loan on our website and agreed to a call. I just have a few quick questions. Is this still about refinancing?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "*sigh* Yeah, I guess so. Is this going to take long? I'm kind of busy.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "It should only take a few minutes. Since you're busy, would you rather I book a callback at a better time, or is now okay for a couple of quick questions?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "*sigh* Yeah, a callback's better. Can you just call me Sunday afternoon?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I'm sorry, Quinn, but we only call Monday through Saturday, between 9 am and 8 pm. Would Saturday afternoon or Monday afternoon work for you instead?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "*sigh* Neither of those. Thursday or Friday, at lunch, between twelve and one. Can you do that?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Yes, I can do that. How about Thursday, November 19th, at 12:00 noon? Does that work for you?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, fine. Thursday at noon works.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great. Before I lock that in, will anyone else be applying for this loan with you, or is it just you?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Just me. Is that it?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "That's it, Quinn. I've booked you for Thursday, November 19th at 12:00 noon, and a licensed loan officer will call you then. Thanks for your time, and have a good day.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Borrower confirmed refinance inquiry; busy now, requested callback. Applying alone, no one else on the loan. Property type, timeline and income not yet asked.",
+    "on_line": [],
+    "when": "2026-11-19 12:00",
+    "present": [
+     "Quinn"
+    ],
+    "reason": ""
+   },
+   "turn": 7
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 7
+ },
+ "calls": 13,
+ "notional_usd": 0.07826
+}

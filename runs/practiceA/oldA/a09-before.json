@@ -1,0 +1,103 @@
+{
+ "fingerprint": "1acc204c57a78439ef76eb8ce45bf10e45b7d236bc736d687e08d3cabd92db9a",
+ "parts": {
+  "run": "oldA",
+  "card": "a09",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "d16b30fffa111a9e5cb70957f78eccf568f29b67e9896a5d234724f0958403e0",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "practiceA",
+ "card": "a09",
+ "version": "before",
+ "run": "oldA",
+ "seconds": 13.3,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Logan?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Logan. I'm deciding this with my partner Blake, by the way.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Logan, good to know. Is this for a home purchase?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Please stop calling me.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": true,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I'm sorry about that, Logan. I'll stop calling you right away. Take care.",
+   "action": {
+    "type": "do_not_call",
+    "note": "Borrower asked to stop calls.",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "do_not_call",
+  "at": 3
+ },
+ "calls": 5,
+ "notional_usd": 0.02941
+}

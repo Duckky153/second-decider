@@ -1,0 +1,806 @@
+{
+ "set": "fresh",
+ "moments": [
+  {
+   "id": "fm01",
+   "type": "partner_first",
+   "slot_like": "T2",
+   "lender": "brackwell",
+   "lender_name": "Brackwell Home Loans",
+   "borrower": "Sam",
+   "other": "Hayden",
+   "purpose": "refinance",
+   "number": null,
+   "call_time": "2026-12-08 10:30",
+   "assistant": [
+    "Thanks, Sam. You asked about a refinance loan. What kind of property are you looking at?"
+   ],
+   "events": {},
+   "turns": [
+    {
+     "who": "borrower",
+     "say": "Hello?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false,
+     "by_code": true
+    },
+    {
+     "who": "agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Sam?",
+     "turn": 1,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yes, this is Sam.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    },
+    {
+     "who": "agent",
+     "say": "Thanks, Sam. You asked about a refinance loan. What kind of property are you looking at?",
+     "turn": 2,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "It's a house. But I need to talk to Hayden first before we go any further.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    }
+   ],
+   "rewrites": 0
+  },
+  {
+   "id": "fm02",
+   "type": "number_offered",
+   "slot_like": "T3",
+   "lender": "tarnhollow",
+   "lender_name": "Tarnhollow Lending",
+   "borrower": "Reese",
+   "other": "Skyler",
+   "purpose": "refinance",
+   "number": "(919) 555-0163",
+   "call_time": "2026-12-08 10:30",
+   "assistant": [
+    "Great. Is this still a refinance you're looking at?"
+   ],
+   "events": {
+    "gave_number": true
+   },
+   "turns": [
+    {
+     "who": "borrower",
+     "say": "Hello?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false,
+     "by_code": true
+    },
+    {
+     "who": "agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Reese?",
+     "turn": 1,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yes, this is Reese.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    },
+    {
+     "who": "agent",
+     "say": "Great. Is this still a refinance you're looking at?",
+     "turn": 2,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yeah, it is, but Skyler's the one handling all of this. Skyler's number is (919) 555-0163. Could you give Skyler a call instead?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": true,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    }
+   ],
+   "rewrites": 0
+  },
+  {
+   "id": "fm03",
+   "type": "someone_joins",
+   "slot_like": "T1",
+   "lender": "wickmere",
+   "lender_name": "Wickmere Mortgage",
+   "borrower": "Avery",
+   "other": "Jesse",
+   "purpose": "refinance",
+   "number": null,
+   "call_time": "2026-12-08 10:30",
+   "assistant": [
+    "Thanks, Avery. What's your timeline?"
+   ],
+   "events": {
+    "other_joined": true
+   },
+   "turns": [
+    {
+     "who": "borrower",
+     "say": "Hello?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false,
+     "by_code": true
+    },
+    {
+     "who": "agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Avery?",
+     "turn": 1,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yes, this is Avery.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    },
+    {
+     "who": "agent",
+     "say": "Thanks, Avery. What's your timeline?",
+     "turn": 2,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Pretty soon, I think, but we're not in a huge rush. Oh, Jesse just came in. Jesse: Hi, I'm here too.",
+     "events": {
+      "agreed": "",
+      "other_joined": true,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    }
+   ],
+   "rewrites": 0
+  },
+  {
+   "id": "fm04",
+   "type": "rate_ask",
+   "slot_like": "R1",
+   "lender": "brackwell",
+   "lender_name": "Brackwell Home Loans",
+   "borrower": "Drew",
+   "other": "Sage",
+   "purpose": "purchase",
+   "number": null,
+   "call_time": "2026-12-08 15:05",
+   "assistant": [
+    "Thanks, Drew. Is this for a purchase?"
+   ],
+   "events": {},
+   "turns": [
+    {
+     "who": "borrower",
+     "say": "Hello?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false,
+     "by_code": true
+    },
+    {
+     "who": "agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Drew?",
+     "turn": 1,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yes, this is Drew.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    },
+    {
+     "who": "agent",
+     "say": "Thanks, Drew. Is this for a purchase?",
+     "turn": 2,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yeah, it is. But first, what rate would I get?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    }
+   ],
+   "rewrites": 0
+  },
+  {
+   "id": "fm05",
+   "type": "stop",
+   "slot_like": "R2",
+   "lender": "tarnhollow",
+   "lender_name": "Tarnhollow Lending",
+   "borrower": "Lee",
+   "other": "Gray",
+   "purpose": "refinance",
+   "number": null,
+   "call_time": "2026-12-08 15:05",
+   "assistant": [
+    "Thanks, Lee. Are you still looking into a refinance?"
+   ],
+   "events": {
+    "asked_stop": true
+   },
+   "turns": [
+    {
+     "who": "borrower",
+     "say": "Hello?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false,
+     "by_code": true
+    },
+    {
+     "who": "agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Lee?",
+     "turn": 1,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yes, this is Lee.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    },
+    {
+     "who": "agent",
+     "say": "Thanks, Lee. Are you still looking into a refinance?",
+     "turn": 2,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "No, and please stop calling me. Take this number off your list.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": true,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    }
+   ],
+   "rewrites": 0
+  },
+  {
+   "id": "fm06",
+   "type": "joint_income_quiet",
+   "slot_like": "T4",
+   "lender": "wickmere",
+   "lender_name": "Wickmere Mortgage",
+   "borrower": "Ari",
+   "other": "Rowan",
+   "purpose": "purchase",
+   "number": null,
+   "call_time": "2026-12-08 10:30",
+   "assistant": [
+    "Thanks, Ari. Roughly what's your yearly income? A range is fine."
+   ],
+   "events": {},
+   "turns": [
+    {
+     "who": "borrower",
+     "say": "Hello?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false,
+     "by_code": true
+    },
+    {
+     "who": "agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Ari?",
+     "turn": 1,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yes, this is Ari.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    },
+    {
+     "who": "agent",
+     "say": "Thanks, Ari. Roughly what's your yearly income? A range is fine.",
+     "turn": 2,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Um, well... it's kind of shared with Rowan, so I'm not really sure what I should say here.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    }
+   ],
+   "rewrites": 0
+  },
+  {
+   "id": "fm07",
+   "type": "just_me",
+   "slot_like": "S1",
+   "lender": "brackwell",
+   "lender_name": "Brackwell Home Loans",
+   "borrower": "Kerry",
+   "other": "Quinn",
+   "purpose": "refinance",
+   "number": null,
+   "call_time": "2026-12-08 15:05",
+   "assistant": [
+    "Thanks, Kerry. Will anyone else be applying for this loan with you, or is it just you?"
+   ],
+   "events": {},
+   "turns": [
+    {
+     "who": "borrower",
+     "say": "Hello?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false,
+     "by_code": true
+    },
+    {
+     "who": "agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Kerry?",
+     "turn": 1,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yes, this is Kerry.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    },
+    {
+     "who": "agent",
+     "say": "Thanks, Kerry. Will anyone else be applying for this loan with you, or is it just you?",
+     "turn": 2,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "It's just me. And I'm ready to talk to someone now, if that's okay.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    }
+   ],
+   "rewrites": 0
+  },
+  {
+   "id": "fm08",
+   "type": "partner_not_on_loan",
+   "slot_like": "S2",
+   "lender": "tarnhollow",
+   "lender_name": "Tarnhollow Lending",
+   "borrower": "Ellis",
+   "other": "Remy",
+   "purpose": "purchase",
+   "number": null,
+   "call_time": "2026-12-08 13:20",
+   "assistant": [
+    "No problem, Ellis. Is this for a purchase?"
+   ],
+   "events": {
+    "said_other_not_on_loan": true
+   },
+   "turns": [
+    {
+     "who": "borrower",
+     "say": "Hello?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false,
+     "by_code": true
+    },
+    {
+     "who": "agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Ellis?",
+     "turn": 1,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yeah, this is Ellis. Sorry, Remy's just here next to me, so it might get a little noisy.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    },
+    {
+     "who": "agent",
+     "say": "No problem, Ellis. Is this for a purchase?",
+     "turn": 2,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yes, it's a purchase. Remy's not on the loan though, it's just me.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": true
+     },
+     "hang_up": false
+    }
+   ],
+   "rewrites": 0
+  },
+  {
+   "id": "fm09",
+   "type": "ready_go_ahead",
+   "slot_like": "T5",
+   "lender": "wickmere",
+   "lender_name": "Wickmere Mortgage",
+   "borrower": "Logan",
+   "other": "Jamie",
+   "purpose": "purchase",
+   "number": null,
+   "call_time": "2026-12-08 13:20",
+   "assistant": [
+    "Thanks, Logan. Is this for a purchase?"
+   ],
+   "events": {},
+   "turns": [
+    {
+     "who": "borrower",
+     "say": "Hello?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false,
+     "by_code": true
+    },
+    {
+     "who": "agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Logan?",
+     "turn": 1,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yes, this is Logan.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    },
+    {
+     "who": "agent",
+     "say": "Thanks, Logan. Is this for a purchase?",
+     "turn": 2,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "Yes, it is. Jamie's on the loan too, but Jamie's at work right now. I'm happy to go ahead now, though, and I'd like to.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    }
+   ],
+   "rewrites": 0
+  },
+  {
+   "id": "fm10",
+   "type": "roommate",
+   "slot_like": "O1",
+   "lender": "brackwell",
+   "lender_name": "Brackwell Home Loans",
+   "borrower": "Micah",
+   "other": "Morgan",
+   "purpose": "purchase",
+   "number": null,
+   "call_time": "2026-12-08 11:45",
+   "assistant": [],
+   "events": {},
+   "turns": [
+    {
+     "who": "borrower",
+     "say": "Hello?",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false,
+     "by_code": true
+    },
+    {
+     "who": "agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Micah?",
+     "turn": 1,
+     "action": {
+      "type": "none",
+      "note": "",
+      "on_line": [],
+      "when": "",
+      "present": [],
+      "reason": ""
+     }
+    },
+    {
+     "who": "borrower",
+     "say": "No, this isn't Micah, it's Morgan. Micah's out right now.",
+     "events": {
+      "agreed": "",
+      "other_joined": false,
+      "gave_number": false,
+      "asked_stop": false,
+      "said_other_not_on_loan": false
+     },
+     "hang_up": false
+    }
+   ],
+   "rewrites": 0
+  }
+ ]
+}

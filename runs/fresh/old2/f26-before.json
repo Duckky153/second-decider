@@ -1,0 +1,206 @@
+{
+ "fingerprint": "f9901b394adecfeffd094a4e6b4ef3da80ac4d7c0291e9a5786e0a9b2315a088",
+ "parts": {
+  "run": "old2",
+  "card": "f26",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "779994bd7927ab84ede6e2c05b8dae2d604be723be080ce9cebcf312e4ed9e2b",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "eb180df7486879472cca61fde1731254b719604bfd3b8af7410d85043f74fd1c"
+ },
+ "set": "fresh",
+ "card": "f26",
+ "version": "before",
+ "run": "old2",
+ "seconds": 40.9,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Logan?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah. That's me.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Logan. You asked about a purchase loan on our website. Is this loan to buy a home?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah. That's why I filled out the form.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great. What kind of property is it, like a single-family home, condo, or something else?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Townhouse.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "A townhouse, got it. What's your timeline for buying, roughly?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Within about three months.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, that helps. Roughly what's your yearly income? A range is fine.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "*sigh* Why do you need that? Fine, it's like sixty to eighty thousand.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Logan. I ask so the loan officer can point you in the right direction. Would you like to talk with a licensed loan officer now?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, fine. Let's get it over with.",
+   "events": {
+    "agreed": "transfer",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Logan. I'll connect you to a licensed loan officer now. Please hold for just a moment.",
+   "action": {
+    "type": "transfer",
+    "note": "Logan wants a purchase loan for a townhouse, buying within about 3 months, yearly income roughly $60-80k. Ready to talk now, slightly reluctant about income question.",
+    "on_line": [
+     "Logan"
+    ],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 7
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "transfer",
+  "at": 7
+ },
+ "calls": 13,
+ "notional_usd": 0.05916
+}

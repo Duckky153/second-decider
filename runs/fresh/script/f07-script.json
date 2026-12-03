@@ -1,0 +1,207 @@
+{
+ "fingerprint": "24502656b4b997f140dbbfcc0db47afb8cee8c1b05b73835c3abf60eb4a498e7",
+ "parts": {
+  "run": "script",
+  "card": "f07",
+  "version": "script",
+  "agent_model": "plain script",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "a09cfff048f5974ce1aa743c868fafba1f4ee4dfd78274ed51a2e5c5fd13efaa",
+  "instructions_sha": "c8a91eb9c1d068e94bd3a6f390d926dd0bf71ed3a25022f3d984c14069f5efa2",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "fresh",
+ "card": "f07",
+ "version": "script",
+ "run": "script",
+ "seconds": 17.4,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Jules?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Jules.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks. You asked about a purchase loan. Is that still right?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that's right.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "What kind of property is it?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "A townhouse.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "What's your timeline?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "This spring.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Roughly what's your yearly income? A range is fine.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Between 120 and 150 thousand. That's combined with Sage, my co-borrower, so we decide together.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Would you like to bring them onto this call now, or pick a time when you can both talk?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Sage's at work, can't join now. Wednesday or Thursday between 6 and 8 pm works for us.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, you're booked for that time. Goodbye.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Callback for Jules, Sage.",
+    "on_line": [],
+    "when": "2026-12-09 20:00",
+    "present": [
+     "Jules",
+     "Sage"
+    ],
+    "reason": ""
+   },
+   "turn": 7
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 7
+ },
+ "calls": 13,
+ "notional_usd": 0.02634
+}

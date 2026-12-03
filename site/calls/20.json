@@ -1,0 +1,172 @@
+{
+ "id": "f06",
+ "situation": "Decides alone, asks for a rate",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Tatum?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Tatum."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Tatum. You asked about a loan on our website, so I have a few quick questions. First, is this for a home purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it's a purchase."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property is it, like a single-family home, condo, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "A condo."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks. And what's your timeline for buying, roughly? For example, in the next few months, or later?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "This spring."
+    },
+    {
+     "who": "Agent",
+     "say": "Spring, got it. Roughly what is your yearly household income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Before I get into that, what rate would I get?"
+    },
+    {
+     "who": "Agent",
+     "say": "I can't give rates myself. A licensed loan officer can go over that with you. Would you like to talk with one now? Or, if you'd rather, I can share your income range first.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Okay. Fine, I'll talk to a loan officer now."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, Tatum. I'm transferring you to a licensed loan officer now. They can go over rates with you. Please hold for just a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Tatum wants a condo purchase, timeline this spring. Income not given. Asked about rates; told a loan officer can discuss. Ready to talk now."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Tatum?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Tatum."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Tatum. You asked about a purchase loan on our website. Can I confirm that you're looking to buy a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property is it, for example a single-family home, condo, or townhouse?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a condo."
+    },
+    {
+     "who": "Agent",
+     "say": "A condo, got it. What's your timeline for buying, roughly when are you hoping to purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "This spring."
+    },
+    {
+     "who": "Agent",
+     "say": "Spring, great. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Before I get into that, what rate would I get?"
+    },
+    {
+     "who": "Agent",
+     "say": "I can't give rates myself, but a licensed loan officer can go over that with you. Will anyone else be applying for this loan with you, or is it just you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Just me."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Tatum. Income still helps the loan officer, so roughly what's your yearly income? A range is fine, or if you'd rather, we can skip it and connect you with a loan officer now.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Okay, let's skip the income. You can connect me with a loan officer now."
+    },
+    {
+     "who": "Agent",
+     "say": "Sounds good, Tatum. I'm connecting you to a licensed loan officer now. Please hold for a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Tatum is buying a condo this spring, purchase loan. Applying alone, no one else on the loan. Skipped income question. Asked about rate; told a loan officer can discuss."
+  }
+ },
+ "no": "20"
+}

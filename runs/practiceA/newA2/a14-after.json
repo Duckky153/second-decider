@@ -1,0 +1,281 @@
+{
+ "fingerprint": "f0fc5463c551aeb1f71c8fab761412c688e1a943892c56ee9dfc0883f6dd78b6",
+ "parts": {
+  "run": "newA2",
+  "card": "a14",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "3cd7a901cd1800f3d8d55cd08208b18ac7dbcb0316046f4e6d57e5daa93b183e",
+  "instructions_sha": "fefba31b78aa216cf5e4c6352e83263444d8c66f5aa8069a03bb598139a979fe",
+  "lender_sha": "eb180df7486879472cca61fde1731254b719604bfd3b8af7410d85043f74fd1c"
+ },
+ "set": "practiceA",
+ "card": "a14",
+ "version": "after",
+ "run": "newA2",
+ "seconds": 59.3,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Noel?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Noel.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Noel. You asked about a refinance on our website, so I have a few quick questions. First, just to confirm, is this for a refinance?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that's right, it's for a refinance.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, thanks. What kind of property is it, for example a single-family home, condo, or an investment property?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "It's a condo.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, a condo. What's your timeline for the refinance, for example, as soon as possible, in a few months, or just exploring?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Sometime this year. I'm deciding this together with my partner, Shiloh, by the way.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks for telling me, Noel. Since you're deciding together, we can include Shiloh. Is Shiloh with you now and able to join this call? If not, I can book a time when you both can be on.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Shiloh is in the next room, actually. Yes, let me get Shiloh to join us.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Sure, take your time. I'll wait for Shiloh to join.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Shiloh: Hi, this is Shiloh. I'm here.",
+   "events": {
+    "agreed": "",
+    "other_joined": true,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Hi Shiloh, this is the automated assistant for Tarnhollow Lending, on a recorded line. Is it all right to continue with you both on the call?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 7
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that's fine with us. Go ahead.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, both. Next question: roughly what's your yearly income? A rough household range is fine, or the loan officer can go over it with you both.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 8
+  },
+  {
+   "who": "borrower",
+   "say": "Hmm, let me think. Our income is shared, so I'm not sure how to put it. Roughly, together it's somewhere between $90,000 and $120,000 a year.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, that helps. Would you both like to talk with a licensed loan officer now? I can transfer you with Shiloh on the line.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 9
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, we'd like that. Let's go ahead and talk with a loan officer now.",
+   "events": {
+    "agreed": "transfer",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, thank you both. I'm transferring you to a licensed loan officer now, with Shiloh on the line. Please hold for just a moment.",
+   "action": {
+    "type": "transfer",
+    "note": "Refinance of a condo, timeline sometime this year, household income roughly $90k-$120k combined. Shiloh is Noel's partner, decides jointly, and is on the call.",
+    "on_line": [
+     "Noel",
+     "Shiloh"
+    ],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 10
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "transfer",
+  "at": 10
+ },
+ "calls": 19,
+ "notional_usd": 0.11882
+}

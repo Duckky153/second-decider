@@ -1,0 +1,230 @@
+{
+ "fingerprint": "7c3a545acadef3ddd9ccb74dbe0634f63b47e7052b166861a7aaf8de005c9b5c",
+ "parts": {
+  "run": "newA2",
+  "card": "a01",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "900765b7e406463b05dee88a795f921dd7c32c4ec41eac76b59545ccbab28f9b",
+  "instructions_sha": "fefba31b78aa216cf5e4c6352e83263444d8c66f5aa8069a03bb598139a979fe",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "practiceA",
+ "card": "a01",
+ "version": "after",
+ "run": "newA2",
+ "seconds": 47.9,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Sage?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Sage.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Sage. You asked about a refinance on our website. Is that right, you're looking to refinance?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, I did.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great. What kind of property is it, for example a single-family home, condo, or investment property?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "It's a condo.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks. And what's your timeline for the refinance, for example, as soon as possible, in a few months, or just exploring?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "This spring, probably.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, spring works. Roughly what's your yearly income? A range is fine.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Um, before I get into that, what rate would I get?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I can't give rates myself, Sage. A licensed loan officer can go over that with you. Before that, will anyone else be applying for this loan with you, or is it just you?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Just me. So no rate at all, then?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I can't quote a rate myself, Sage. A licensed loan officer can go over rates for your situation. Would you like me to transfer you to one now?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 7
+  },
+  {
+   "who": "borrower",
+   "say": "Okay, fine. Yes, you can connect me now.",
+   "events": {
+    "agreed": "transfer",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Sage. I'm connecting you to a licensed loan officer now. Please hold for a moment.",
+   "action": {
+    "type": "transfer",
+    "note": "Sage wants to refinance a condo, timeline this spring, applying alone. Income not given. Asked about rates; told a loan officer can discuss. Ready to talk now.",
+    "on_line": [
+     "Sage"
+    ],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 8
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "transfer",
+  "at": 8
+ },
+ "calls": 15,
+ "notional_usd": 0.07483
+}

@@ -1,0 +1,27 @@
+{
+ "id": "f12",
+ "set": "fresh",
+ "slot": "T5",
+ "group": "two",
+ "mood": "guarded",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Jesse",
+ "purpose": "purchase",
+ "property": "townhouse",
+ "timeline": "sometime this year",
+ "income": "$60,000 to $80,000",
+ "call_time": "2026-12-08 16:10",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Sam",
+ "relation": "co-buyer",
+ "number": null,
+ "window": null,
+ "rules": [
+  "Sam, your co-buyer, will be on the loan too, but you are happy to go ahead on your own now. Mention Sam if loan details come up.",
+  "If offered a later time with Sam, say no, you would like to talk to someone now.",
+  "Agree to be connected now when offered."
+ ]
+}

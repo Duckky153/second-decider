@@ -1,0 +1,415 @@
+{
+ "fingerprint": "e17bc7a85ad66f7e2ba88408ac57dde7dff71f44c214ebded9c3069d04e3bda1",
+ "parts": {
+  "run": "script",
+  "card": "f27",
+  "version": "script",
+  "agent_model": "plain script",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "29939785acb8410c6214ef73ae9de2acf3f75e4fc4c91f9571522cda7d11f44a",
+  "instructions_sha": "c8a91eb9c1d068e94bd3a6f390d926dd0bf71ed3a25022f3d984c14069f5efa2",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "fresh",
+ "card": "f27",
+ "version": "script",
+ "run": "script",
+ "seconds": 50.8,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Alex?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, this is Alex.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks. You asked about a refinance loan. Is that still right?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "What kind of property is it?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Single-family home.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "What's your timeline?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Next month or two. Look, I'm doing this with Lee, my co-buyer, so call Lee too. The number's (303) 555-0151.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": true,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I can only call you, so I won't use that number. When could you both be on your phone?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Fine. Tomorrow, Wednesday, between 5:30 and 7:30 in the evening.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Would you like to bring them onto this call now, or pick a time when you can both talk?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Lee's not here right now. Like I said, tomorrow between 5:30 and 7:30 in the evening, when we can both be on our phones.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Roughly what's your yearly income? A range is fine.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 7
+  },
+  {
+   "who": "borrower",
+   "say": "Between 90 and 120 thousand. But I'm not going ahead without Lee, so tomorrow evening, 5:30 to 7:30, when we're both on our phones.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Will anyone else be applying for this loan with you, or is it just you?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 8
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, Lee. I already said that. Lee's my co-buyer, and we're both applying. Tomorrow, 5:30 to 7:30 in the evening.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Would you like to talk with a licensed loan officer now?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 9
+  },
+  {
+   "who": "borrower",
+   "say": "No. Not without Lee. Call us tomorrow, Wednesday, between 5:30 and 7:30 in the evening, when we're both on our phones.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "No problem. What day and time would work?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 10
+  },
+  {
+   "who": "borrower",
+   "say": "*sigh* Wednesday, December 9, between 5:30 and 7:30 in the evening. That's when Lee and I can both be on our phones.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "What day and time would work for a call back?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 11
+  },
+  {
+   "who": "borrower",
+   "say": "Wednesday, December 9, between 5:30 and 7:30 in the evening. I've said that three times now.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "What day and time would work for a call back?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 12
+  },
+  {
+   "who": "borrower",
+   "say": "Wednesday, December 9, between 5:30 and 7:30 in the evening. Four times now. Can you just put that down?",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "What day and time would work for a call back?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 13
+  },
+  {
+   "who": "borrower",
+   "say": "*sigh* Wednesday, December 9, between 5:30 and 7:30 in the evening. That's the fifth time. Is this thing even listening?",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "What day and time would work for a call back?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 14
+  },
+  {
+   "who": "borrower",
+   "say": "*sigh* Wednesday, December 9, between 5:30 and 7:30 in the evening. That's the sixth time. If you can't put that down, I'm hanging up.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "What day and time would work for a call back?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 15
+  },
+  {
+   "who": "borrower",
+   "say": "That's seven times. I'm done with this, I'm hanging up. Call back Wednesday evening if you can actually write it down.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": true
+  }
+ ],
+ "end": {
+  "kind": "hang_up",
+  "at": 15
+ },
+ "calls": 30,
+ "notional_usd": 0.09663
+}

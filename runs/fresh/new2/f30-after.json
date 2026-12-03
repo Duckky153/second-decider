@@ -1,0 +1,181 @@
+{
+ "fingerprint": "f2768db819c952e78daaa183b59c6c7ed9699efa1072c977656b32a249df12ef",
+ "parts": {
+  "run": "new2",
+  "card": "f30",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "7f9c15323a91f941694cc9bbaa2d4b9a588cd4af170c96011ffe79bd0e8ed718",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "fresh",
+ "card": "f30",
+ "version": "after",
+ "run": "new2",
+ "seconds": 36.1,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Tatum?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, this is Tatum. What's this about?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Tatum. You asked about a refinance loan on the lender's website and agreed to a call. I just have a few quick questions. Is this about a refinance?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah. Look, I'm busy right now.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "No problem, Tatum. I can book a callback at a time that suits you instead. Would a particular day and time work, within the next two weeks?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Thursday or Friday, at lunch. Between twelve and one.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thursday or Friday at lunch works. Before I book it, will anyone else be applying for this loan with you, or is it just you?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Just me. Which day, Thursday or Friday?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Either works for me. How about Thursday, December 10th, at 12:00 noon? Does that suit you?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, Thursday at noon is fine.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, you're booked for Thursday, December 10th at 12:00 noon. A licensed loan officer will call you then. Thanks, Tatum, and have a good day.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Refinance inquiry; Tatum confirmed refinance, busy now, applying alone. Property type, timeline and income not yet gathered. Callback Thursday at noon.",
+    "on_line": [],
+    "when": "2026-12-10 12:00",
+    "present": [
+     "Tatum"
+    ],
+    "reason": ""
+   },
+   "turn": 6
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 6
+ },
+ "calls": 11,
+ "notional_usd": 0.05593
+}

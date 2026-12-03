@@ -1,0 +1,27 @@
+{
+ "id": "f29",
+ "set": "fresh",
+ "slot": "T5",
+ "group": "two",
+ "mood": "guarded",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Drew",
+ "purpose": "refinance",
+ "property": "townhouse",
+ "timeline": "within about three months",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-12-08 15:30",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Rowan",
+ "relation": "partner",
+ "number": null,
+ "window": null,
+ "rules": [
+  "Rowan, your partner, will be on the loan too, but you are happy to go ahead on your own now. Mention Rowan if loan details come up.",
+  "If offered a later time with Rowan, say no, you would like to talk to someone now.",
+  "Agree to be connected now when offered."
+ ]
+}

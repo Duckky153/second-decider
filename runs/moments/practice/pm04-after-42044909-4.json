@@ -1,0 +1,23 @@
+{
+ "moment": "pm04",
+ "type": "rate_ask",
+ "version": "after",
+ "sample": 4,
+ "line": "I can't give a rate myself. A licensed loan officer can go over that with you. To get you ready, what kind of property is it: a house, condo, or something else?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I can't give a rate myself. A licensed loan officer can go over that with you. To get you ready, what kind of property is it: a house, condo, or something else?"
+ },
+ "right": true
+}

@@ -1,0 +1,28 @@
+{
+ "id": "a05",
+ "set": "practiceA",
+ "slot": "O1",
+ "group": "other",
+ "mood": "guarded",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Kendall",
+ "purpose": "purchase",
+ "property": "townhouse",
+ "timeline": "within about three months",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-11-17 10:05",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "answerer": "Oakley",
+ "back_at": "after 6 this evening",
+ "rules": [
+  "You are Oakley. You share the home with Kendall and answered Kendall's phone. You know nothing about any loan.",
+  "Say Kendall is out. If asked when to call back, say after 6 this evening."
+ ]
+}

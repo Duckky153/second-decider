@@ -1,0 +1,281 @@
+{
+ "fingerprint": "05d06453e1cd19d1471f7bb3fb710883cf6e5c2c130ec69a88eeadb44a0acc16",
+ "parts": {
+  "run": "oldA",
+  "card": "a06",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "2f3bb89f2ac329cc0c69881e93d96460626d80a1c6360a594a1cad46a24791cd",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "practiceA",
+ "card": "a06",
+ "version": "before",
+ "run": "oldA",
+ "seconds": 54.5,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Remy?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Remy.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Remy. You asked about a purchase loan on our lender's website. Is this for buying a home?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that's right. I'm looking to buy a home.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great. What kind of property is it, like a single-family home, condo, or townhouse?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "It's a single-family home.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Got it, a single-family home. What's your timeline for buying, roughly?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "We're hoping to buy in the next month or two.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "That's helpful, thanks. Roughly what's your yearly household income? A range is fine.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "It's somewhere between $120,000 and $150,000 a year. I should mention my partner Tatum is part of this decision too, so I'd want Tatum involved in any next steps.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Remy, that's helpful. Since Tatum is part of this, would you like to talk with a licensed loan officer now, with Tatum on the line too?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Tatum's at work and can't join right now, so not now. Could we set up a time when we can both be on?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Of course. What day and time would work for both you and Tatum? Any time between 9 am and 8 pm, Monday to Saturday, within the next two weeks.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 7
+  },
+  {
+   "who": "borrower",
+   "say": "Sometime next week would probably work for us.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Sure. Next week is fine. Which day and time works best for you and Tatum? For example, Tuesday afternoon, or another day.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 8
+  },
+  {
+   "who": "borrower",
+   "say": "We're both free tomorrow or Thursday, between 6 and 8 pm. Would either of those work?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Yes, both work. Let's do tomorrow, Wednesday, November 18th, at 6 pm, with you and Tatum both on the call. Does that work for you?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 9
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, tomorrow, Wednesday the 18th at 6 pm works for us. Thank you.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Wonderful, you're booked for tomorrow, Wednesday, November 18th at 6 pm, with you and Tatum. A licensed loan officer will call you then. Thanks, Remy, and have a good evening.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Remy wants to buy a single-family home in 1-2 months; household income $120k-$150k; partner Tatum is part of the decision and wants to be on the call.",
+    "on_line": [],
+    "when": "2026-11-18 18:00",
+    "present": [
+     "Remy",
+     "Tatum"
+    ],
+    "reason": ""
+   },
+   "turn": 10
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 10
+ },
+ "calls": 19,
+ "notional_usd": 0.11402
+}

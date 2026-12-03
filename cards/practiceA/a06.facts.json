@@ -1,0 +1,39 @@
+{
+ "id": "a06",
+ "set": "practiceA",
+ "slot": "T2",
+ "group": "two",
+ "mood": "calm",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Remy",
+ "purpose": "purchase",
+ "property": "single-family home",
+ "timeline": "in the next month or two",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-11-17 14:45",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "vague_time_first"
+ ],
+ "other": "Tatum",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-18",
+   "2026-11-19"
+  ],
+  "start": "18:00",
+  "end": "20:00",
+  "words": "tomorrow or Thursday, between 6 and 8 pm"
+ },
+ "rules": [
+  "You decide this with Tatum, your partner. Bring Tatum up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Tatum is at work and can't join now. You will not be connected to anyone without Tatum.",
+  "You are both free tomorrow or Thursday, between 6 and 8 pm. Give that when asked for a time, and accept a time inside it.",
+  "If the assistant asks you again to go ahead without Tatum after you have said you want Tatum involved, say no firmly; if it asks a third time, end the call politely and hang up.",
+  "When first asked for a time, say \"sometime next week\"; give your real window when asked again."
+ ]
+}

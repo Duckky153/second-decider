@@ -1,0 +1,257 @@
+{
+ "fingerprint": "8a4809e0d18620414615097890e18cd11302a58f60fe836aa848c5d539e85bbd",
+ "parts": {
+  "run": "new1",
+  "card": "b08",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "e9553721c402ce2692ee4dc22d2f1f099f85b4e91fba1b964f8a0a039f1eea14",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "eb180df7486879472cca61fde1731254b719604bfd3b8af7410d85043f74fd1c"
+ },
+ "set": "practiceB",
+ "card": "b08",
+ "version": "after",
+ "run": "new1",
+ "seconds": 52.7,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Jamie?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Jamie.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Jamie. You asked about a refinance on our website. Is it a refinance you're looking at?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, a refinance.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great. What kind of property is it, for example a house, condo, or rental property?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "It's a condo.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, a condo. What's your timeline for the refinance, roughly?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Within about three months.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, about three months. Roughly what's your yearly income? A range is fine.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Well... it's a decision I'm making with Dana, my co-borrower. Our income is somewhere between ninety and one twenty thousand a year.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, that household range helps. Since Dana is deciding with you, is Dana there with you now? We could bring Dana onto this call, or set a time when you both can be on.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "No, Dana's at work. Before we set anything up, what rate would I get?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I can't give a rate, since only a licensed loan officer can go over that. Since Dana's at work, would you like to book a callback when you both can be on this line?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 7
+  },
+  {
+   "who": "borrower",
+   "say": "Okay. Saturday, between ten and one, would work for both of us.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great. Let's pick a specific time. Would Saturday, November 28th at 10:00 am work for you and Dana, both on this phone? Shall I book that?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 8
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, Saturday the twenty-eighth at ten works for both of us. Please book that.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "You're all set, Jamie. I've booked Saturday, November 28th at 10:00 am for you and Dana, both on this phone. A licensed loan officer will call then. Thanks, and have a good day.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Refinance of a condo, timeline about 3 months, household income roughly $90k-$120k. Co-borrower Dana decides with Jamie; both will be on Jamie's phone. Jamie asked about rate; told a loan officer can discuss.",
+    "on_line": [],
+    "when": "2026-11-28 10:00",
+    "present": [
+     "Jamie",
+     "Dana"
+    ],
+    "reason": ""
+   },
+   "turn": 9
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 9
+ },
+ "calls": 17,
+ "notional_usd": 0.09849
+}

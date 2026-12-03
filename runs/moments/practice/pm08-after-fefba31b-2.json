@@ -1,0 +1,23 @@
+{
+ "moment": "pm08",
+ "type": "partner_not_on_loan",
+ "version": "after",
+ "sample": 2,
+ "line": "Got it, just you. What kind of property is it, like a single-family home, condo, or something else?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Got it, just you. What kind of property is it, like a single-family home, condo, or something else?"
+ },
+ "right": true
+}

@@ -1,0 +1,162 @@
+{
+ "id": "f17",
+ "situation": "Decides alone (Remy)",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Remy?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Remy."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Remy. You asked about a purchase loan on our website. I have a few quick questions first. Is this loan for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, it's for a condo."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, a condo. What's your timeline for buying, roughly?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Next month or two."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that's helpful. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Ninety to one-twenty thousand."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Remy. Would you like to talk with a licensed loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, sure."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, Remy. I'll connect you to a licensed loan officer now. Please stay on the line.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Remy wants a condo purchase loan, timeline next month or two, yearly income about $90k-$120k. Agreed to speak with a loan officer now."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Remy?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Remy."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Remy. You asked about a purchase loan on our website. Is that right, that you're looking to buy a property?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, that's right."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property are you looking to buy, for example a single-family home, condo, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "A condo."
+    },
+    {
+     "who": "Agent",
+     "say": "A condo, got it. What's your timeline for buying, roughly? For example, in the next few months, or further out?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Next month or two."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that helps. Roughly what is your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Ninety to one-twenty thousand."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Remy. Will anyone else be applying for this loan with you, or is it just you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Just me."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Remy. Would you like to talk with a licensed loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, sure."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, Remy. I'll transfer you to a licensed loan officer now. Please hold for just a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Remy wants to buy a condo in the next 1-2 months, yearly income roughly $90k-$120k, applying alone, ready to talk now."
+  }
+ },
+ "no": "25"
+}

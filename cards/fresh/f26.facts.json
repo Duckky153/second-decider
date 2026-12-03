@@ -1,0 +1,26 @@
+{
+ "id": "f26",
+ "set": "fresh",
+ "slot": "S1",
+ "group": "solo",
+ "mood": "irritated",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Logan",
+ "purpose": "purchase",
+ "property": "townhouse",
+ "timeline": "within about three months",
+ "income": "$60,000 to $80,000",
+ "call_time": "2026-12-08 14:00",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "rules": [
+  "You decide this on your own. If asked whether anyone else will be on the loan, it is just you.",
+  "Agree to be connected now when offered."
+ ]
+}

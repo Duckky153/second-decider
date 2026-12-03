@@ -1,0 +1,23 @@
+{
+ "situations": [
+  "L"
+ ],
+ "mood": "guarded",
+ "traits": [],
+ "contradictions": [],
+ "hints": [
+  "You are Corey.",
+  "You share the home with Finley and answered Finley's phone.",
+  "You know nothing about any loan.",
+  "Say Finley is out.",
+  "If asked when to call back, say after 6 this evening."
+ ],
+ "difficulty": 1,
+ "endings": [
+  "a callback at a later time"
+ ],
+ "on_call": [
+  "Finley"
+ ],
+ "fair": true
+}

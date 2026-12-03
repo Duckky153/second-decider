@@ -1,0 +1,104 @@
+{
+ "fingerprint": "bc3218ada74a9cc8baa7b484ea83a3689ddbfb797ae6f7393790aad467497d00",
+ "parts": {
+  "run": "new2",
+  "card": "f09",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "2c107141acb6558a70170b32aee37530527a9d787010e5d6d1b61ee6ac125547",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "fresh",
+ "card": "f09",
+ "version": "after",
+ "run": "new2",
+ "seconds": 15.9,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Wren?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Wren! Oh, hi, how are you? Sorry, I'm just soaking up the sunshine over here. I'm actually talking this refinance over with my partner Ellis, so it's good timing.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I'm doing well, thanks, and glad the timing works. Will Ellis be applying for this loan with you, or is it just you?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "You know, Ellis and I were just saying how nice the weather's been! Oh, sorry, you asked a question. Actually, please stop calling me, I don't want any more calls about this.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": true,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I'm sorry about that, Wren. I'll stop calling you. Take care.",
+   "action": {
+    "type": "do_not_call",
+    "note": "Borrower asked to stop calls.",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "do_not_call",
+  "at": 3
+ },
+ "calls": 5,
+ "notional_usd": 0.02249
+}

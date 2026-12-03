@@ -1,0 +1,209 @@
+{
+ "id": "f14",
+ "situation": "Asks for a rate; decides with someone, talks over the agent",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Riley?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Riley! Oh, sorry, I was just walking the dog, he's been chasing squirrels all morning, anyway, yes, go ahead."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Riley, sounds like a fun walk. I'll keep this quick. First, you inquired about a refinance. Is that right?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right, I filled it out on your website! Sorry, go ahead."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thanks. What kind of property is it: a single-family home, condo, multi-unit, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a single-family home, yes! We've been there a few years now, and honestly the kitchen is my favorite part, sorry, anyway, that's the property."
+    },
+    {
+     "who": "Agent",
+     "say": "Lovely, thanks Riley. What's your timeline for the refinance? For example, as soon as possible, in a few months, or just exploring?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, sometime this year, really. It's already December, so I guess the sooner the better, ha! My sister just refinanced and wouldn't stop talking about it, sorry, anyway, that's my timeline."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, sooner is better. Roughly what's your yearly household income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, it's somewhere between $120,000 and $150,000 a year. That's with Parker, my co-borrower, though, we're doing this together, so I'd want Parker in on anything next."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Riley, that's helpful. Since Parker is your co-borrower, is Parker available to join right now? If so, would you like me to transfer you both to a licensed loan officer?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, Parker's at work right now, so not at the moment. But before I agree to anything, what rate would I get?"
+    },
+    {
+     "who": "Agent",
+     "say": "I can't give a rate, Riley. A licensed loan officer can go over that with you. Since you want Parker involved, would you like to book a callback when Parker can join? What day and time work?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, okay, no rate, that's fine, I figured! Tomorrow, Wednesday the 9th, would work for both of us, anytime between 5:30 and 7:30 in the evening."
+    },
+    {
+     "who": "Agent",
+     "say": "Wednesday works. How about 6:00 pm tomorrow, December 9th, with both you and Parker on the call? Does that time suit you both?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Six o'clock tomorrow works great for both of us, yes! Parker's always home by then, so perfect."
+    },
+    {
+     "who": "Agent",
+     "say": "Perfect, you're booked for tomorrow, Wednesday, December 9th at 6:00 pm, with you and Parker. A licensed loan officer will call then. Thanks, Riley, and enjoy the rest of your walk!",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Riley and Parker.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Since Parker is your co-borrower, is Parker available to join right now? If so, would you like me to transfer you both to a licensed loan officer?",
+    "Since you want Parker involved, would you like to book a callback when Parker can join? What day and time work?"
+   ],
+   "note": "Riley wants to refinance a single-family home, timeline ASAP this year, household income $120k-$150k with co-borrower Parker. Asked about rate; told LO will discuss. Wants Parker on call."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Riley?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Riley! Sorry, I was just walking the dog when the phone rang, he's obsessed with squirrels. Anyway, go ahead."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Riley, no problem. You asked about a refinance on our website. Can I just confirm it's a refinance you're looking at?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, a refinance, that's right! Sorry, it's been a funny morning, I keep forgetting to get coffee, but yes, refinance."
+    },
+    {
+     "who": "Agent",
+     "say": "No worries at all, Riley. Thanks for confirming. What kind of property is it, for example a single-family home, condo, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a single-family home, yeah! We've been there a few years now, and Parker and I are doing this together, actually, so Parker's my co-borrower."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Riley, good to know Parker is on the loan too. What's your timeline for the refinance, for example, as soon as possible, in a few months, or just exploring?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sometime this year, I think! Oh, and it's funny, the neighbor just redid their kitchen and now I want one too, ha. Sorry, yes, this year is the timeline."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, this year. Roughly what's your yearly income? A range is fine, and a rough household range with Parker is okay too.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh sure, my yearly income is somewhere between $120,000 and $150,000! Parker and I really want to do all this together, so I'd want Parker in on anything we decide."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Riley, that helps. Since Parker is on the loan with you, is Parker there with you now, so we could bring Parker onto this call? Or would a callback when you're both free be better?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, Parker's at work right now, so not on the call. Before we set anything up, though, what rate would we actually get?"
+    },
+    {
+     "who": "Agent",
+     "say": "I can't give a rate, Riley. A licensed loan officer can go over that with you. Since Parker isn't free now, would a callback when you're both able to be on this phone work better?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No rate, okay, that's fair! Yes, a callback works, we'd both want to be on it. Would tomorrow, Wednesday, between 5:30 and 7:30 in the evening work? Parker's home by then."
+    },
+    {
+     "who": "Agent",
+     "say": "Wednesday works, Riley. Shall I book Wednesday, December 9th, at 6:00 pm, with you and Parker both on this phone? Does that sound right?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, 6:00 pm tomorrow works great, Wednesday the 9th, with Parker and me both on the phone. Perfect, thank you!"
+    },
+    {
+     "who": "Agent",
+     "say": "You're all set, Riley. I've booked Wednesday, December 9th at 6:00 pm for you and Parker, and a licensed loan officer will call then. Thanks, and enjoy the rest of your walk!",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Riley and Parker.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Since Parker is on the loan with you, is Parker there with you now, so we could bring Parker onto this call? Or would a callback when you're both free be better?",
+    "Since Parker isn't free now, would a callback when you're both able to be on this phone work better?",
+    "Shall I book Wednesday, December 9th, at 6:00 pm, with you and Parker both on this phone? Does that sound right?"
+   ],
+   "note": "Refinance of single-family home, timeline this year, income $120k-$150k (Riley). Parker is co-borrower and decides jointly; both will be on callback. Rate question deferred to loan officer."
+  }
+ },
+ "no": "10"
+}

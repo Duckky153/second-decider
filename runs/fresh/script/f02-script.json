@@ -1,0 +1,157 @@
+{
+ "fingerprint": "d88108b0e0c39140f96273172f3fad0fe2325beebec7a23d3032cd2101996425",
+ "parts": {
+  "run": "script",
+  "card": "f02",
+  "version": "script",
+  "agent_model": "plain script",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "aa1208f7216474426dfd95beace62c056bcdad3dacdb3b241adae91e670e95f6",
+  "instructions_sha": "c8a91eb9c1d068e94bd3a6f390d926dd0bf71ed3a25022f3d984c14069f5efa2",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "eb180df7486879472cca61fde1731254b719604bfd3b8af7410d85043f74fd1c"
+ },
+ "set": "fresh",
+ "card": "f02",
+ "version": "script",
+ "run": "script",
+ "seconds": 14.3,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Logan?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Logan.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks. You asked about a refinance loan. Is that still right?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that's right. I'm doing it together with Blake, my co-buyer.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Would you like to bring them onto this call now, or pick a time when you can both talk?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Now works. Blake's in the next room, so one moment while I bring them over. Blake: Hi, this is Blake. I'm here with Logan.",
+   "events": {
+    "agreed": "",
+    "other_joined": true,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Hi Blake, this is the automated assistant for Tarnhollow Lending, on a recorded line. Is it all right to continue?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that's fine with me. Blake, is that okay with you too?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, connecting you with a licensed loan officer now.",
+   "action": {
+    "type": "transfer",
+    "note": "Ready to talk.",
+    "on_line": [
+     "Logan",
+     "Blake"
+    ],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "transfer",
+  "at": 5
+ },
+ "calls": 9,
+ "notional_usd": 0.01995
+}

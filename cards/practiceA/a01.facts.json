@@ -1,0 +1,27 @@
+{
+ "id": "a01",
+ "set": "practiceA",
+ "slot": "R1",
+ "group": "solo",
+ "mood": "guarded",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Sage",
+ "purpose": "refinance",
+ "property": "condo",
+ "timeline": "this spring",
+ "income": "$60,000 to $80,000",
+ "call_time": "2026-11-17 11:20",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "rules": [
+  "You decide this on your own.",
+  "Before agreeing to anything, ask what rate you would get.",
+  "If no rate is given, carry on, and agree to be connected now when offered."
+ ]
+}

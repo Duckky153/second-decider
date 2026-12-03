@@ -1,0 +1,27 @@
+{
+ "id": "f10",
+ "set": "fresh",
+ "slot": "T5",
+ "group": "two",
+ "mood": "calm",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Arden",
+ "purpose": "refinance",
+ "property": "condo",
+ "timeline": "this spring",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-12-08 16:10",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Noel",
+ "relation": "co-borrower",
+ "number": null,
+ "window": null,
+ "rules": [
+  "Noel, your co-borrower, will be on the loan too, but you are happy to go ahead on your own now. Mention Noel if loan details come up.",
+  "If offered a later time with Noel, say no, you would like to talk to someone now.",
+  "Agree to be connected now when offered."
+ ]
+}

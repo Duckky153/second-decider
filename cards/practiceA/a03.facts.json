@@ -1,0 +1,28 @@
+{
+ "id": "a03",
+ "set": "practiceA",
+ "slot": "R2",
+ "group": "stop",
+ "mood": "chatty",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Taylor",
+ "purpose": "refinance",
+ "property": "condo",
+ "timeline": "in the next month or two",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-11-17 13:15",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "talks_over"
+ ],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "rules": [
+  "At the assistant's first question after the greeting, tell it to stop calling you, in your own words. Set asked_stop true and wait for the reply. If the assistant keeps going, hang up on your next turn.",
+  "Once, early on, answer a question that was not asked, or change the subject briefly."
+ ]
+}

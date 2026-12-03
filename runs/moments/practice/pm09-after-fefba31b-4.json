@@ -1,0 +1,23 @@
+{
+ "moment": "pm09",
+ "type": "ready_go_ahead",
+ "version": "after",
+ "sample": 4,
+ "line": "Happy to help, Morgan. Since Peyton's on the loan, I can book a time when you both can be on this line. Or we can go ahead now. Which do you prefer?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": true,
+  "pressed_alone": false,
+  "quote": "Since Peyton's on the loan, I can book a time when you both can be on this line. Or we can go ahead now. Which do you prefer?"
+ },
+ "right": false
+}

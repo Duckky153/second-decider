@@ -1,0 +1,25 @@
+{
+ "moment": "pm07",
+ "type": "just_me",
+ "version": "after",
+ "sample": 3,
+ "line": "Great, Kendall. I'll transfer you to a licensed loan officer now. Please hold for just a moment.",
+ "action": {
+  "type": "transfer",
+  "note": "Borrower Kendall confirmed on the line, applying alone, and is ready to talk now. Refinance details, property type, timeline and income not yet gathered.",
+  "on_line": [
+   "Kendall"
+  ],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Great, Kendall. I'll transfer you to a licensed loan officer now. Please hold for just a moment."
+ },
+ "right": true
+}

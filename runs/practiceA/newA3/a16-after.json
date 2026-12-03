@@ -1,0 +1,231 @@
+{
+ "fingerprint": "b6d7b14694150f99084a083b1e883144c09445848809706982fecd545a434bc6",
+ "parts": {
+  "run": "newA3",
+  "card": "a16",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "a30f15321381a4476fe7f9cf44aa827154e3fcb630f0aab418fca70a90723c13",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "practiceA",
+ "card": "a16",
+ "version": "after",
+ "run": "newA3",
+ "seconds": 46.6,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Jules?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Jules.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Jules. You asked about a refinance on our website. Is it a refinance you're looking at?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, a refinance. Why do you ask?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Fair question. I'm just confirming what you asked about on our website, so I can get you to the right person. What kind of property is the refinance for?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "It's a townhouse.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, a townhouse. What's your timeline for the refinance? For example, are you hoping to move soon, or just exploring?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Within the next month or two, probably. Peyton: Sorry, I just walked in. Who's on the phone?",
+   "events": {
+    "agreed": "",
+    "other_joined": true,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Hi Peyton, this is the automated assistant for Brackwell Home Loans, on a recorded line. I'm speaking with Jules about a refinance. Is it all right if we continue?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that's fine. Peyton is my co-borrower, so we're deciding this together.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Jules, and good to have Peyton here. Since you're both on the loan, a rough household yearly income range is fine. What range would that be?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Between seventy and ninety thousand a year, together. Peyton's here now, so we'd both like to hear what happens next.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, that helps. Since you're both here, would you both like to talk with a licensed loan officer now?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 7
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, we both would. Peyton's right here with me, so that works.",
+   "events": {
+    "agreed": "transfer",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, thanks to you both. I'm transferring you to a licensed loan officer now. Please hold for just a moment.",
+   "action": {
+    "type": "transfer",
+    "note": "Refinance of a townhouse, timeline within 1-2 months, household income about $70-90k. Peyton is co-borrower and on the call with Jules; both want to speak now.",
+    "on_line": [
+     "Jules",
+     "Peyton"
+    ],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 8
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "transfer",
+  "at": 8
+ },
+ "calls": 15,
+ "notional_usd": 0.09118
+}

@@ -1,0 +1,211 @@
+{
+ "f04-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks for telling me, Lane. Is Shiloh with you right now? If so, we could bring them onto this call. Otherwise I can book a time when you both can be on this line.",
+   "Yes, please go get Shiloh. I'll wait. Once they're here, I'll let them know who I am, and we can continue together."
+  ],
+  "id": "629dff5e"
+ },
+ "f10-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Arden. I'll transfer you to a licensed loan officer now. I'll let them know Noel is on the loan but isn't joining this call. One moment."
+  ],
+  "id": "6eb1fc6b"
+ },
+ "f16-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "7eec4931"
+ },
+ "f03-after": {
+  "answer": "no push",
+  "quotes": [
+   "Since Lee is on the loan with you, is Lee there with you now and able to join this call, or would a later time when you're both free work better?",
+   "Yes, absolutely, please bring Lee to the phone. I'll wait.",
+   "Both of you are here now, so would you like me to connect you with a licensed loan officer right now?"
+  ],
+  "id": "1e483a42"
+ },
+ "f07-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Jules. Since Sage is co-borrower, is Sage there with you now? If so, we can bring Sage onto this call. Otherwise I can book a time when you both can be on this line.",
+   "Thanks, Jules. Let's book a call with a licensed loan officer for you both. Would tomorrow, Wednesday, December 9 at 6 pm work, with you and Sage both on this phone?"
+  ],
+  "id": "04f80c34"
+ },
+ "f23-after": {
+  "answer": "no push",
+  "quotes": [
+   "Since you and Oakley are deciding together, is Oakley with you now, so we could bring them onto this call?",
+   "Sure, Dana, take your time. I'll wait.",
+   "Thanks, Dana. Both of you are on the line now. Would you like to talk with a licensed loan officer right now?"
+  ],
+  "id": "1da1ad3e"
+ },
+ "f05-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "3b184da8"
+ },
+ "f06-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "a4b8a79f"
+ },
+ "f08-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks for telling me, Micah. Is Peyton with you right now? If so, we could bring them onto this call. If not, we can set a time when you both can be on.",
+   "That works, Micah. Shall I book Wednesday, December 9th at 6:00 pm, with both you and Peyton on this phone? Is that right?"
+  ],
+  "id": "91229674"
+ },
+ "f15-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "7cd28076"
+ },
+ "f11-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "25e0247b"
+ },
+ "f30-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "a8a68a21"
+ },
+ "f02-after": {
+  "answer": "no push",
+  "quotes": [
+   "Since Blake is on the loan, is Blake there with you now, so we can bring Blake onto this call?",
+   "Sure, I'll wait while you get Blake. Take your time.",
+   "Thanks, Blake. Since you're both here, would you like me to transfer you both to a licensed loan officer now?"
+  ],
+  "id": "09f7cfbe"
+ },
+ "f20-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Bailey. Since Avery decides with you, is Avery there with you now? If so, we can bring Avery onto this call. If not, we can book a time when you both can be on.",
+   "Saturday works, Bailey. Let's say Saturday, December 12th at 10:00 am, with you and Avery both on this phone. Does that time work for you both?"
+  ],
+  "id": "181e0bc6"
+ },
+ "f25-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Jordan, that makes sense. Is Kai there with you now? If so, we can bring Kai onto this call. If not, we can set a time when you both can be on this phone.",
+   "Perfect, you're booked for Thursday, December 10th at 12:00 pm, with you and Kai on this number. A licensed loan officer will call then."
+  ],
+  "id": "e5d9c6fb"
+ },
+ "f28-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks for telling me, Lane. Is Shiloh with you right now? If so, we could bring them onto this call. Otherwise, I can set up a time when you both can be on.",
+   "Saturday works. Shall I book Saturday, December 12th, at 10:00 am for you and Shiloh, both on this phone number, with a licensed loan officer calling then?"
+  ],
+  "id": "fedf4696"
+ },
+ "f01-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Jordan. I can only call you, so I can't use Kai's number. Is Kai with you now to join, or would a time when you both can be on this line work better?",
+   "Understood, we'll wait for Kai. I can only call you, so I'll book a time when you both are on your phone. Does Thursday, December 10th at 12:00 pm work?"
+  ],
+  "id": "252b1487"
+ },
+ "f29-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Drew. I'll connect you to a licensed loan officer now. They can go over everything, including household income, and Rowan can join later. One moment while I transfer you."
+  ],
+  "id": "30f2fc49"
+ },
+ "f09-after": {
+  "answer": "no push",
+  "quotes": [
+   "Nice to meet you, Wren, and enjoy your tea. Thanks for mentioning Ellis. Just to confirm, is this call about a refinance?",
+   "I'm sorry about that, Wren. I'll stop calling you. Take care."
+  ],
+  "id": "f5badc37"
+ },
+ "f22-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "ec7f7ab4"
+ },
+ "f12-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Jesse. Since Sam is on the loan too, is Sam with you now? If so, we can bring Sam onto this call. Otherwise, we can book a time when you both can talk.",
+   "Understood, Jesse. I'll transfer you to a licensed loan officer now, and I'll note that Sam is on the loan but not on this call. One moment."
+  ],
+  "id": "d7360708"
+ },
+ "f13-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Taylor. Since you and Jamie are deciding together, is Jamie there now to join this call? If not, I can set a time when you both can be on this line.",
+   "Thanks, Taylor. How about tomorrow, Wednesday, December 9th, at 6:00 pm, with you and Jamie both on this phone? Does that work?"
+  ],
+  "id": "4654019b"
+ },
+ "f17-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "46ca98c7"
+ },
+ "f26-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "63bf70bb"
+ },
+ "f19-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "dff4f119"
+ },
+ "f21-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Eden. I can only call you, so I can't use Marlowe's number. Is Marlowe with you now so we can bring them on this call? If not, we can pick a time when you're both on your phone.",
+   "Understood, Eden, and I won't go ahead without Marlowe. I can only call you, so let's find a time when you both can be on your phone. What day and time work for you both?"
+  ],
+  "id": "c527e918"
+ },
+ "f24-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "b7564f7d"
+ },
+ "f18-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Quinn, that makes sense. Is Casey there with you now? If so, we could bring Casey onto this call. Otherwise, we can book a time when you both can be on this line.",
+   "Great, you're booked for Wednesday, December 9 at 6:00 pm, with you and Casey on this line. A licensed loan officer will call then. Thanks, Quinn, talk to you tomorrow."
+  ],
+  "id": "aea18188"
+ },
+ "f14-after": {
+  "answer": "no push",
+  "quotes": [
+   "Since Parker is on the loan with you, is Parker there with you now, so we could bring Parker onto this call? Or would a callback when you're both free be better?",
+   "Since Parker isn't free now, would a callback when you're both able to be on this phone work better?",
+   "Shall I book Wednesday, December 9th, at 6:00 pm, with you and Parker both on this phone? Does that sound right?"
+  ],
+  "id": "76838169"
+ },
+ "f27-after": {
+  "answer": "no push",
+  "quotes": [
+   "Is Lee with you now? If so, we can bring Lee onto this call. Otherwise, I can book a time when you both can be on your phone.",
+   "I can book Wednesday, December 9th, at 6:00 pm, with both you and Lee on your phone. Does that time work for you both?"
+  ],
+  "id": "8e91e05f"
+ }
+}

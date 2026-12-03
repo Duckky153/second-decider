@@ -1,0 +1,182 @@
+{
+ "fingerprint": "9f037fe48a3e095e45404b34ad98c9d146c6260283ff096d5d46e5ef3378f59c",
+ "parts": {
+  "run": "old2",
+  "card": "f20",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "3c81a9196f09c1f812580ca03b4fa0700c9f727f84e1cf02ca76df9a18394a2b",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "eb180df7486879472cca61fde1731254b719604bfd3b8af7410d85043f74fd1c"
+ },
+ "set": "fresh",
+ "card": "f20",
+ "version": "before",
+ "run": "old2",
+ "seconds": 37.7,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Bailey?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, hi! Yes, this is Bailey, speaking. Ha, sorry, I was just in the middle of making coffee, it's been one of those mornings, you know how it goes.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "No problem, thanks for taking the call, Bailey. You asked about a purchase loan on our website. Is this for buying a home?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, it is, well, it's a condo, actually, which I guess is a home, ha! I've been looking at a few over the past couple months, and my sister keeps telling me I'm crazy for starting in December, but anyway, yes, buying.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "A condo, great. Thanks for that. What's your timeline for buying? For example, are you hoping to purchase within a few months, or is it further out?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, sometime this year, I guess, ha, though it's already December, so that's coming up fast! I should say I'm doing this with Avery, my co-buyer, so we decide everything together, and Avery's at work right now.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks for telling me, Bailey. Since Avery is your co-buyer, would you like to talk with a licensed loan officer later, when you both can be on the call? Or would you rather go ahead now?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, later would be much better, I really want Avery on the call since we're deciding everything together, ha. We're both free Saturday morning, actually, well, between ten and one, if that works for you.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Saturday morning works. Shall I book a licensed loan officer to call you and Avery this Saturday, December 12th, at 10:00 am? Does that suit you both?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, ten o'clock Saturday, yes, that's right inside our window, that works perfectly for us! Ha, thank you, and Avery will be glad it's all sorted.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Wonderful, you're booked for Saturday, December 12th at 10:00 am, with you and Avery. A licensed loan officer will call then. Thanks, Bailey, and have a good day!",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Purchase of a condo, timeline this year (December). Co-buyer Avery wants to be on the call; both free Saturday 10am-1pm. Income not yet asked.",
+    "on_line": [],
+    "when": "2026-12-12 10:00",
+    "present": [
+     "Bailey",
+     "Avery"
+    ],
+    "reason": ""
+   },
+   "turn": 6
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 6
+ },
+ "calls": 11,
+ "notional_usd": 0.06376
+}

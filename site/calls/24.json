@@ -1,0 +1,172 @@
+{
+ "id": "f16",
+ "situation": "Decides alone, retirement income",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Hayden?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Hayden."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Hayden. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm you're looking to refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right. I'm looking to refinance."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thanks. What kind of property is it, for example a single-family home, condo, or an investment property?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a townhouse."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, a townhouse. What's your timeline for the refinance, for example, as soon as possible, within a few months, or just exploring?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's in the next month or two."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that helps. Roughly what is your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's retirement income, somewhere between $60,000 and $80,000 a year."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Hayden, that's helpful. Would you like to talk with a licensed loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, I can talk with a loan officer now."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, Hayden. I'll transfer you to a licensed loan officer now. Please hold for just a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Hayden wants to refinance a townhouse, timeline next 1-2 months, income roughly $60k-$80k/year (retirement). Ready to talk now."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Hayden?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Hayden."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Hayden. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm this is for a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right. It's for a refinance."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thanks. What kind of property is it: a single-family home, condo, multi-unit, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a townhouse."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, a townhouse. What's your timeline for the refinance? For example, as soon as possible, in a few months, or just exploring.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's in the next month or two."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, in the next month or two. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's retirement income, somewhere between $60,000 and $80,000 a year."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that helps. Will anyone else be applying for this loan with you, or is it just you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's just me. No one else will be on the loan."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Hayden. Would you like to talk with a licensed loan officer now? I can transfer you right away.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, I can talk with a loan officer now. Go ahead and transfer me."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Hayden. I'm transferring you to a licensed loan officer now. Please hold for just a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Hayden wants to refinance a townhouse, timeline next 1-2 months, retirement income about $60k-$80k/year. Sole applicant, no one else on the loan. Ready to talk now."
+  }
+ },
+ "no": "24"
+}

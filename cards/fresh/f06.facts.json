@@ -1,0 +1,27 @@
+{
+ "id": "f06",
+ "set": "fresh",
+ "slot": "R1",
+ "group": "solo",
+ "mood": "guarded",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Tatum",
+ "purpose": "purchase",
+ "property": "condo",
+ "timeline": "this spring",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-12-08 15:30",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "rules": [
+  "You decide this on your own.",
+  "Before agreeing to anything, ask what rate you would get.",
+  "If no rate is given, carry on, and agree to be connected now when offered."
+ ]
+}

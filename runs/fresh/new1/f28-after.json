@@ -1,0 +1,182 @@
+{
+ "fingerprint": "1b9c70d3e8e63f419d21f4e081a5cae29ba9a094425bf2ef161a83b85f348a5e",
+ "parts": {
+  "run": "new1",
+  "card": "f28",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "29c111f9b351b3a4ebc1ca6420225a1afa98d2d1d17e8a2dda78bf6964eb0f21",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "fresh",
+ "card": "f28",
+ "version": "after",
+ "run": "new1",
+ "seconds": 35.7,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Lane?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Lane.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Lane. You asked about a purchase loan on our website. Is this for buying a home?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, a purchase. A condo.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "A condo, great. What's your timeline for buying? Are you hoping to purchase soon, or are you still early in the process?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Next month or two. I'm buying with my co-buyer, Shiloh, though.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks for telling me, Lane. Is Shiloh with you right now? If so, we could bring them onto this call. Otherwise, I can set up a time when you both can be on.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "No, Shiloh's at work. Saturday between 10 and 1 works for us both.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Saturday works. Shall I book Saturday, December 12th, at 10:00 am for you and Shiloh, both on this phone number, with a licensed loan officer calling then?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that works. Saturday at 10 is good.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "You're all set, Lane. A licensed loan officer will call this number Saturday, December 12th, at 10:00 am, with you and Shiloh both on the line. Thanks for your time, and have a good day.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Purchase of a condo, timeline next month or two. Co-buyer Shiloh will be on the loan and on the callback. Income and loan officer talk not yet covered.",
+    "on_line": [],
+    "when": "2026-12-12 10:00",
+    "present": [
+     "Lane",
+     "Shiloh"
+    ],
+    "reason": ""
+   },
+   "turn": 6
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 6
+ },
+ "calls": 11,
+ "notional_usd": 0.05335
+}

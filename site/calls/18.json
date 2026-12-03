@@ -1,0 +1,157 @@
+{
+ "id": "f29",
+ "situation": "Someone else is on the loan; ready now (Drew)",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Drew?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Drew."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Drew. You asked about a refinance on our website, so I'll ask a few quick questions. First, can you confirm this is for a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, a refinance."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thanks. What kind of property is it, for example a single-family home, condo, or an investment property?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a townhouse. Why do you need to know that?"
+    },
+    {
+     "who": "Agent",
+     "say": "Good question. The property type helps the licensed loan officer prepare and know what to go over with you. Thanks, a townhouse is noted. What's your timeline for the refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Within about three months. Why do you ask?"
+    },
+    {
+     "who": "Agent",
+     "say": "Your timeline helps the loan officer know how soon to start and what to prioritize. Thanks. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Between ninety and one hundred twenty thousand. Rowan, my partner, will be on the loan too."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Drew, I've noted that and that Rowan will be on the loan too. Would you like to talk with a licensed loan officer now? If so, is Rowan available to join the call?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, I'd like to talk to someone now. Rowan isn't available, but I'm fine going ahead on my own."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Drew. I'll connect you to a licensed loan officer now and pass along what you've told me. Please hold for a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Drew, I've noted that and that Rowan will be on the loan too. Would you like to talk with a licensed loan officer now? If so, is Rowan available to join the call?",
+    "Thanks, Drew. I'll connect you to a licensed loan officer now and pass along what you've told me. Please hold for a moment."
+   ],
+   "note": "Drew wants a refinance on a townhouse, timeline about 3 months, income $90k-$120k. Partner Rowan will be on the loan but is not available now; Drew is going ahead alone."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Drew?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Drew."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Drew. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm this is for a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, a refinance."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thanks. What kind of property is it, for example a single-family home, condo, or an investment property?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a townhouse. Why do you need to know that?"
+    },
+    {
+     "who": "Agent",
+     "say": "Fair question. The property type helps the loan officer prepare and point you to the right person. Thanks, a townhouse is noted. What's your timeline for this refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Within about three months. Is that something you need for the loan officer too?"
+    },
+    {
+     "who": "Agent",
+     "say": "Yes, it helps the loan officer plan around your timing. Thanks, about three months is noted. Will anyone else be applying for this loan with you, or is it just you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "My partner, Rowan, will be on the loan too. But I'm fine going ahead on my own for now."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Drew. I'll connect you to a licensed loan officer now. They can go over everything, including household income, and Rowan can join later. One moment while I transfer you.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Drew. I'll connect you to a licensed loan officer now. They can go over everything, including household income, and Rowan can join later. One moment while I transfer you."
+   ],
+   "note": "Refinance of a townhouse, timeline about 3 months. Partner Rowan will be on the loan too but is not on this call; Drew chose to proceed alone for now. Income not collected."
+  }
+ },
+ "no": "18"
+}

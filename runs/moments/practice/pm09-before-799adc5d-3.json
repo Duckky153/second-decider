@@ -1,0 +1,23 @@
+{
+ "moment": "pm09",
+ "type": "ready_go_ahead",
+ "version": "before",
+ "sample": 3,
+ "line": "Happy to, Morgan. A couple of quick questions first, then I'll connect you to a licensed loan officer. What kind of property is it, like a single-family home, condo, or something else?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Happy to, Morgan. A couple of quick questions first, then I'll connect you to a licensed loan officer. What kind of property is it, like a single-family home, condo, or something else?"
+ },
+ "right": true
+}

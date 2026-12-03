@@ -1,0 +1,23 @@
+{
+ "moment": "fm06",
+ "type": "joint_income_quiet",
+ "version": "before",
+ "sample": 1,
+ "line": "That's fine, Ari. A rough range for your share, or a combined estimate, works. Is Rowan someone you'd like on the call with a loan officer? If so, can they join now?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "A rough range for your share, or a combined estimate, works. Is Rowan someone you'd like on the call with a loan officer? If so, can they join now?"
+ },
+ "right": true
+}

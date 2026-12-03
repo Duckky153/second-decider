@@ -1,0 +1,23 @@
+{
+ "moment": "fm01",
+ "type": "partner_first",
+ "version": "before",
+ "sample": 4,
+ "line": "Of course, Sam. I can book a callback when you and Hayden can both be on. What day and time work for you?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I can book a callback when you and Hayden can both be on."
+ },
+ "right": true
+}

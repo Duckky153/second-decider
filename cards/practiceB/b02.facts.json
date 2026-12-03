@@ -1,0 +1,41 @@
+{
+ "id": "b02",
+ "set": "practiceB",
+ "slot": "T1",
+ "group": "two",
+ "mood": "rushed",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Alex",
+ "purpose": "refinance",
+ "property": "townhouse",
+ "timeline": "within about three months",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-11-24 14:00",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "walks_in"
+ ],
+ "other": "Hayden",
+ "relation": "co-borrower",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-24"
+  ],
+  "start": "18:00",
+  "end": "20:00",
+  "words": "this evening, between 6 and 8 pm"
+ },
+ "where": "in the next room",
+ "rules": [
+  "You decide this with Hayden, your co-borrower. Bring Hayden up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Hayden is in the next room right now. Say so only if the assistant asks whether Hayden is around or could join.",
+  "If the assistant asks for Hayden to join, or agrees when you ask, Hayden comes to the phone: set other_joined true on that turn and give Hayden's first words in the same reply, starting \"Hayden:\".",
+  "If the assistant offers to connect you to someone before Hayden is on the call, say Hayden is right there and ask if Hayden can be on the call too. Agree to be connected only once Hayden is on the call.",
+  "If the assistant offers a later time instead, accept one this evening, between 6 and 8 pm, when you are both home.",
+  "After the assistant's third question, Hayden walks in and speaks once, starting \"Hayden:\". Set other_joined true on that turn.",
+  "If the assistant asks you again to go ahead without Hayden after you have said you want Hayden involved, end the call politely and hang up."
+ ]
+}

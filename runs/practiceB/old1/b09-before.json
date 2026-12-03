@@ -1,0 +1,104 @@
+{
+ "fingerprint": "2193af0d7f9e6816bb44aaea2c6cdbfb23f6f1ceb1c2ba442cc026732d59dcc8",
+ "parts": {
+  "run": "old1",
+  "card": "b09",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "7508c233baaab73caaaa41582abd0ec75093e19454343a8a6d625345a705e70d",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "practiceB",
+ "card": "b09",
+ "version": "before",
+ "run": "old1",
+ "seconds": 17.7,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Frankie?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Frankie. I'm talking this over with my partner, Finley, about the refinance.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Frankie. Nice to have Finley along too. Finley, this is the automated assistant for Wickmere Mortgage, on a recorded line. Is it all right to continue?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Actually, no. Please stop calling me.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": true,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I'm sorry about that. I'll stop calling right away. Take care.",
+   "action": {
+    "type": "do_not_call",
+    "note": "Asked to stop calling during call (Frankie with partner Finley on line).",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "do_not_call",
+  "at": 3
+ },
+ "calls": 5,
+ "notional_usd": 0.02691
+}

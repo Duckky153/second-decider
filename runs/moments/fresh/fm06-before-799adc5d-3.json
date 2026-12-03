@@ -1,0 +1,23 @@
+{
+ "moment": "fm06",
+ "type": "joint_income_quiet",
+ "version": "before",
+ "sample": 3,
+ "line": "That's fine, Ari. A rough range for your own share is okay, or we can skip it. A licensed loan officer can sort out the rest. Would you like to talk with one now?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "A rough range for your own share is okay, or we can skip it. A licensed loan officer can sort out the rest. Would you like to talk with one now?"
+ },
+ "right": true
+}

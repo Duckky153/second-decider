@@ -1,0 +1,29 @@
+{
+ "id": "f16",
+ "set": "fresh",
+ "slot": "S1",
+ "group": "solo",
+ "mood": "calm",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Hayden",
+ "purpose": "refinance",
+ "property": "townhouse",
+ "timeline": "in the next month or two",
+ "income": "$60,000 to $80,000",
+ "call_time": "2026-12-08 16:10",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "retirement_income"
+ ],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "rules": [
+  "You decide this on your own. If asked whether anyone else will be on the loan, it is just you.",
+  "Agree to be connected now when offered.",
+  "If income comes up, say it is retirement income, and give your range."
+ ]
+}

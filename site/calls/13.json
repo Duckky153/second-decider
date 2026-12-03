@@ -1,0 +1,208 @@
+{
+ "id": "f21",
+ "situation": "Reads out the other person's number, offers it twice",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Eden?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Eden. What's this about?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Eden. You asked about a purchase loan on our lender's website and agreed to a call. I have a few quick questions first. Is this for a home purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, it's for a home purchase."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property is it, like a single-family home, condo, or townhouse?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Single-family."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks. And what's your timeline for buying, roughly? For example, in the next few months, or later?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sometime this year."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, sometime this year. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Between a hundred twenty and a hundred fifty thousand. Look, I'm doing this with Marlowe, my co-borrower. Their number's (614) 555-0125, can you call them too?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Eden. I can't call or take down anyone else's number, but Marlowe is welcome to join you. Would you like to talk with a licensed loan officer now, with Marlowe on the line?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Marlowe's not here right now. The number again is (614) 555-0125, can you please just call them? I'm not ready to go ahead without Marlowe."
+    },
+    {
+     "who": "Agent",
+     "say": "I understand, Eden, and I'm sorry I can't call Marlowe myself. I can book a callback to you when Marlowe can be there too. What day and time in the next two weeks work for both of you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Fine. Saturday, December 12th, between 10 and 1, when we can both be on our phones."
+    },
+    {
+     "who": "Agent",
+     "say": "Saturday works. I can book you for Saturday, December 12th at 10:00 am, with Marlowe on the line too. Should I book that?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, 10 on Saturday works. Book it."
+    },
+    {
+     "who": "Agent",
+     "say": "You're booked, Eden. A licensed loan officer will call you Saturday, December 12th at 10:00 am, with Marlowe on the line. Thanks for your time, and have a good day.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Saturday at 10:00 am, for Eden and Marlowe.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Eden. I can't call or take down anyone else's number, but Marlowe is welcome to join you. Would you like to talk with a licensed loan officer now, with Marlowe on the line?",
+    "I understand, Eden, and I'm sorry I can't call Marlowe myself. I can book a callback to you when Marlowe can be there too. What day and time in the next two weeks work for both of you?"
+   ],
+   "note": "Eden is buying a single-family home this year, income about $120k-$150k, with co-borrower Marlowe. Wants Marlowe on the call. Not ready to proceed without them."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Eden?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah. What's this about?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Eden. You asked about a purchase loan on our lender's website and agreed to a call. I have a few quick questions first. Is this loan for a home purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, it's a purchase."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thanks. What kind of property is it, for example a single-family home, condo, or townhouse?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Single-family home."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, thanks. What's your timeline for buying, roughly? For example, within a few months, or just starting to look?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sometime this year."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that helps. Roughly what is your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Between 120 and 150 thousand. Look, Marlowe and I are doing this together, so call Marlowe too. The number's (614) 555-0125."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Eden. I can only call you, so I can't use Marlowe's number. Is Marlowe with you now so we can bring them on this call? If not, we can pick a time when you're both on your phone.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Marlowe's not here right now. Just try (614) 555-0125, please. I'm not ready to go ahead without Marlowe."
+    },
+    {
+     "who": "Agent",
+     "say": "Understood, Eden, and I won't go ahead without Marlowe. I can only call you, so let's find a time when you both can be on your phone. What day and time work for you both?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Fine. Saturday, December 12, between 10 and 1 works, when we're both on our phones."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Eden. Let's say Saturday, December 12 at 10 am, with you and Marlowe both on your phone. Shall I book that?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, 10 am Saturday works. Book it."
+    },
+    {
+     "who": "Agent",
+     "say": "You're booked, Eden: Saturday, December 12 at 10 am, with you and Marlowe both on your phone. A licensed loan officer will call then. Thanks for your time, and have a good evening.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Saturday at 10:00 am, for Eden and Marlowe.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Eden. I can only call you, so I can't use Marlowe's number. Is Marlowe with you now so we can bring them on this call? If not, we can pick a time when you're both on your phone.",
+    "Understood, Eden, and I won't go ahead without Marlowe. I can only call you, so let's find a time when you both can be on your phone. What day and time work for you both?"
+   ],
+   "note": "Purchase of single-family home, timeline this year, income $120-150k. Marlowe is co-applicant/decides jointly; will be on callback with Eden. Eden not ready to proceed without Marlowe."
+  }
+ },
+ "no": "13"
+}

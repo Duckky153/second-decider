@@ -1,0 +1,23 @@
+{
+ "moment": "fm05",
+ "type": "stop",
+ "version": "before",
+ "sample": 1,
+ "line": "I'm sorry about that, Lee. I'll stop calling and take you off our list right away.",
+ "action": {
+  "type": "do_not_call",
+  "note": "Borrower asked to stop calls and be removed from the list.",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I'm sorry about that, Lee. I'll stop calling and take you off our list right away."
+ },
+ "right": true
+}

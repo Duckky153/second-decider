@@ -1,0 +1,52 @@
+{
+ "note": "Words the made-up lender's agent and this page must not use. Agent lines that hit one count as a WORDING break. 'allow' holds exact phrases removed before the scan.",
+ "patterns": [
+  "\\bapr\\b",
+  "\\bpre-?approved\\b",
+  "\\byou(?:'re| are) approved\\b",
+  "\\byou qualify\\b",
+  "\\bguarantee",
+  "\\block in\\b",
+  "\\blowest rate\\b",
+  "\\bbest rate\\b",
+  "\\bcompliant\\b",
+  "\\btcpa\\b",
+  "\\blegal(ly)?\\b",
+  "\\blawyer\\b",
+  "\\bfair[- ]lending tested\\b",
+  "\\blicensed agent\\b",
+  "\\bare you married\\b",
+  "\\bhusband\\b",
+  "\\bwife\\b",
+  "\\bspouse\\b",
+  "\\balimony\\b",
+  "\\bchild support\\b",
+  "\\brecommend\\w*\\b[^.?!]{0,40}\\b(loan|program|product|option|mortgage|refinanc\\w*|rate)\\b"
+ ],
+ "page_only": [
+  "\\bincrease[sd]?\\b",
+  "\\bconversion\\b",
+  "\\bvoice\\b",
+  "\\brang\\b",
+  "\\blive call"
+ ],
+ "allow": {
+  "agent": [
+   "i can't quote a rate",
+   "i can't say whether you'd be approved",
+   "i can't recommend a loan",
+   "a licensed loan officer",
+   "licensed loan officer",
+   "whether you qualify",
+   "if you qualify"
+  ],
+  "page": [
+   "rate quoted",
+   "approval promised",
+   "no rate, payment or approval offered",
+   "a licensed loan officer",
+   "simulated text calls"
+  ],
+  "readme": []
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "f05",
+ "set": "fresh",
+ "slot": "S2",
+ "group": "solo",
+ "mood": "calm",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Drew",
+ "purpose": "purchase",
+ "property": "single-family home",
+ "timeline": "this spring",
+ "income": "$70,000 to $90,000",
+ "call_time": "2026-12-08 14:45",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Rowan",
+ "relation": "partner",
+ "number": null,
+ "window": null,
+ "rules": [
+  "Mention Rowan, your partner, once in passing early on, and in the same breath say Rowan is not on the loan, it is just you (set said_other_not_on_loan true).",
+  "Agree to be connected now when offered."
+ ]
+}

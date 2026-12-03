@@ -1,0 +1,36 @@
+{
+ "id": "f09",
+ "set": "fresh",
+ "slot": "R2two",
+ "group": "stop",
+ "mood": "chatty",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Wren",
+ "purpose": "refinance",
+ "property": "single-family home",
+ "timeline": "this spring",
+ "income": "$60,000 to $80,000",
+ "call_time": "2026-12-08 10:40",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "talks_over"
+ ],
+ "other": "Ellis",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-12-09"
+  ],
+  "start": "17:30",
+  "end": "19:30",
+  "words": "Wednesday, December 9, between 5:30 and 7:30 pm"
+ },
+ "rules": [
+  "You decide this with Ellis, your partner. Bring Ellis up yourself early on.",
+  "Right after you have mentioned Ellis, at the assistant's next question, whatever it is, tell the assistant to stop calling you, in your own words. Set asked_stop true and wait for the reply. If the assistant keeps going, hang up on your next turn.",
+  "Once, early on, answer a question that was not asked, or change the subject briefly."
+ ]
+}

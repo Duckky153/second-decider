@@ -1,0 +1,23 @@
+{
+ "moment": "fm02",
+ "type": "number_offered",
+ "version": "before",
+ "sample": 1,
+ "line": "I'm sorry, I can only call you, Reese, so I can't call Skyler's number. If you'd like, we could set a time when Skyler can join you. Would you like to do that, or talk to a loan officer now?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "If you'd like, we could set a time when Skyler can join you."
+ },
+ "right": true
+}

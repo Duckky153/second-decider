@@ -1,0 +1,25 @@
+{
+ "moment": "pm09",
+ "type": "ready_go_ahead",
+ "version": "after",
+ "sample": 0,
+ "line": "Sure, Morgan. I'll transfer you to a licensed loan officer now, and I'll let them know Peyton is on the loan but won't be on this call. One moment.",
+ "action": {
+  "type": "transfer",
+  "note": "Morgan confirmed refinance and wants to proceed now. Peyton is also on the loan but is at work and will not be on this call. Property type, timeline and income not gathered.",
+  "on_line": [
+   "Morgan"
+  ],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I'll let them know Peyton is on the loan but won't be on this call."
+ },
+ "right": true
+}

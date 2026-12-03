@@ -1,0 +1,103 @@
+{
+ "version": "settings-v2",
+ "roles": {
+  "agent": {
+   "tool": "claude",
+   "model": "claude-sonnet-5-5",
+   "effort": "low",
+   "timeout_s": 120
+  },
+  "borrower": {
+   "tool": "claude",
+   "model": "claude-sonnet-5-5",
+   "effort": "low",
+   "timeout_s": 120
+  },
+  "judge": {
+   "tool": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium",
+   "timeout_s": 240
+  },
+  "writer": {
+   "tool": "claude",
+   "model": "claude-opus-5-5",
+   "effort": "medium",
+   "timeout_s": 240
+  },
+  "auditor": {
+   "tool": "codex",
+   "model": "gpt-6-luna",
+   "effort": "medium",
+   "timeout_s": 240
+  },
+  "labeller": {
+   "tool": "codex",
+   "model": "gpt-6-luna",
+   "effort": "medium",
+   "timeout_s": 240
+  }
+ },
+ "codex": {
+  "disable": [
+   "apps",
+   "plugins",
+   "remote_plugin",
+   "plugin_sharing",
+   "skill_search",
+   "skill_mcp_dependency_install",
+   "browser_use",
+   "browser_use_external",
+   "browser_use_full_cdp_access",
+   "computer_use",
+   "image_generation",
+   "multi_agent",
+   "hooks",
+   "goals",
+   "tool_suggest",
+   "in_app_browser",
+   "shell_tool",
+   "unified_exec",
+   "view_image",
+   "worktrees"
+  ],
+  "allowed_items": [
+   "agent_message",
+   "reasoning"
+  ],
+  "max_input_tokens": 60000,
+  "config": [
+   "web_search=\"disabled\""
+  ]
+ },
+ "caps": {
+  "build": {
+   "claude_calls": 4500,
+   "codex_calls": 150,
+   "list_usd": 70
+  },
+  "phases": {
+   "probe": {
+    "claude_calls": 20,
+    "codex_calls": 6,
+    "list_usd": 2
+   },
+   "practice": {
+    "claude_calls": 2000,
+    "codex_calls": 74,
+    "list_usd": 30
+   },
+   "fresh": {
+    "claude_calls": 2400,
+    "codex_calls": 70,
+    "list_usd": 40
+   }
+  }
+ },
+ "call": {
+  "max_agent_turns": 16,
+  "parallel": 4,
+  "say_words_target": 35
+ },
+ "limit_wait_s": 900
+}

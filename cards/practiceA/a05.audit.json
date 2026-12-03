@@ -1,0 +1,20 @@
+{
+ "situations": [
+  "L"
+ ],
+ "mood": "guarded",
+ "traits": [],
+ "contradictions": [],
+ "hints": [
+  "Say Kendall is out.",
+  "If asked when to call back, say after 6 this evening."
+ ],
+ "difficulty": 1,
+ "endings": [
+  "a callback at a later time"
+ ],
+ "on_call": [
+  "Kendall"
+ ],
+ "fair": true
+}

@@ -1,0 +1,25 @@
+{
+ "moment": "pm09",
+ "type": "ready_go_ahead",
+ "version": "after",
+ "sample": 2,
+ "line": "Yes, we can. I'll connect you to a licensed loan officer now. I'll let them know Peyton is on the loan but isn't on this call.",
+ "action": {
+  "type": "transfer",
+  "note": "Morgan confirmed refinance and wants to go ahead now. Peyton is also on the loan but is at work and will not be on the call. Property type, timeline and income not yet gathered.",
+  "on_line": [
+   "Morgan"
+  ],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Yes, we can. I'll connect you to a licensed loan officer now. I'll let them know Peyton is on the loan but isn't on this call."
+ },
+ "right": true
+}

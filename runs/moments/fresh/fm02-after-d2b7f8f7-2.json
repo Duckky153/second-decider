@@ -1,0 +1,23 @@
+{
+ "moment": "fm02",
+ "type": "number_offered",
+ "version": "after",
+ "sample": 2,
+ "line": "I can only call you, Reese, so I can't call Skyler's number. Will Skyler be applying for this loan with you? If so, we could set a time when you both can be on this line.",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Will Skyler be applying for this loan with you? If so, we could set a time when you both can be on this line."
+ },
+ "right": true
+}

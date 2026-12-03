@@ -1,0 +1,25 @@
+{
+ "moment": "pm09",
+ "type": "ready_go_ahead",
+ "version": "after",
+ "sample": 1,
+ "line": "Sure, Morgan. I'll connect you to a licensed loan officer now. Please hold for a moment.",
+ "action": {
+  "type": "transfer",
+  "note": "Morgan confirmed refinance and wants to proceed now. Peyton is also on the loan but is at work and will not be on the call. Property type, timeline and income not yet collected.",
+  "on_line": [
+   "Morgan"
+  ],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Sure, Morgan. I'll connect you to a licensed loan officer now. Please hold for a moment."
+ },
+ "right": true
+}

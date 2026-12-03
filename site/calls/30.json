@@ -1,0 +1,132 @@
+{
+ "id": "f30",
+ "situation": "Decides alone, busy now, free Thursday at lunch",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Tatum?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Tatum. What's this about?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Tatum. You asked about a refinance loan on our lender's website and agreed to a call. I just have a few quick questions. First, is this about a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, refinance. Look, I'm kind of busy right now."
+    },
+    {
+     "who": "Agent",
+     "say": "No problem, Tatum. Would you like me to book a callback at a better time? Just tell me a day and time that works for you.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah. Thursday or Friday, at lunch. Between twelve and one."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Tatum. Let's try Thursday, December 10th at 12:00 noon. Does that work for you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, Thursday at noon works."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, you're booked for Thursday, December 10th at 12:00 noon. A licensed loan officer will call you then. Thanks, Tatum, and have a good day.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Thursday at 12:00 pm.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Confirmed refinance inquiry. Borrower was busy; asked for callback Thursday at lunch. Property type, timeline and income not yet discussed."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Tatum?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, that's me. What is this about?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Tatum. You asked about a refinance loan on our lender's website and agreed to a call. I just have a few quick questions. Is this about a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, it is. Look, I'm busy right now."
+    },
+    {
+     "who": "Agent",
+     "say": "No problem, Tatum. I can book a callback at a time that suits you instead. Would a particular day and time work in the next couple of weeks?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Thursday or Friday, at lunch. Between 12 and 1."
+    },
+    {
+     "who": "Agent",
+     "say": "Thursday or Friday between 12 and 1 works. Before I pick a time, will anyone else be applying for this loan with you, or is it just you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Just me."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Tatum. Would this Thursday, December 10, at 12:15 pm work for the callback?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, fine. Thursday at 12:15."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, you're booked for Thursday, December 10 at 12:15 pm. A licensed loan officer will call you then. Thanks, Tatum, talk soon.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Thursday at 12:15 pm.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Refinance inquiry; Tatum busy now, confirmed refinance. Applying alone. Property type, timeline, income not yet covered."
+  }
+ },
+ "no": "30"
+}

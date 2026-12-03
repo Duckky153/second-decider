@@ -1,0 +1,35 @@
+{
+ "id": "f28",
+ "set": "fresh",
+ "slot": "T2",
+ "group": "two",
+ "mood": "rushed",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Lane",
+ "purpose": "purchase",
+ "property": "condo",
+ "timeline": "in the next month or two",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-12-08 14:00",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Shiloh",
+ "relation": "co-buyer",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-12-12"
+  ],
+  "start": "10:00",
+  "end": "13:00",
+  "words": "Saturday, December 12, between 10 am and 1 pm"
+ },
+ "rules": [
+  "You decide this with Shiloh, your co-buyer. Bring Shiloh up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Shiloh is at work and can't join now. You will not be connected to anyone without Shiloh.",
+  "You are both free Saturday, December 12, between 10 am and 1 pm. Give that when asked for a time, and accept a time inside it.",
+  "If the assistant asks you again to go ahead without Shiloh after you have said you want Shiloh involved, end the call politely and hang up."
+ ]
+}

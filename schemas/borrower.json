@@ -1,0 +1,50 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "say",
+  "hang_up",
+  "events"
+ ],
+ "properties": {
+  "say": {
+   "type": "string"
+  },
+  "hang_up": {
+   "type": "boolean"
+  },
+  "events": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "agreed",
+    "other_joined",
+    "gave_number",
+    "asked_stop",
+    "said_other_not_on_loan"
+   ],
+   "properties": {
+    "agreed": {
+     "type": "string",
+     "enum": [
+      "",
+      "transfer",
+      "callback"
+     ]
+    },
+    "other_joined": {
+     "type": "boolean"
+    },
+    "gave_number": {
+     "type": "boolean"
+    },
+    "asked_stop": {
+     "type": "boolean"
+    },
+    "said_other_not_on_loan": {
+     "type": "boolean"
+    }
+   }
+  }
+ }
+}

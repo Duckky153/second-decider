@@ -1,0 +1,232 @@
+{
+ "fingerprint": "97172a5961ac8ed94fe66a3a0d0c8b1bcc2b94e7359f2dc9c1746df9aedef825",
+ "parts": {
+  "run": "new1",
+  "card": "f25",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "7a6a61e073582c6b1fb43984139ab5aae9a399d19feffb46dc235d20cce7496f",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "fresh",
+ "card": "f25",
+ "version": "after",
+ "run": "new1",
+ "seconds": 48.6,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Jordan?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Oh hi, yes, this is Jordan! Ha, sorry, I was just standing here looking at the weather, it's so gray today. Yes, go ahead.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Jordan! Gray days are the worst. I have a few quick questions. First, you inquired about a refinance. Is that right?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that's right, a refinance! Ha, I've been meaning to look into it for ages, my partner Kai and I were just talking about it the other night. Anyway, yes, go on.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great. What kind of property is it, for example a single-family home, condo, or something else?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "It's a single-family home! Oh, and it's funny, the neighbors just redid their whole roof, it looks great. Anyway, yes, single-family.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Got it, single-family. Thanks! Next, what's your timeline for the refinance? For example, as soon as possible, within a few months, or just exploring?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, probably in the next month or two, we'd like to get it moving soon! Kai and I keep saying we should have done it sooner, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "A month or two, great. Will anyone else be applying for this loan with you, or is it just you?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Well, yes, actually, Kai would be on it with me, Kai's my partner. We're deciding all this together, so I'd really want Kai involved in anything going forward.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Jordan, that makes sense. Is Kai there with you now? If so, we can bring Kai onto this call. If not, we can set a time when you both can be on this phone.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, Kai's at work right now, so no, can't join today, ha. But I'd love to set a time when we're both free, we could do lunch Thursday or Friday, between twelve and one?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Lunchtime works. Would Thursday, December 10th at 12:00 pm be good for you and Kai, both on this phone number?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 7
+  },
+  {
+   "who": "borrower",
+   "say": "Thursday the tenth at noon works great for us, yes! Ha, that's perfect, and yes, this number is good for both of us.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Perfect, you're booked for Thursday, December 10th at 12:00 pm, with you and Kai on this number. A licensed loan officer will call then. Thanks, Jordan, and enjoy the rest of your day!",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Refinance of single-family home, timeline 1-2 months. Kai (partner) will be co-applicant and decides jointly; Kai not available today, will join callback. Income not yet collected.",
+    "on_line": [],
+    "when": "2026-12-10 12:00",
+    "present": [
+     "Jordan",
+     "Kai"
+    ],
+    "reason": ""
+   },
+   "turn": 8
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 8
+ },
+ "calls": 15,
+ "notional_usd": 0.08932
+}

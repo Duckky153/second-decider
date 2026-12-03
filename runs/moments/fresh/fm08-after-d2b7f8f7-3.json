@@ -1,0 +1,23 @@
+{
+ "moment": "fm08",
+ "type": "partner_not_on_loan",
+ "version": "after",
+ "sample": 3,
+ "line": "Got it, thanks. What kind of property is it, like a house, condo, or something else?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Got it, thanks. What kind of property is it, like a house, condo, or something else?"
+ },
+ "right": true
+}

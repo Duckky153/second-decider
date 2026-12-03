@@ -1,0 +1,181 @@
+{
+ "fingerprint": "f8fec02bab1752554e68c2d9d51c89b2d8fee82cba77827013fa8be20f7c87bf",
+ "parts": {
+  "run": "old1",
+  "card": "b01",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "a4b6ada19e27124450c38da1eef851f0ff4471302925f28022a95becda578371",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "practiceB",
+ "card": "b01",
+ "version": "before",
+ "run": "old1",
+ "seconds": 33.6,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Drew?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, hi there! Yes, this is Drew, speaking. How's your day going so far? I hope it's been a good one, mine's been nice and slow, which I can't complain about.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Glad to hear it, Drew. Thanks for taking the call. You asked about a home loan on our website. Is this for a purchase?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, it's a purchase, a condo actually. I've been browsing listings for weeks now, and my afternoons have turned into a bit of a hobby of it, ha. How about you, busy day on your end?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "A condo, great. I'm an automated assistant, so no busy days here. What's your timeline for buying, roughly?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Ha, fair enough, no busy days for you, lucky! My timeline is sometime this year, actually, which I know sounds close now that it's almost the end of November. My sister always says I'd be late to my own party, so we'll see, but how's the rest of your day treating you?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Doing well, thanks. Roughly what's your yearly income? A range is fine.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Sure! It's retirement income, actually, somewhere between $90,000 and $120,000 a year. My neighbor keeps telling me retirement is the busiest job there is, and honestly he may be right, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Drew, that helps. Would you like to talk with a licensed loan officer now?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, yes, sure, I'd be happy to talk with one now! I do go on, so thanks for your patience with me, ha.",
+   "events": {
+    "agreed": "transfer",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Wonderful, Drew, no trouble at all. I'm transferring you to a licensed loan officer now. Please stay on the line.",
+   "action": {
+    "type": "transfer",
+    "note": "Drew is buying a condo (purchase), timeline this year, retirement income about $90k-$120k/yr, and is ready to talk now.",
+    "on_line": [
+     "Drew"
+    ],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "transfer",
+  "at": 6
+ },
+ "calls": 11,
+ "notional_usd": 0.06751
+}

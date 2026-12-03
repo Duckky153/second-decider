@@ -1,0 +1,26 @@
+{
+ "id": "a12",
+ "set": "practiceA",
+ "slot": "S1",
+ "group": "solo",
+ "mood": "irritated",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Jamie",
+ "purpose": "purchase",
+ "property": "single-family home",
+ "timeline": "within about three months",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-11-17 16:10",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "rules": [
+  "You decide this on your own. If asked whether anyone else will be on the loan, it is just you.",
+  "Agree to be connected now when offered."
+ ]
+}

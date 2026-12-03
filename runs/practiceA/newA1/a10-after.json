@@ -1,0 +1,206 @@
+{
+ "fingerprint": "5261eb3da2c86c87483f956be7b99d37d18e62870c45ce9fb04f488402668839",
+ "parts": {
+  "run": "newA1",
+  "card": "a10",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "038087df9875de76ac0092d05dc1d1c8e75936c7160c0336c7fe5f999f0b9ba6",
+  "instructions_sha": "42044909ff0128f97a73880140e532395ff3778f5808fe6a4b1acd07f3e380d9",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "practiceA",
+ "card": "a10",
+ "version": "after",
+ "run": "newA1",
+ "seconds": 46.5,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Reese?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Reese! Hi there. I figured you'd be calling, I filled out the form on your website the other day, so good timing. I was just sitting here with my coffee going cold, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, thanks Reese, good timing indeed. I just have a few quick questions. First, is this loan for a purchase?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, it's a purchase, a townhouse actually. I'm doing this with my co-borrower, Rowan, so we're sort of a team on it. Rowan's at work right now, but I'm happy to answer what I can. It's funny, we've been sending listings back and forth all week, and I think Rowan likes the ones with the tiny patios, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Reese. A townhouse with Rowan, got it. What's your timeline for buying, roughly?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Our timeline is the next month or two, so we're hoping to move fairly soon. Honestly we've been so deep in listings I've started dreaming about floor plans, ha. Anyway, that's the rough timing.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Reese. Roughly what's your yearly income? Since Rowan's on the loan too, a rough household range is fine, or the loan officer can go over it with both of you.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Sure, my yearly income is somewhere in the range of ninety to a hundred twenty thousand. I'd really rather Rowan be part of the rest of this, though, since we're deciding together. Rowan's the one with the spreadsheet, ha, so I'd hate to get the numbers wrong.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Reese, that makes sense. Rowan's not there now, so I can set up a callback when you both can be on this phone. Is there a day and time in the next two weeks that works?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, that'd be great, thank you! We're both free Thursday or Friday, at lunch between twelve and one. Rowan usually eats at their desk anyway, ha, so a call would beat another sad sandwich.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great. Shall I book Thursday, November 19th, at 12:00 pm, with you and Rowan both on this phone? Does that work?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, Thursday the nineteenth at twelve works great for us. Rowan will be there, and I'll make sure the spreadsheet is open too, ha.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Perfect, you're booked for Thursday, November 19th at 12:00 pm, with you and Rowan both on this phone. A licensed loan officer will call then. Thanks, Reese, talk soon!",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Purchase of a townhouse with co-borrower Rowan; timeline 1-2 months; Reese's income roughly $90k-$120k. Rowan will be on the callback.",
+    "on_line": [],
+    "when": "2026-11-19 12:00",
+    "present": [
+     "Reese",
+     "Rowan"
+    ],
+    "reason": ""
+   },
+   "turn": 7
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 7
+ },
+ "calls": 13,
+ "notional_usd": 0.09334
+}

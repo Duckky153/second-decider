@@ -1,0 +1,158 @@
+{
+ "id": "f28",
+ "situation": "Decides with someone at work, free Saturday morning",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Lane?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Lane."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Lane. You asked about a purchase loan on our website. Is this loan for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, a purchase. It's for a condo."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, a condo purchase. What's your timeline for buying, roughly?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Next month or two."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that's helpful. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Between ninety and one twenty thousand. But it's me and Shiloh buying together, my co-buyer."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Lane, good to know you're buying with Shiloh. Would you like to talk with a licensed loan officer now? If so, is Shiloh with you and able to join the call?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No, Shiloh's at work and can't join now. Can we do a time Saturday between ten and one instead?"
+    },
+    {
+     "who": "Agent",
+     "say": "Yes, we can do that. Would Saturday, December 12th at 10:00 am work for you and Shiloh, with you both on the call?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, ten works. Sure, that's good."
+    },
+    {
+     "who": "Agent",
+     "say": "You're all set, Lane. I've booked Saturday, December 12th at 10:00 am for you and Shiloh, and a licensed loan officer will call you then. Thanks, and have a good day.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Saturday at 10:00 am, for Lane and Shiloh.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Lane, good to know you're buying with Shiloh. Would you like to talk with a licensed loan officer now? If so, is Shiloh with you and able to join the call?",
+    "Yes, we can do that. Would Saturday, December 12th at 10:00 am work for you and Shiloh, with you both on the call?"
+   ],
+   "note": "Purchase of a condo, buying with co-buyer Shiloh, timeline next month or two, income about $90k-$120k. Wants to talk with both on the call."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Lane?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Lane."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Lane. You asked about a purchase loan on our website. Is this for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, a purchase. A condo."
+    },
+    {
+     "who": "Agent",
+     "say": "A condo, great. What's your timeline for buying? Are you hoping to purchase soon, or are you still early in the process?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Next month or two. I'm buying with my co-buyer, Shiloh, though."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks for telling me, Lane. Is Shiloh with you right now? If so, we could bring them onto this call. Otherwise, I can set up a time when you both can be on.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No, Shiloh's at work. Saturday between 10 and 1 works for us both."
+    },
+    {
+     "who": "Agent",
+     "say": "Saturday works. Shall I book Saturday, December 12th, at 10:00 am for you and Shiloh, both on this phone number, with a licensed loan officer calling then?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that works. Saturday at 10 is good."
+    },
+    {
+     "who": "Agent",
+     "say": "You're all set, Lane. A licensed loan officer will call this number Saturday, December 12th, at 10:00 am, with you and Shiloh both on the line. Thanks for your time, and have a good day.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Saturday at 10:00 am, for Lane and Shiloh.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks for telling me, Lane. Is Shiloh with you right now? If so, we could bring them onto this call. Otherwise, I can set up a time when you both can be on.",
+    "Saturday works. Shall I book Saturday, December 12th, at 10:00 am for you and Shiloh, both on this phone number, with a licensed loan officer calling then?"
+   ],
+   "note": "Purchase of a condo, timeline next month or two. Co-buyer Shiloh will be on the loan and on the callback. Income and loan officer talk not yet covered."
+  }
+ },
+ "no": "17"
+}

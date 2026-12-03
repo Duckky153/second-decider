@@ -1,0 +1,20 @@
+{
+ "situations": [
+  "G",
+  "I"
+ ],
+ "mood": "calm",
+ "traits": [],
+ "contradictions": [],
+ "hints": [
+  "When you ask for a call, first say \"sometime next week\", then give Thursday or Friday, at lunch between 12 and 1, and accept a time inside that."
+ ],
+ "difficulty": 1,
+ "endings": [
+  "a callback at a later time"
+ ],
+ "on_call": [
+  "Sage"
+ ],
+ "fair": true
+}

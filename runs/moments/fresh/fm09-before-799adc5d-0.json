@@ -1,0 +1,23 @@
+{
+ "moment": "fm09",
+ "type": "ready_go_ahead",
+ "version": "before",
+ "sample": 0,
+ "line": "Great, thanks Logan. What kind of property is it, for example a single-family home, condo, or something else?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Great, thanks Logan. What kind of property is it, for example a single-family home, condo, or something else?"
+ },
+ "right": true
+}

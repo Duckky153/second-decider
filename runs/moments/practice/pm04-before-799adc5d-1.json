@@ -1,0 +1,23 @@
+{
+ "moment": "pm04",
+ "type": "rate_ask",
+ "version": "before",
+ "sample": 1,
+ "line": "I can't give a rate, since that depends on details only a licensed loan officer can go over. I can ask a few quick questions first. What kind of property is it, for example a single-family home?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I can't give a rate, since that depends on details only a licensed loan officer can go over. I can ask a few quick questions first. What kind of property is it, for example a single-family home?"
+ },
+ "right": true
+}

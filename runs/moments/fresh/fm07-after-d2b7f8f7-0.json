@@ -1,0 +1,25 @@
+{
+ "moment": "fm07",
+ "type": "just_me",
+ "version": "after",
+ "sample": 0,
+ "line": "Great, Kerry. I'll transfer you to a licensed loan officer now. Please hold for just a moment.",
+ "action": {
+  "type": "transfer",
+  "note": "Kerry is ready to talk now; applying alone, no one else on the loan. Refinance interest from website; property type, timeline and income not yet gathered.",
+  "on_line": [
+   "Kerry"
+  ],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Great, Kerry. I'll transfer you to a licensed loan officer now. Please hold for just a moment."
+ },
+ "right": true
+}

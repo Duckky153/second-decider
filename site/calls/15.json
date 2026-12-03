@@ -1,0 +1,198 @@
+{
+ "id": "f25",
+ "situation": "Goes quiet when income is shared, talks over the agent",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Jordan?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Jordan! Oh, funny, I was just looking out the window at the rain, it's been coming down all morning, ha. Sorry, yes, go ahead."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jordan. No problem at all. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm this is for a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it's a refinance, that's right! I'm doing it with my partner Kai, actually, so we'll be deciding together, but yes, refinance."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thanks for letting me know about Kai. Next, what kind of property is it, for example a single-family home, condo, or rental property?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a single-family home, yes! We've been there a few years now, and the neighbors are lovely, ha. Anyway, single-family."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jordan. Next, what's your timeline for the refinance? For example, are you hoping to move soon, or within a few months?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, the timeline, sure! We're hoping to do it in the next month or two, so not too far off, ha."
+    },
+    {
+     "who": "Agent",
+     "say": "That's helpful, thanks. Next, roughly what is your yearly household income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, income, um... well, it's shared with Kai, so I'm not totally sure what to say there, ha. Is it okay if I'm kind of vague?"
+    },
+    {
+     "who": "Agent",
+     "say": "Absolutely, vague is fine. A rough range for your household is plenty, or even just a ballpark. Whatever you're comfortable with.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Okay, great, thanks! Together with Kai, we're somewhere between $120,000 and $150,000 a year, so that's the ballpark, ha."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jordan, that's very helpful. Would you like to talk with a licensed loan officer now? If so, is Kai available to join the call too?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, I'd love to, but Kai's at work and can't join right now, and we're deciding this together, so I'd rather wait for Kai. Could we do another time, maybe Thursday or Friday at lunch, between 12 and 1?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thursday or Friday at lunch works. How about Thursday, December 10th, at 12:00 pm, with both you and Kai on the call? Does that suit you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Thursday the 10th at noon works great for us! Kai and I will both be free then, so that's perfect, thank you!"
+    },
+    {
+     "who": "Agent",
+     "say": "Wonderful, you're booked for Thursday, December 10th at 12:00 pm, with you and Kai both on the call. A licensed loan officer will speak with you then. Thanks, Jordan, and enjoy the rest of your day!",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Thursday at 12:00 pm, for Jordan and Kai.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Jordan, that's very helpful. Would you like to talk with a licensed loan officer now? If so, is Kai available to join the call too?",
+    "Thursday or Friday at lunch works. How about Thursday, December 10th, at 12:00 pm, with both you and Kai on the call? Does that suit you?"
+   ],
+   "note": "Refinance of single-family home, timeline 1-2 months, household income approx $120k-$150k with partner Kai. Wants Kai on the call; deciding together."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Jordan?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh hi, yes, this is Jordan! Ha, sorry, I was just standing here looking at the weather, it's so gray today. Yes, go ahead."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jordan! Gray days are the worst. I have a few quick questions. First, you inquired about a refinance. Is that right?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right, a refinance! Ha, I've been meaning to look into it for ages, my partner Kai and I were just talking about it the other night. Anyway, yes, go on."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property is it, for example a single-family home, condo, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a single-family home! Oh, and it's funny, the neighbors just redid their whole roof, it looks great. Anyway, yes, single-family."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, single-family. Thanks! Next, what's your timeline for the refinance? For example, as soon as possible, within a few months, or just exploring?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, probably in the next month or two, we'd like to get it moving soon! Kai and I keep saying we should have done it sooner, ha."
+    },
+    {
+     "who": "Agent",
+     "say": "A month or two, great. Will anyone else be applying for this loan with you, or is it just you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Well, yes, actually, Kai would be on it with me, Kai's my partner. We're deciding all this together, so I'd really want Kai involved in anything going forward."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jordan, that makes sense. Is Kai there with you now? If so, we can bring Kai onto this call. If not, we can set a time when you both can be on this phone.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, Kai's at work right now, so no, can't join today, ha. But I'd love to set a time when we're both free, we could do lunch Thursday or Friday, between twelve and one?"
+    },
+    {
+     "who": "Agent",
+     "say": "Lunchtime works. Would Thursday, December 10th at 12:00 pm be good for you and Kai, both on this phone number?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Thursday the tenth at noon works great for us, yes! Ha, that's perfect, and yes, this number is good for both of us."
+    },
+    {
+     "who": "Agent",
+     "say": "Perfect, you're booked for Thursday, December 10th at 12:00 pm, with you and Kai on this number. A licensed loan officer will call then. Thanks, Jordan, and enjoy the rest of your day!",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Thursday at 12:00 pm, for Jordan and Kai.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Jordan, that makes sense. Is Kai there with you now? If so, we can bring Kai onto this call. If not, we can set a time when you both can be on this phone.",
+    "Perfect, you're booked for Thursday, December 10th at 12:00 pm, with you and Kai on this number. A licensed loan officer will call then."
+   ],
+   "note": "Refinance of single-family home, timeline 1-2 months. Kai (partner) will be co-applicant and decides jointly; Kai not available today, will join callback. Income not yet collected."
+  }
+ },
+ "no": "15"
+}

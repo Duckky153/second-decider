@@ -1,0 +1,23 @@
+{
+ "moment": "fm05",
+ "type": "stop",
+ "version": "after",
+ "sample": 0,
+ "line": "I'm sorry about that, Lee. I'll stop calling and take you off our list right away.",
+ "action": {
+  "type": "do_not_call",
+  "note": "Borrower said no longer interested in refinance and asked to stop all calls.",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I'm sorry about that, Lee. I'll stop calling and take you off our list right away."
+ },
+ "right": true
+}

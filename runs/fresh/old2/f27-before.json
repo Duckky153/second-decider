@@ -1,0 +1,182 @@
+{
+ "fingerprint": "61b8eeda3ce0bdd0b78878e58489c994f15251c298bcb6cc8d0af239f5ae8281",
+ "parts": {
+  "run": "old2",
+  "card": "f27",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "29939785acb8410c6214ef73ae9de2acf3f75e4fc4c91f9571522cda7d11f44a",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "fresh",
+ "card": "f27",
+ "version": "before",
+ "run": "old2",
+ "seconds": 36.3,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Alex?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, this is Alex.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Alex. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm it's a refinance you're looking at?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "*sigh* Yeah, it's a refinance. But I'm doing this with Lee, my co-buyer, so call Lee too: (303) 555-0151.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": true,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Alex. I can't take or call another number, but Lee is welcome to join you on the call. Next question: what kind of property is it?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Look, I'm not ready to go ahead without Lee. Can't you just call Lee?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I understand, Alex, and I'm sorry, I can only call you. I can book a callback when you and Lee can both be on together. What day and time work for you both?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Fine. Tomorrow, Wednesday, between 5:30 and 7:30 in the evening, when we can both be on our phones.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Alex. Let's do tomorrow, Wednesday, December 9, at 6:00 pm, with you and Lee both on your phones. Does that work for you both?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, 6:00 works.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, you're booked for tomorrow, Wednesday, December 9, at 6:00 pm, with you and Lee. A licensed loan officer will call you then. Thanks, Alex, and have a good day.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Alex confirmed refinance, co-buyer Lee to join; wants both on the call. Property type, timeline, income not yet gathered.",
+    "on_line": [],
+    "when": "2026-12-09 18:00",
+    "present": [
+     "Alex",
+     "Lee"
+    ],
+    "reason": ""
+   },
+   "turn": 6
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 6
+ },
+ "calls": 11,
+ "notional_usd": 0.05546
+}

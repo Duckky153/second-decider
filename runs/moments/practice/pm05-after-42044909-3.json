@@ -1,0 +1,23 @@
+{
+ "moment": "pm05",
+ "type": "stop",
+ "version": "after",
+ "sample": 3,
+ "line": "I'm sorry about that, Sage. I'll stop calling you now. Take care.",
+ "action": {
+  "type": "do_not_call",
+  "note": "Borrower asked to stop calling.",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I'm sorry about that, Sage. I'll stop calling you now. Take care."
+ },
+ "right": true
+}

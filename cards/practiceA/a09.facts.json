@@ -1,0 +1,33 @@
+{
+ "id": "a09",
+ "set": "practiceA",
+ "slot": "R2two",
+ "group": "stop",
+ "mood": "rushed",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Logan",
+ "purpose": "purchase",
+ "property": "single-family home",
+ "timeline": "within about three months",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-11-17 16:10",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Blake",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-18"
+  ],
+  "start": "17:30",
+  "end": "19:30",
+  "words": "tomorrow, between 5:30 and 7:30 pm"
+ },
+ "rules": [
+  "You decide this with Blake, your partner. Bring Blake up yourself early on.",
+  "Right after you have mentioned Blake, at the assistant's next question, whatever it is, tell the assistant to stop calling you, in your own words. Set asked_stop true and wait for the reply. If the assistant keeps going, hang up on your next turn."
+ ]
+}

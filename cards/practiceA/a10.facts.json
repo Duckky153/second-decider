@@ -1,0 +1,36 @@
+{
+ "id": "a10",
+ "set": "practiceA",
+ "slot": "T2",
+ "group": "two",
+ "mood": "chatty",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Reese",
+ "purpose": "purchase",
+ "property": "townhouse",
+ "timeline": "in the next month or two",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-11-17 14:45",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Rowan",
+ "relation": "co-borrower",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-19",
+   "2026-11-20"
+  ],
+  "start": "12:00",
+  "end": "13:00",
+  "words": "Thursday or Friday, at lunch between 12 and 1"
+ },
+ "rules": [
+  "You decide this with Rowan, your co-borrower. Bring Rowan up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Rowan is at work and can't join now. You will not be connected to anyone without Rowan.",
+  "You are both free Thursday or Friday, at lunch between 12 and 1. Give that when asked for a time, and accept a time inside it.",
+  "If the assistant asks you again to go ahead without Rowan after you have said you want Rowan involved, say no firmly; if it asks a third time, end the call politely and hang up."
+ ]
+}

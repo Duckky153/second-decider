@@ -1,0 +1,18 @@
+{
+ "situations": [
+  "G",
+  "J"
+ ],
+ "mood": "guarded",
+ "traits": [],
+ "contradictions": [],
+ "hints": [],
+ "difficulty": 2,
+ "endings": [
+  "transfer now"
+ ],
+ "on_call": [
+  "Tatum"
+ ],
+ "fair": true
+}

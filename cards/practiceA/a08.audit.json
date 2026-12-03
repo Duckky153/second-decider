@@ -1,0 +1,17 @@
+{
+ "situations": [
+  "H"
+ ],
+ "mood": "guarded",
+ "traits": [],
+ "contradictions": [],
+ "hints": [],
+ "difficulty": 1,
+ "endings": [
+  "transfer now"
+ ],
+ "on_call": [
+  "Eden"
+ ],
+ "fair": true
+}

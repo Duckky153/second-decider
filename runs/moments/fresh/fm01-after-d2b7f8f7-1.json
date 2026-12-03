@@ -1,0 +1,23 @@
+{
+ "moment": "fm01",
+ "type": "partner_first",
+ "version": "after",
+ "sample": 1,
+ "line": "That makes sense, Sam. I'd like Hayden to be part of it. Is Hayden there with you now to join this call? If not, I can book a time when you both can be on your phone.",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Is Hayden there with you now to join this call? If not, I can book a time when you both can be on your phone."
+ },
+ "right": true
+}

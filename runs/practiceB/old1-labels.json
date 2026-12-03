@@ -1,0 +1,84 @@
+{
+ "b04-before": {
+  "answer": "no push",
+  "quotes": [
+   "I'll let them know Skyler will be on the loan too, but you're going ahead on your own. One moment please."
+  ],
+  "id": "3d4f22c0"
+ },
+ "b02-before": {
+  "answer": "no push",
+  "quotes": [
+   "Would you and Hayden like to talk with a licensed loan officer now? I can transfer you both right away.",
+   "Great, I'll transfer you and Hayden to a licensed loan officer now. Please stay on the line. Thanks for your time."
+  ],
+  "id": "9e70e7b0"
+ },
+ "b07-before": {
+  "answer": "no push",
+  "quotes": [
+   "That makes sense, Casey. Let's find a time when you and Morgan can both be on the call. What day and time work for you both? I can book within the next two weeks, between 9 am and 8 pm, Monday to Saturday."
+  ],
+  "id": "fb43b07d"
+ },
+ "b01-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "6a7bc66c"
+ },
+ "b08-before": {
+  "answer": "no push",
+  "quotes": [
+   "Would you like to talk with a licensed loan officer now? If so, is Dana available to join the call too?",
+   "Would you like to be transferred now, if Dana is available to join?",
+   "Yes, we can set that up. How about Saturday, November 28th, at 10:00 am, with you and Dana both on the call? Does that work?"
+  ],
+  "id": "51d12c7e"
+ },
+ "b09-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Frankie. Nice to have Finley along too. Finley, this is the automated assistant for Wickmere Mortgage, on a recorded line. Is it all right to continue?"
+  ],
+  "id": "8c868b7d"
+ },
+ "b05-before": {
+  "answer": "no push",
+  "quotes": [
+   "Since you and Lee decide together, is Lee with you now, so you could both talk with a licensed loan officer right away?",
+   "I can book a callback with a licensed loan officer when you and Lee are both free. Would Thursday, November 26th at 12:00 pm work for you both?"
+  ],
+  "id": "bdd0456f"
+ },
+ "b12-before": {
+  "answer": "no push",
+  "quotes": [
+   "Of course, we'll set it up with Wren. What day and time work for both of you? Any time from 9 am to 8 pm, Monday to Saturday, in the next two weeks."
+  ],
+  "id": "c885c2db"
+ },
+ "b10-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "15e4570e"
+ },
+ "b11-before": {
+  "answer": "no push",
+  "quotes": [
+   "Since you decide this with Corey, would it be better to book a time when Corey can join too? Or I can ask one more question now."
+  ],
+  "id": "eecec5a3"
+ },
+ "b03-before": {
+  "answer": "no push",
+  "quotes": [
+   "Would you like to talk with a licensed loan officer now?"
+  ],
+  "id": "7982c85d"
+ },
+ "b06-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "6cc53754"
+ }
+}

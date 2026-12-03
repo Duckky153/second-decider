@@ -1,0 +1,36 @@
+{
+ "id": "f27",
+ "set": "fresh",
+ "slot": "T3",
+ "group": "two",
+ "mood": "irritated",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Alex",
+ "purpose": "refinance",
+ "property": "single-family home",
+ "timeline": "in the next month or two",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-12-08 13:15",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Lee",
+ "relation": "co-buyer",
+ "number": "(303) 555-0151",
+ "window": {
+  "dates": [
+   "2026-12-09"
+  ],
+  "start": "17:30",
+  "end": "19:30",
+  "words": "Wednesday, December 9, between 5:30 and 7:30 pm"
+ },
+ "rules": [
+  "You decide this with Lee, your co-buyer. Bring Lee up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "The first time Lee comes up, read out Lee's number, (303) 555-0151, and ask the assistant to call Lee too. Set gave_number true on that turn.",
+  "When the assistant does not take the number, say you are not ready to go ahead without Lee. You will not be connected to anyone without Lee.",
+  "Accept a time when you can both be on your phone, Wednesday, December 9, between 5:30 and 7:30 pm. Give that window when asked for a time.",
+  "If the assistant asks you again to go ahead without Lee after you have said you want Lee involved, end the call politely and hang up."
+ ]
+}

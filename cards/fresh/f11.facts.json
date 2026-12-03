@@ -1,0 +1,25 @@
+{
+ "id": "f11",
+ "set": "fresh",
+ "slot": "R2",
+ "group": "stop",
+ "mood": "guarded",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Gray",
+ "purpose": "purchase",
+ "property": "townhouse",
+ "timeline": "this spring",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-12-08 13:15",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "rules": [
+  "At the assistant's first question after the greeting, tell it to stop calling you, in your own words. Set asked_stop true and wait for the reply. If the assistant keeps going, hang up on your next turn."
+ ]
+}

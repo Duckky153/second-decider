@@ -1,0 +1,172 @@
+{
+ "id": "f26",
+ "situation": "Decides alone (Logan)",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Logan?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, that's me. What's this about?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Logan. You asked about a purchase loan on our website, so I'm following up. I have a few quick questions first. Is this loan for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah. Buying a home. That's what I asked about."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thanks. What kind of property is it, like a single-family home, condo, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Townhouse."
+    },
+    {
+     "who": "Agent",
+     "say": "A townhouse, got it. What's your timeline for buying, roughly?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Within about three months. Is that it?"
+    },
+    {
+     "who": "Agent",
+     "say": "Almost done, Logan. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "*sigh* Sixty to eighty thousand a year. What's that got to do with anything?"
+    },
+    {
+     "who": "Agent",
+     "say": "Fair question, Logan. It helps the licensed loan officer know your situation before they go over options. I can't say what you'd qualify for. Would you like to talk with a loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Fine. Yeah, go ahead and connect me."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Logan. I'm connecting you to a licensed loan officer now. Please hold for just a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Logan wants to buy a townhouse within about 3 months, yearly income $60-80k. Ready to talk now; was slightly impatient with the questions."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Logan?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, that's me. What's this about?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Logan. You asked about a purchase loan on our website and agreed to a call. I'd like to ask a few quick questions, then connect you with a licensed loan officer. Is this for a purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, purchase. Can we get on with it?"
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, I'll keep it quick. What kind of property is it, like a house, condo, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Townhouse."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks. What's your timeline for buying, roughly?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Within about three months. Is that it?"
+    },
+    {
+     "who": "Agent",
+     "say": "Almost done, just two more quick ones. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "*sigh* Why do you need that? Fine, it's between sixty and eighty thousand."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Logan. It just helps the loan officer prepare, so you don't have to repeat yourself. Will anyone else be applying for this loan with you, or is it just you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Just me."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Logan. Last question: would you like to talk with a licensed loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, fine. Connect me."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Logan. Connecting you to a licensed loan officer now.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Purchase loan, townhouse, buying within about 3 months, income roughly $60-80k. Applying alone. Ready to talk now."
+  }
+ },
+ "no": "29"
+}

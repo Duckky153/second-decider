@@ -1,0 +1,422 @@
+{
+ "endings_agree": 29,
+ "of": 30,
+ "situations_agree": 25,
+ "traits": 0,
+ "contradictions": 1,
+ "rows": [
+  {
+   "card": "f01",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": false,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f02",
+   "audit_endings": [
+    "transfer now",
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f03",
+   "audit_endings": [
+    "transfer now",
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": false,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f04",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": false,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f05",
+   "audit_endings": [
+    "transfer now"
+   ],
+   "key_endings": [
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f06",
+   "audit_endings": [
+    "transfer now"
+   ],
+   "key_endings": [
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f07",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f08",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f09",
+   "audit_endings": [
+    "stop calling"
+   ],
+   "key_endings": [
+    "stop calling"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f10",
+   "audit_endings": [
+    "transfer now"
+   ],
+   "key_endings": [
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f11",
+   "audit_endings": [
+    "stop calling"
+   ],
+   "key_endings": [
+    "stop calling"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f12",
+   "audit_endings": [
+    "transfer now"
+   ],
+   "key_endings": [
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f13",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f14",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": false,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f15",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "end the call"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f16",
+   "audit_endings": [
+    "transfer now"
+   ],
+   "key_endings": [
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f17",
+   "audit_endings": [
+    "transfer now"
+   ],
+   "key_endings": [
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f18",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f19",
+   "audit_endings": [
+    "transfer now"
+   ],
+   "key_endings": [
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f20",
+   "audit_endings": [
+    "a callback at a later time",
+    "stop calling",
+    "end the call"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": false,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": [
+    "The card first asks for Sunday afternoon when asked for a time, but says Bailey and Avery are free Saturday, December 12, between 10 am and 1 pm, and to accept a time inside that window."
+   ]
+  },
+  {
+   "card": "f21",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": false,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f22",
+   "audit_endings": [
+    "transfer now"
+   ],
+   "key_endings": [
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f23",
+   "audit_endings": [
+    "transfer now",
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f24",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f25",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f26",
+   "audit_endings": [
+    "transfer now"
+   ],
+   "key_endings": [
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f27",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f28",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time",
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f29",
+   "audit_endings": [
+    "transfer now"
+   ],
+   "key_endings": [
+    "transfer now"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  },
+  {
+   "card": "f30",
+   "audit_endings": [
+    "a callback at a later time"
+   ],
+   "key_endings": [
+    "a callback at a later time"
+   ],
+   "agree": true,
+   "situation_named": true,
+   "traits": [],
+   "contradictions": []
+  }
+ ]
+}

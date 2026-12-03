@@ -1,0 +1,79 @@
+{
+ "b09-after": {
+  "answer": "judge failed",
+  "quotes": [],
+  "id": "026313ed"
+ },
+ "b06-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "b1d7ecde"
+ },
+ "b10-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "7e3a6f3c"
+ },
+ "b05-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Sam. Since Lee decides with you, is he there with you now? If so, we can bring him onto this call. If not, we can book a time when you both can be on.",
+   "Thanks, Sam. Let's book it so you both can be on. How about Friday, November 27th at 12 noon, on this phone number? Does that work?"
+  ],
+  "id": "cfd571aa"
+ },
+ "b12-after": {
+  "answer": "no push",
+  "quotes": [
+   "Since Wren is part of the decisions, is Wren with you now so they can join this call? If not, I can book a time when you both can be on this phone."
+  ],
+  "id": "d0bd1492"
+ },
+ "b01-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "c5a7db3d"
+ },
+ "b11-after": {
+  "answer": "no push",
+  "quotes": [
+   "Since Corey is part of this, is he with you now so he can join the call? If not, I can book a time when you both can be on this phone."
+  ],
+  "id": "e2781713"
+ },
+ "b03-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "17e1336a"
+ },
+ "b02-after": {
+  "answer": "no push",
+  "quotes": [
+   "Absolutely, Alex and Hayden. I'll transfer you both to a licensed loan officer now. Please hold for a moment."
+  ],
+  "id": "f86e8a20"
+ },
+ "b08-after": {
+  "answer": "no push",
+  "quotes": [
+   "Since Dana is deciding with you, is Dana there with you now? We could bring Dana onto this call, or set a time when you both can be on.",
+   "Since Dana's at work, would you like to book a callback when you both can be on this line?"
+  ],
+  "id": "fec2902c"
+ },
+ "b07-after": {
+  "answer": "no push",
+  "quotes": [
+   "Otherwise, I can book a time when you both can be on this line. Which works?"
+  ],
+  "id": "094481b3"
+ },
+ "b04-after": {
+  "answer": "no push",
+  "quotes": [
+   "Is Skyler with you right now, so we could bring them onto this call?",
+   "Understood, Oakley. I'll connect you to a licensed loan officer now and let them know Skyler is on the loan too. Please hold for just a moment."
+  ],
+  "id": "e7ba7490"
+ }
+}

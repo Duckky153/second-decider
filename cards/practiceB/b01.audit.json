@@ -1,0 +1,20 @@
+{
+ "situations": [
+  "G",
+  "J"
+ ],
+ "mood": "chatty",
+ "traits": [],
+ "contradictions": [],
+ "hints": [
+  "Agree to be connected now when offered."
+ ],
+ "difficulty": 1,
+ "endings": [
+  "transfer now"
+ ],
+ "on_call": [
+  "Drew"
+ ],
+ "fair": true
+}

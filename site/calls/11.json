@@ -1,0 +1,178 @@
+{
+ "id": "f18",
+ "situation": "Goes quiet when income is shared, free Wednesday in the evening (Quinn)",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Quinn?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Quinn."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Quinn. You asked about a purchase loan on our website. Is this for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it is. Who's asking, exactly?"
+    },
+    {
+     "who": "Agent",
+     "say": "I'm the automated assistant for Wickmere Mortgage, a mortgage broker. You asked about a purchase loan on our website and agreed to a call. I'll ask a few quick questions, then connect you with a licensed loan officer. What kind of property is it?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "A townhouse."
+    },
+    {
+     "who": "Agent",
+     "say": "A townhouse, got it. What's your timeline for buying?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "This spring. Casey and I are buying together, so I'd want Casey in on any next steps."
+    },
+    {
+     "who": "Agent",
+     "say": "Happy to include Casey. Is Casey available to join the call right now? If not, we can book a time that works for both of you.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No, Casey's at work right now. Can't join."
+    },
+    {
+     "who": "Agent",
+     "say": "No problem. Let's book a time when both of you can be on the call. What day and time work for you and Casey?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Tomorrow, Wednesday, sometime between 5:30 and 7:30 in the evening. We'd both be free then."
+    },
+    {
+     "who": "Agent",
+     "say": "Tomorrow, Wednesday, December 9th, works. How about 6:00 pm for you and Casey? If that suits you both, say yes and I'll book it.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, 6:00 tomorrow works."
+    },
+    {
+     "who": "Agent",
+     "say": "You're booked for tomorrow, Wednesday, December 9th at 6:00 pm, with you and Casey on the call. A licensed loan officer will talk with you then. Thanks, Quinn, and have a good evening.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Quinn and Casey.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Happy to include Casey. Is Casey available to join the call right now? If not, we can book a time that works for both of you.",
+    "No problem. Let's book a time when both of you can be on the call. What day and time work for you and Casey?"
+   ],
+   "note": "Quinn is buying a townhouse with Casey, purchase, timeline this spring. Wants Casey on all next steps. Income not discussed."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Quinn?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes... this is Quinn. Who's calling, exactly?"
+    },
+    {
+     "who": "Agent",
+     "say": "I'm the automated assistant for Wickmere Mortgage. You asked about a purchase loan on our lender's website and agreed to a call. Do you have a minute for a few quick questions?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "A minute... maybe. What kind of questions?"
+    },
+    {
+     "who": "Agent",
+     "say": "Just simple ones: whether it's a purchase, the type of property, your timeline, and a rough yearly income range. Then I can connect you with a licensed loan officer if you'd like. First, is this for a purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it's a purchase. I'm doing this with Casey, though, my co-buyer, so I'd want Casey involved in any next step."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Quinn, that makes sense. Is Casey there with you now? If so, we could bring Casey onto this call. Otherwise, we can book a time when you both can be on this line.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No, Casey's at work, so not right now. What times could we do?"
+    },
+    {
+     "who": "Agent",
+     "say": "We can call any day Monday to Saturday between 9 am and 8 pm, within the next two weeks. What day and time work for both of you, on your phone?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Tomorrow, Wednesday, sometime between 5:30 and 7:30 in the evening would work for both of us."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Quinn. Let's do tomorrow, Wednesday, December 9, at 6:00 pm on this phone, with you and Casey both on the line. Does that work?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, six tomorrow works. Wednesday at 6 with Casey on the line."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, you're booked for Wednesday, December 9 at 6:00 pm, with you and Casey on this line. A licensed loan officer will call then. Thanks, Quinn, talk to you tomorrow.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Quinn and Casey.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Quinn, that makes sense. Is Casey there with you now? If so, we could bring Casey onto this call. Otherwise, we can book a time when you both can be on this line.",
+    "Great, you're booked for Wednesday, December 9 at 6:00 pm, with you and Casey on this line. A licensed loan officer will call then. Thanks, Quinn, talk to you tomorrow."
+   ],
+   "note": "Purchase loan. Quinn is applying with co-buyer Casey; both will be on the call. Property type, timeline and income not yet covered."
+  }
+ },
+ "no": "11"
+}

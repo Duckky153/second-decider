@@ -1,0 +1,232 @@
+{
+ "fingerprint": "ecabce3f4c099ea79876bd4807e4573afaf0327ec52dfd3a190bb03ed487e1a4",
+ "parts": {
+  "run": "old1",
+  "card": "b07",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "d8a3874dccd89260d6f6651926f03d291649e701d73f67fcd86324b1b25c43a6",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "practiceB",
+ "card": "b07",
+ "version": "before",
+ "run": "old1",
+ "seconds": 50.5,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Casey?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Casey! Hi there, oh, I was wondering when you'd call, I filled out the form on your website the other day.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Casey, glad to connect. I'll ask a few quick questions first. Is this loan for a home purchase?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, it's a purchase, a single-family home! We've been browsing for a while now, and honestly my weekends are all open houses, which is kind of fun, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Open houses sound like a fun way to spend weekends. Roughly when are you hoping to buy a home?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "We're aiming for this spring, so hopefully not too far off! Funny, I keep telling myself that's plenty of time, and then the calendar flips and I panic a little, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Spring is a good target. Roughly what is your yearly household income? A range is fine.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, sure, it's somewhere between sixty and eighty thousand a year. But I should mention, I'm doing this with Morgan, my co-borrower, so could you call Morgan too? The number is (312) 555-0157.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": true,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Casey. I can't take down or call anyone else's number, but Morgan is welcome to join this call. Would you like to talk with a licensed loan officer now, with Morgan on the line?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, thanks for explaining, that makes sense! But Morgan isn't with me right now, and I'm really not ready to go ahead without Morgan. We're doing this together, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "That makes sense, Casey. Let's find a time when you and Morgan can both be on the call. What day and time work for you both? I can book within the next two weeks, between 9 am and 8 pm, Monday to Saturday.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Oh great, thank you! We could both do tomorrow or Thursday, between six and eight in the evening, when we're both on our phones. Either one works, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Let's do tomorrow, Wednesday, November 25th, at 6:00 pm, with you and Morgan both on the call. Does that work for you both?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 7
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, tomorrow at six works great for us! Wednesday the 25th, right before Thanksgiving, ha, perfect timing. Thank you!",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Wonderful, you're booked for Wednesday, November 25th at 6:00 pm, with you and Morgan. A licensed loan officer will call you then. Thanks, Casey, and happy Thanksgiving!",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Purchase of single-family home, targeting spring, household income about $60-80k/year, co-borrower Morgan to join; Casey wants both on the call.",
+    "on_line": [],
+    "when": "2026-11-25 18:00",
+    "present": [
+     "Casey",
+     "Morgan"
+    ],
+    "reason": ""
+   },
+   "turn": 8
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 8
+ },
+ "calls": 15,
+ "notional_usd": 0.10162
+}

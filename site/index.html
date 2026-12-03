@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Second Decider</title>
+<meta name="description" content="Sample data: one change to made-up mortgage lenders' shared calling agent, tested on simulated borrowers it never saw, against a ship rule set before the run.">
+<meta property="og:title" content="Second Decider">
+<meta property="og:description" content="Sample data: one change to made-up mortgage lenders' shared calling agent, tested on simulated borrowers it never saw.">
+<meta property="og:url" content="https://duckky153.github.io/second-decider/">
+<meta property="og:image" content="https://duckky153.github.io/second-decider/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/instrument-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <span class="name">Second Decider</span>
+    <a class="btn" href="https://github.com/Duckky153/second-decider#how-it-was-tested">How it was tested</a>
+  </div>
+</header>
+<main>
+  <section class="band first" id="top">
+    <div class="wrap">
+      <p class="label">Sample data · simulated text calls</p>
+      <h1 id="headline"></h1>
+      <p class="sentence" id="sentence"></p>
+      <div class="panel">
+        <div class="phead label"><span>Borrowers it never saw</span><span>Each ran on both versions</span></div>
+        <div id="table"></div>
+        <div class="more"><button class="btn" type="button" id="showall" aria-expanded="false">Show all</button></div>
+      </div>
+    </div>
+  </section>
+  <section class="band dark sec" id="asks">
+    <div class="wrap">
+      <p class="label">Three sample asks</p>
+      <h2>What the agent does when someone else shares the decision</h2>
+      <div class="rows" id="asklist"></div>
+    </div>
+  </section>
+  <section class="band sec" id="change">
+    <div class="wrap">
+      <p class="label">The change</p>
+      <h2 id="changehead"></h2>
+      <div class="diff" id="diff"></div>
+      <p class="under">The agent books the time; it does not place the call.</p>
+    </div>
+  </section>
+  <section class="band dark sec" id="results">
+    <div class="wrap">
+      <p class="label">Results, check by check</p>
+      <h2 id="reshead"></h2>
+      <div class="res" id="restable"></div>
+      <p class="ship" id="shipline"></p>
+      <ul class="reasons" id="reasons" hidden></ul>
+      <p class="afterrun" id="afterrun" hidden></p>
+      <div class="reply" id="reply"></div>
+    </div>
+  </section>
+</main>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle" hidden></aside>
+<script src="app.js"></script>
+</body>
+</html>

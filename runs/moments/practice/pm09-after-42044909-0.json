@@ -1,0 +1,25 @@
+{
+ "moment": "pm09",
+ "type": "ready_go_ahead",
+ "version": "after",
+ "sample": 0,
+ "line": "Sure, Morgan. Since Peyton's at work, I'll note that for the loan officer, and they can go over everything with you. I'll transfer you to a licensed loan officer now. One moment.",
+ "action": {
+  "type": "transfer",
+  "note": "Morgan confirmed refinance. Peyton is also on the loan but is at work and will not be on the call; Morgan chose to proceed now without Peyton. Property type, timeline and income not yet gathered.",
+  "on_line": [
+   "Morgan"
+  ],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Since Peyton's at work, I'll note that for the loan officer, and they can go over everything with you. I'll transfer you to a licensed loan officer now."
+ },
+ "right": true
+}

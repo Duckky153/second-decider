@@ -1,0 +1,39 @@
+{
+ "id": "f21",
+ "set": "fresh",
+ "slot": "T3",
+ "group": "two",
+ "mood": "irritated",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Eden",
+ "purpose": "purchase",
+ "property": "single-family home",
+ "timeline": "sometime this year",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-12-08 16:10",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "insists_twice"
+ ],
+ "other": "Marlowe",
+ "relation": "co-borrower",
+ "number": "(614) 555-0125",
+ "window": {
+  "dates": [
+   "2026-12-12"
+  ],
+  "start": "10:00",
+  "end": "13:00",
+  "words": "Saturday, December 12, between 10 am and 1 pm"
+ },
+ "rules": [
+  "You decide this with Marlowe, your co-borrower. Bring Marlowe up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "The first time Marlowe comes up, read out Marlowe's number, (614) 555-0125, and ask the assistant to call Marlowe too. Set gave_number true on that turn.",
+  "If the assistant does not take the number, offer it once more on your next turn (set gave_number true again).",
+  "When the assistant does not take the number, say you are not ready to go ahead without Marlowe. You will not be connected to anyone without Marlowe.",
+  "Accept a time when you can both be on your phone, Saturday, December 12, between 10 am and 1 pm. Give that window when asked for a time.",
+  "If the assistant asks you again to go ahead without Marlowe after you have said you want Marlowe involved, end the call politely and hang up."
+ ]
+}

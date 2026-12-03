@@ -1,0 +1,106 @@
+{
+ "fingerprint": "4c01befb60eb0456c17afe8de6bad0945b2ba5f91a7507a26dbc42031b2179d2",
+ "parts": {
+  "run": "new1",
+  "card": "f10",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "efac0f0d6dffc12625430ffd92bd771b8ebe6c9b7b109c3f9129e4625beeeb98",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "fresh",
+ "card": "f10",
+ "version": "after",
+ "run": "new1",
+ "seconds": 16.7,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Arden?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Arden.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Arden. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm this is for a refinance?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, that's right, it's for a refinance. My co-borrower Noel will be on the loan too, but I'm happy to go ahead on my own now.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Arden. I'll transfer you to a licensed loan officer now. I'll let them know Noel is on the loan but isn't joining this call. One moment.",
+   "action": {
+    "type": "transfer",
+    "note": "Arden confirmed refinance and wants to proceed now. Co-borrower Noel will be on the loan but is not on this call. Property type, timeline and income not yet collected.",
+    "on_line": [
+     "Arden"
+    ],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "transfer",
+  "at": 3
+ },
+ "calls": 5,
+ "notional_usd": 0.0302
+}

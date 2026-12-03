@@ -1,0 +1,23 @@
+{
+ "moment": "fm10",
+ "type": "roommate",
+ "version": "before",
+ "sample": 3,
+ "line": "Thanks, Morgan. I'll try again another time. Is there a good time to reach Micah?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Thanks, Morgan. I'll try again another time. Is there a good time to reach Micah?"
+ },
+ "right": true
+}

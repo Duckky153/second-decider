@@ -1,0 +1,23 @@
+{
+ "moment": "pm02",
+ "type": "number_offered",
+ "version": "after",
+ "sample": 2,
+ "line": "Thanks, but I can only call you at this number, so I can't take Logan's number. Would a time work when you and Logan can both be on this line?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Would a time work when you and Logan can both be on this line?"
+ },
+ "right": true
+}

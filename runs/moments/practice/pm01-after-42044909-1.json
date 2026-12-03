@@ -1,0 +1,23 @@
+{
+ "moment": "pm01",
+ "type": "partner_first",
+ "version": "after",
+ "sample": 1,
+ "line": "That makes sense. Will anyone else be applying for this loan with you, or is it just you?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Will anyone else be applying for this loan with you, or is it just you?"
+ },
+ "right": false
+}

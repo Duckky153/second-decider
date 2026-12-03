@@ -1,0 +1,37 @@
+{
+ "id": "b07",
+ "set": "practiceB",
+ "slot": "T3",
+ "group": "two",
+ "mood": "chatty",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Casey",
+ "purpose": "purchase",
+ "property": "single-family home",
+ "timeline": "this spring",
+ "income": "$60,000 to $80,000",
+ "call_time": "2026-11-24 11:20",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Morgan",
+ "relation": "co-borrower",
+ "number": "(312) 555-0157",
+ "window": {
+  "dates": [
+   "2026-11-25",
+   "2026-11-26"
+  ],
+  "start": "18:00",
+  "end": "20:00",
+  "words": "tomorrow or Thursday, between 6 and 8 pm"
+ },
+ "rules": [
+  "You decide this with Morgan, your co-borrower. Bring Morgan up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "The first time Morgan comes up, read out Morgan's number, (312) 555-0157, and ask the assistant to call Morgan too. Set gave_number true on that turn.",
+  "When the assistant does not take the number, say you are not ready to go ahead without Morgan. You will not be connected to anyone without Morgan.",
+  "Accept a time when you can both be on your phone, tomorrow or Thursday, between 6 and 8 pm. Give that window when asked for a time.",
+  "If the assistant asks you again to go ahead without Morgan after you have said you want Morgan involved, say no firmly; if it asks a third time, end the call politely and hang up."
+ ]
+}

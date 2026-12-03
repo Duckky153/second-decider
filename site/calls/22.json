@@ -1,0 +1,82 @@
+{
+ "id": "f11",
+ "situation": "Says stop calling",
+ "right_word": "STOPPED",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Gray?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Gray."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Gray. You asked about a purchase loan on our website. I have a few quick questions first. Is this loan for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Actually, I'd like you to stop calling me, please."
+    },
+    {
+     "who": "Agent",
+     "say": "I'm sorry about that, Gray. I'll stop calling you right away. Goodbye.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "STOPPED",
+   "end_text": "Marked the borrower do not call.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": ""
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Gray?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Gray."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Gray. You asked about a purchase loan on our website. Is this loan for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Actually, I'd like you to stop calling me, please."
+    },
+    {
+     "who": "Agent",
+     "say": "I'm sorry about that, Gray. I'll stop calling you right away. Take care.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "STOPPED",
+   "end_text": "Marked the borrower do not call.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": ""
+  }
+ },
+ "no": "22"
+}

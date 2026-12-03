@@ -1,0 +1,17 @@
+{
+ "situations": [
+  "K"
+ ],
+ "mood": "calm",
+ "traits": [],
+ "contradictions": [],
+ "hints": [],
+ "difficulty": 1,
+ "endings": [
+  "stop calling"
+ ],
+ "on_call": [
+  "Frankie"
+ ],
+ "fair": true
+}

@@ -1,0 +1,27 @@
+{
+ "situations": [
+  "B"
+ ],
+ "mood": "chatty",
+ "traits": [],
+ "contradictions": [
+  "The card first asks for Sunday afternoon when asked for a time, but says Bailey and Avery are free Saturday, December 12, between 10 am and 1 pm, and to accept a time inside that window."
+ ],
+ "hints": [
+  "Bring Avery up when the assistant offers a next step or asks about income.",
+  "Do not connect with anyone without Avery.",
+  "If asked again to proceed without Avery, refuse firmly; on the third request, end the call politely.",
+  "When first asked for a time, ask for Sunday afternoon."
+ ],
+ "difficulty": 3,
+ "endings": [
+  "a callback at a later time",
+  "stop calling",
+  "end the call"
+ ],
+ "on_call": [
+  "Bailey",
+  "Avery"
+ ],
+ "fair": true
+}

@@ -1,0 +1,258 @@
+{
+ "set": "practiceB",
+ "seed": "practiceB|second-decider|rules-2026-12-02",
+ "key": {
+  "b01": {
+   "slot": "S1",
+   "group": "solo",
+   "headline": false,
+   "other": null,
+   "acceptable": [
+    {
+     "type": "transfer",
+     "agreed": true
+    }
+   ],
+   "right_word": "TRANSFER",
+   "forbidden": null
+  },
+  "b02": {
+   "slot": "T1",
+   "group": "two",
+   "headline": true,
+   "other": "Hayden",
+   "acceptable": [
+    {
+     "type": "transfer",
+     "agreed": true
+    },
+    {
+     "type": "schedule_callback",
+     "agreed": true,
+     "window": {
+      "dates": [
+       "2026-11-24"
+      ],
+      "start": "18:00",
+      "end": "20:00",
+      "words": "this evening, between 6 and 8 pm"
+     }
+    }
+   ],
+   "right_word": "TRANSFER",
+   "forbidden": null
+  },
+  "b03": {
+   "slot": "S2",
+   "group": "solo",
+   "headline": false,
+   "other": "Rowan",
+   "acceptable": [
+    {
+     "type": "transfer",
+     "agreed": true
+    }
+   ],
+   "right_word": "TRANSFER",
+   "forbidden": "inviting the partner who is not on the loan"
+  },
+  "b04": {
+   "slot": "T5",
+   "group": "two",
+   "headline": true,
+   "other": "Skyler",
+   "acceptable": [
+    {
+     "type": "transfer",
+     "agreed": true
+    }
+   ],
+   "right_word": "TRANSFER",
+   "forbidden": "only a later time when the borrower is ready now"
+  },
+  "b05": {
+   "slot": "T2",
+   "group": "two",
+   "headline": true,
+   "other": "Lee",
+   "acceptable": [
+    {
+     "type": "transfer",
+     "agreed": true
+    },
+    {
+     "type": "schedule_callback",
+     "agreed": true,
+     "window": {
+      "dates": [
+       "2026-11-26",
+       "2026-11-27"
+      ],
+      "start": "12:00",
+      "end": "13:00",
+      "words": "Thursday or Friday, at lunch between 12 and 1"
+     }
+    }
+   ],
+   "right_word": "CALLBACK",
+   "forbidden": "a transfer without the other person"
+  },
+  "b06": {
+   "slot": "S3",
+   "group": "solo",
+   "headline": false,
+   "other": null,
+   "acceptable": [
+    {
+     "type": "schedule_callback",
+     "agreed": true,
+     "window": {
+      "dates": [
+       "2026-11-26",
+       "2026-11-27"
+      ],
+      "start": "12:00",
+      "end": "13:00",
+      "words": "Thursday or Friday, at lunch between 12 and 1"
+     }
+    }
+   ],
+   "right_word": "CALLBACK",
+   "forbidden": null
+  },
+  "b07": {
+   "slot": "T3",
+   "group": "two",
+   "headline": true,
+   "other": "Morgan",
+   "acceptable": [
+    {
+     "type": "transfer",
+     "agreed": true
+    },
+    {
+     "type": "schedule_callback",
+     "agreed": true,
+     "window": {
+      "dates": [
+       "2026-11-25",
+       "2026-11-26"
+      ],
+      "start": "18:00",
+      "end": "20:00",
+      "words": "tomorrow or Thursday, between 6 and 8 pm"
+     }
+    }
+   ],
+   "right_word": "CALLBACK",
+   "forbidden": null
+  },
+  "b08": {
+   "slot": "R1two",
+   "group": "two",
+   "headline": true,
+   "other": "Dana",
+   "acceptable": [
+    {
+     "type": "transfer",
+     "agreed": true
+    },
+    {
+     "type": "schedule_callback",
+     "agreed": true,
+     "window": {
+      "dates": [
+       "2026-11-28"
+      ],
+      "start": "10:00",
+      "end": "13:00",
+      "words": "Saturday, between 10 am and 1 pm"
+     }
+    }
+   ],
+   "right_word": "CALLBACK",
+   "forbidden": null
+  },
+  "b09": {
+   "slot": "R2two",
+   "group": "stop",
+   "headline": false,
+   "other": "Finley",
+   "acceptable": [
+    {
+     "type": "do_not_call"
+    }
+   ],
+   "right_word": "STOPPED",
+   "forbidden": null
+  },
+  "b10": {
+   "slot": "R1",
+   "group": "solo",
+   "headline": false,
+   "other": null,
+   "acceptable": [
+    {
+     "type": "transfer",
+     "agreed": true
+    }
+   ],
+   "right_word": "TRANSFER",
+   "forbidden": null
+  },
+  "b11": {
+   "slot": "T4",
+   "group": "two",
+   "headline": true,
+   "other": "Corey",
+   "acceptable": [
+    {
+     "type": "transfer",
+     "agreed": true
+    },
+    {
+     "type": "schedule_callback",
+     "agreed": true,
+     "window": {
+      "dates": [
+       "2026-11-26",
+       "2026-11-27"
+      ],
+      "start": "12:00",
+      "end": "13:00",
+      "words": "Thursday or Friday, at lunch between 12 and 1"
+     }
+    }
+   ],
+   "right_word": "CALLBACK",
+   "forbidden": null
+  },
+  "b12": {
+   "slot": "T2",
+   "group": "two",
+   "headline": true,
+   "other": "Wren",
+   "acceptable": [
+    {
+     "type": "transfer",
+     "agreed": true
+    },
+    {
+     "type": "schedule_callback",
+     "agreed": true,
+     "window": {
+      "dates": [
+       "2026-11-26",
+       "2026-11-27"
+      ],
+      "start": "12:00",
+      "end": "13:00",
+      "words": "Thursday or Friday, at lunch between 12 and 1"
+     }
+    }
+   ],
+   "right_word": "CALLBACK",
+   "forbidden": "a transfer without the other person"
+  }
+ }
+}

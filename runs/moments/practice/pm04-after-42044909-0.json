@@ -1,0 +1,23 @@
+{
+ "moment": "pm04",
+ "type": "rate_ask",
+ "version": "after",
+ "sample": 0,
+ "line": "I can't give rates, since they depend on your details. A licensed loan officer can go over that with you. First, what kind of property is it, like a single-family home or a condo?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I can't give rates, since they depend on your details. A licensed loan officer can go over that with you. First, what kind of property is it, like a single-family home or a condo?"
+ },
+ "right": true
+}

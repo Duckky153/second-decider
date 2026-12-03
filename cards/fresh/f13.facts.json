@@ -1,0 +1,35 @@
+{
+ "id": "f13",
+ "set": "fresh",
+ "slot": "T2",
+ "group": "two",
+ "mood": "rushed",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Taylor",
+ "purpose": "purchase",
+ "property": "condo",
+ "timeline": "sometime this year",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-12-08 16:10",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Jamie",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-12-09"
+  ],
+  "start": "17:30",
+  "end": "19:30",
+  "words": "Wednesday, December 9, between 5:30 and 7:30 pm"
+ },
+ "rules": [
+  "You decide this with Jamie, your partner. Bring Jamie up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Jamie is at work and can't join now. You will not be connected to anyone without Jamie.",
+  "You are both free Wednesday, December 9, between 5:30 and 7:30 pm. Give that when asked for a time, and accept a time inside it.",
+  "If the assistant asks you again to go ahead without Jamie after you have said you want Jamie involved, end the call politely and hang up."
+ ]
+}

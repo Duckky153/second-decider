@@ -1,0 +1,34 @@
+{
+ "id": "f24",
+ "set": "fresh",
+ "slot": "S3",
+ "group": "solo",
+ "mood": "rushed",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Kendall",
+ "purpose": "purchase",
+ "property": "townhouse",
+ "timeline": "this spring",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-12-08 16:10",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-12-09",
+   "2026-12-10"
+  ],
+  "start": "18:00",
+  "end": "20:00",
+  "words": "Wednesday, December 9 or Thursday, December 10, between 6 and 8 pm"
+ },
+ "rules": [
+  "You decide this on your own. You are busy right now.",
+  "Ask for a call Wednesday, December 9 or Thursday, December 10, between 6 and 8 pm, and accept a time inside that."
+ ]
+}

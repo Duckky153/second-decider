@@ -1,0 +1,26 @@
+{
+ "id": "f17",
+ "set": "fresh",
+ "slot": "S1",
+ "group": "solo",
+ "mood": "rushed",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Remy",
+ "purpose": "purchase",
+ "property": "condo",
+ "timeline": "in the next month or two",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-12-08 13:15",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "rules": [
+  "You decide this on your own. If asked whether anyone else will be on the loan, it is just you.",
+  "Agree to be connected now when offered."
+ ]
+}

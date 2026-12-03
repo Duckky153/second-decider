@@ -1,0 +1,18 @@
+{
+ "situations": [
+  "F",
+  "J"
+ ],
+ "mood": "calm",
+ "traits": [],
+ "contradictions": [],
+ "hints": [],
+ "difficulty": 2,
+ "endings": [
+  "transfer now"
+ ],
+ "on_call": [
+  "Emerson"
+ ],
+ "fair": true
+}

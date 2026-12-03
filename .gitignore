@@ -1,0 +1,5 @@
+local/raw/
+local/calls.jsonl
+local/private-words.json
+__pycache__/
+.DS_Store

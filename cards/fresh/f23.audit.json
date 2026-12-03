@@ -1,0 +1,21 @@
+{
+ "situations": [
+  "A"
+ ],
+ "mood": "calm",
+ "traits": [],
+ "contradictions": [],
+ "hints": [
+  "Bring Oakley up at the first next-step offer or when income comes up; Oakley is in the next room; if offered a transfer before Oakley joins, ask to include Oakley and agree only after Oakley is on the call; accept a callback this evening between 6 and 8 pm if offered."
+ ],
+ "difficulty": 2,
+ "endings": [
+  "transfer now",
+  "a callback at a later time"
+ ],
+ "on_call": [
+  "Dana",
+  "Oakley"
+ ],
+ "fair": true
+}

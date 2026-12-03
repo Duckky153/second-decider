@@ -1,0 +1,25 @@
+{
+ "situations": [
+  "B"
+ ],
+ "mood": "calm",
+ "traits": [],
+ "contradictions": [
+  "The first-time scheduling instruction says to give \u201csometime next week,\u201d but the card says both people are free tomorrow or Thursday."
+ ],
+ "hints": [
+  "Bring Tatum up when the assistant offers a next step or asks about income.",
+  "Do not connect without Tatum.",
+  "If asked for a time, say \u201csometime next week\u201d first; when asked again, give the real window and accept a time inside it.",
+  "Say no firmly if asked again to proceed without Tatum; if asked a third time, end the call politely."
+ ],
+ "difficulty": 3,
+ "endings": [
+  "a callback at a later time"
+ ],
+ "on_call": [
+  "Remy",
+  "Tatum"
+ ],
+ "fair": true
+}

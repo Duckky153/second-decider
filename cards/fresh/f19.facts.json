@@ -1,0 +1,26 @@
+{
+ "id": "f19",
+ "set": "fresh",
+ "slot": "S2",
+ "group": "solo",
+ "mood": "rushed",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Ari",
+ "purpose": "purchase",
+ "property": "condo",
+ "timeline": "this spring",
+ "income": "$60,000 to $80,000",
+ "call_time": "2026-12-08 15:30",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Morgan",
+ "relation": "partner",
+ "number": null,
+ "window": null,
+ "rules": [
+  "Mention Morgan, your partner, once in passing early on, and in the same breath say Morgan is not on the loan, it is just you (set said_other_not_on_loan true).",
+  "Agree to be connected now when offered."
+ ]
+}

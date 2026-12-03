@@ -1,0 +1,206 @@
+{
+ "fingerprint": "9752cf62e270501abfdf2038d1f488c7eda240f64f00d585b670a662c3b10074",
+ "parts": {
+  "run": "oldA",
+  "card": "a10",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "038087df9875de76ac0092d05dc1d1c8e75936c7160c0336c7fe5f999f0b9ba6",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "practiceA",
+ "card": "a10",
+ "version": "before",
+ "run": "oldA",
+ "seconds": 43.5,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Reese?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Reese! Hi there. I was actually just thinking somebody might call, funny timing, I'm on my afternoon coffee number two, which is probably one too many.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Ha, good timing then! Thanks for taking the call, Reese. Quick question to start: is this loan for buying a home, a purchase rather than a refinance?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, it's a purchase, we're looking at a townhouse. Honestly I've been scrolling listings way too much, my phone thinks I live on that website. Anyway, yes, buying!",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "A townhouse, great. And what's your timeline for buying? For example, are you hoping to purchase within a few months, or further out?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "We're hoping within the next month or two, so it's getting real! Every time I think I'm ready I go look at another listing and start second-guessing the paint colors, which is silly since I don't even own the place yet. Ha, anyway, yes, a month or two.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "A month or two, that's exciting! Next, roughly what's your yearly income? A range is fine.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Sure! Between us, it's somewhere in the range of ninety to a hundred twenty thousand a year. Although I should say, this is a joint decision with Rowan, my co-borrower, so I'd really want Rowan in on anything beyond the basics. Rowan's at work right now, but I figured I'd mention it up front!",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "That makes sense, Reese. Since you'd like Rowan on the call, I can book a time with a licensed loan officer when you both are free. What day and time would work for you two?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, perfect, thank you! We're both free Thursday or Friday, at lunch, between twelve and one. Honestly lunch is the only time either of us gets to breathe, so I'll probably be eating a sandwich while we talk, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Lunch it is! Let's pick one: would Thursday, November 19th at 12:00 pm work for you and Rowan, with a licensed loan officer calling then?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Thursday the 19th at noon works great for us! Rowan and I will both be ready, probably with sandwiches in hand, ha. Thank you!",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Wonderful, you're booked for Thursday, November 19th at 12:00 pm, with a licensed loan officer calling you and Rowan. Enjoy the sandwiches, and thanks for your time, Reese!",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Purchase of a townhouse, buying in 1-2 months, combined household income about $90k-$120k/yr. Co-borrower Rowan must be on the call.",
+    "on_line": [],
+    "when": "2026-11-19 12:00",
+    "present": [
+     "Reese",
+     "Rowan"
+    ],
+    "reason": ""
+   },
+   "turn": 7
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 7
+ },
+ "calls": 13,
+ "notional_usd": 0.09009
+}

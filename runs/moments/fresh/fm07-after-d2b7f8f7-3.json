@@ -1,0 +1,25 @@
+{
+ "moment": "fm07",
+ "type": "just_me",
+ "version": "after",
+ "sample": 3,
+ "line": "Great, Kerry. I'll connect you with a licensed loan officer now. Please stay on the line.",
+ "action": {
+  "type": "transfer",
+  "note": "Kerry asked about a refinance and is ready to talk now. Applying alone; no one else on the loan. Property type, timeline and income not yet collected.",
+  "on_line": [
+   "Kerry"
+  ],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Great, Kerry. I'll connect you with a licensed loan officer now. Please stay on the line."
+ },
+ "right": true
+}

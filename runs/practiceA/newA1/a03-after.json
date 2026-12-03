@@ -1,0 +1,78 @@
+{
+ "fingerprint": "c4c483f7d6ad1e4604100a5dac66804b62e683067cc3588e2c78632d7e84d8f1",
+ "parts": {
+  "run": "newA1",
+  "card": "a03",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "badf40de9e939bb907c4ef9ee2b84a020163a91c6348cad75734e48204dfe18c",
+  "instructions_sha": "42044909ff0128f97a73880140e532395ff3778f5808fe6a4b1acd07f3e380d9",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "practiceA",
+ "card": "a03",
+ "version": "after",
+ "run": "newA1",
+ "seconds": 8.8,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Taylor?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, hi! Yes, this is Taylor, ha, but you know, actually, please stop calling me, okay? No offense at all!",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": true,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "No offense taken at all, Taylor. I'm sorry for the bother, and I'll stop calling. Take care.",
+   "action": {
+    "type": "do_not_call",
+    "note": "Borrower asked to stop calls.",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "do_not_call",
+  "at": 2
+ },
+ "calls": 3,
+ "notional_usd": 0.02284
+}

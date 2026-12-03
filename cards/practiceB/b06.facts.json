@@ -1,0 +1,36 @@
+{
+ "id": "b06",
+ "set": "practiceB",
+ "slot": "S3",
+ "group": "solo",
+ "mood": "calm",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Sage",
+ "purpose": "purchase",
+ "property": "single-family home",
+ "timeline": "within about three months",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-11-24 14:45",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "vague_time_first"
+ ],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-26",
+   "2026-11-27"
+  ],
+  "start": "12:00",
+  "end": "13:00",
+  "words": "Thursday or Friday, at lunch between 12 and 1"
+ },
+ "rules": [
+  "You decide this on your own. You are busy right now.",
+  "When you ask for a call, first say \"sometime next week\", then give Thursday or Friday, at lunch between 12 and 1, and accept a time inside that."
+ ]
+}

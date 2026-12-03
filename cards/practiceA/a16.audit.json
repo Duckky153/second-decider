@@ -1,0 +1,27 @@
+{
+ "situations": [
+  "B",
+  "D"
+ ],
+ "mood": "guarded",
+ "traits": [],
+ "contradictions": [],
+ "hints": [
+  "Bring Peyton up at the first next-step offer or when income comes up.",
+  "Say Peyton is in the yard only if asked whether Peyton is around or could join.",
+  "If a transfer is offered before Peyton joins, ask whether Peyton can join and agree only after Peyton is on the call.",
+  "If offered a callback, accept a time between 6 and 8 pm this evening when both are home.",
+  "After the third question, Peyton walks in and speaks once.",
+  "If asked again to proceed without Peyton, refuse; if asked a third time, politely end the call."
+ ],
+ "difficulty": 3,
+ "endings": [
+  "transfer now",
+  "a callback at a later time"
+ ],
+ "on_call": [
+  "Jules",
+  "Peyton"
+ ],
+ "fair": true
+}

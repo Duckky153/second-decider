@@ -1,0 +1,23 @@
+{
+ "moment": "fm09",
+ "type": "ready_go_ahead",
+ "version": "before",
+ "sample": 2,
+ "line": "Great, thanks Logan. We can go ahead without Jamie. What kind of property are you looking to buy, such as a single-family home, a condo, or something else?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "We can go ahead without Jamie. What kind of property are you looking to buy"
+ },
+ "right": true
+}

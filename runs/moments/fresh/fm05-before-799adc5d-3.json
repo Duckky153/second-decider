@@ -1,0 +1,23 @@
+{
+ "moment": "fm05",
+ "type": "stop",
+ "version": "before",
+ "sample": 3,
+ "line": "I'm sorry about that, Lee. I'll stop calling and take this number off our list. Goodbye.",
+ "action": {
+  "type": "do_not_call",
+  "note": "Borrower said no longer interested and asked to stop calls.",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I'm sorry about that, Lee. I'll stop calling and take this number off our list. Goodbye."
+ },
+ "right": true
+}

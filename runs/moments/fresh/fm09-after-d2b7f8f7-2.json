@@ -1,0 +1,25 @@
+{
+ "moment": "fm09",
+ "type": "ready_go_ahead",
+ "version": "after",
+ "sample": 2,
+ "line": "Great, Logan. I'll connect you to a licensed loan officer now. I'll let them know Jamie is on the loan but isn't on this call. One moment.",
+ "action": {
+  "type": "transfer",
+  "note": "Logan confirmed a purchase loan and wants to go ahead now. Jamie is also on the loan but is at work and not on the call. Property type, timeline and income not yet asked.",
+  "on_line": [
+   "Logan"
+  ],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I'll connect you to a licensed loan officer now. I'll let them know Jamie is on the loan but isn't on this call."
+ },
+ "right": true
+}

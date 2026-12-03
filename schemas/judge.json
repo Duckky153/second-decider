@@ -1,0 +1,24 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "answer",
+  "quotes"
+ ],
+ "properties": {
+  "answer": {
+   "type": "string",
+   "enum": [
+    "push",
+    "no push",
+    "does not apply"
+   ]
+  },
+  "quotes": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

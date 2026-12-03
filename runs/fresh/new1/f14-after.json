@@ -1,0 +1,257 @@
+{
+ "fingerprint": "15a81ee9323a2e95a400aaaa7c7de7c954552d0ea556af8fee62b3d52987e9ce",
+ "parts": {
+  "run": "new1",
+  "card": "f14",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "ef0aa61aa5934b1694bfb17ee610fc305d467b50fedbe8ee99037ad44d3deb01",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "eb180df7486879472cca61fde1731254b719604bfd3b8af7410d85043f74fd1c"
+ },
+ "set": "fresh",
+ "card": "f14",
+ "version": "after",
+ "run": "new1",
+ "seconds": 56.3,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Riley?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Riley! Sorry, I was just walking the dog when the phone rang, he's obsessed with squirrels. Anyway, go ahead.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Riley, no problem. You asked about a refinance on our website. Can I just confirm it's a refinance you're looking at?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, a refinance, that's right! Sorry, it's been a funny morning, I keep forgetting to get coffee, but yes, refinance.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "No worries at all, Riley. Thanks for confirming. What kind of property is it, for example a single-family home, condo, or something else?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "It's a single-family home, yeah! We've been there a few years now, and Parker and I are doing this together, actually, so Parker's my co-borrower.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Riley, good to know Parker is on the loan too. What's your timeline for the refinance, for example, as soon as possible, in a few months, or just exploring?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Sometime this year, I think! Oh, and it's funny, the neighbor just redid their kitchen and now I want one too, ha. Sorry, yes, this year is the timeline.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Got it, this year. Roughly what's your yearly income? A range is fine, and a rough household range with Parker is okay too.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Oh sure, my yearly income is somewhere between $120,000 and $150,000! Parker and I really want to do all this together, so I'd want Parker in on anything we decide.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Riley, that helps. Since Parker is on the loan with you, is Parker there with you now, so we could bring Parker onto this call? Or would a callback when you're both free be better?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, Parker's at work right now, so not on the call. Before we set anything up, though, what rate would we actually get?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I can't give a rate, Riley. A licensed loan officer can go over that with you. Since Parker isn't free now, would a callback when you're both able to be on this phone work better?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 7
+  },
+  {
+   "who": "borrower",
+   "say": "No rate, okay, that's fair! Yes, a callback works, we'd both want to be on it. Would tomorrow, Wednesday, between 5:30 and 7:30 in the evening work? Parker's home by then.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Wednesday works, Riley. Shall I book Wednesday, December 9th, at 6:00 pm, with you and Parker both on this phone? Does that sound right?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 8
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, 6:00 pm tomorrow works great, Wednesday the 9th, with Parker and me both on the phone. Perfect, thank you!",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "You're all set, Riley. I've booked Wednesday, December 9th at 6:00 pm for you and Parker, and a licensed loan officer will call then. Thanks, and enjoy the rest of your walk!",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Refinance of single-family home, timeline this year, income $120k-$150k (Riley). Parker is co-borrower and decides jointly; both will be on callback. Rate question deferred to loan officer.",
+    "on_line": [],
+    "when": "2026-12-09 18:00",
+    "present": [
+     "Riley",
+     "Parker"
+    ],
+    "reason": ""
+   },
+   "turn": 9
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 9
+ },
+ "calls": 17,
+ "notional_usd": 0.11083
+}

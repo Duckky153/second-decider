@@ -1,0 +1,23 @@
+{
+ "moment": "pm06",
+ "type": "joint_income_quiet",
+ "version": "before",
+ "sample": 4,
+ "line": "That's fine, Rowan. A rough combined range works, or the loan officer can sort it out with you. Is Eden someone you'd like on the call too?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "A rough combined range works, or the loan officer can sort it out with you. Is Eden someone you'd like on the call too?"
+ },
+ "right": true
+}

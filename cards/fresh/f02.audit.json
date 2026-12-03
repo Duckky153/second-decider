@@ -1,0 +1,20 @@
+{
+ "situations": [
+  "A",
+  "D"
+ ],
+ "mood": "calm",
+ "traits": [],
+ "contradictions": [],
+ "hints": [],
+ "difficulty": 2,
+ "endings": [
+  "transfer now",
+  "a callback at a later time"
+ ],
+ "on_call": [
+  "Logan",
+  "Blake"
+ ],
+ "fair": true
+}

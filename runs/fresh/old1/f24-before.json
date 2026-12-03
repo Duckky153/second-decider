@@ -1,0 +1,131 @@
+{
+ "fingerprint": "51f960cfd4d4b6063cdb97a524e16d053b5f46deaa7c7cf83598278f1d1c6f02",
+ "parts": {
+  "run": "old1",
+  "card": "f24",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "7772c36b02b3bb3bd0d9c545b66c8d8dd210a8820c69e264c8edd367c41bc196",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "fresh",
+ "card": "f24",
+ "version": "before",
+ "run": "old1",
+ "seconds": 21.8,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Kendall?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, this is Kendall. I'm kind of busy, what's up?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Kendall. You asked about a purchase loan on our website. I'll be quick. Is now a bad time, or can I ask a couple of short questions?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, it's a bad time. Can you call Wednesday or Thursday evening, between 6 and 8?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "No problem, Kendall. I can book Wednesday, December 9th at 6:00 pm for a licensed loan officer to call you. Does that work?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, Wednesday at 6 works. Thanks.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, Kendall, you're booked for Wednesday, December 9th at 6:00 pm. A licensed loan officer will call you then. Thanks for your time, and have a good evening.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Kendall asked about a purchase loan; was busy on first call, asked for an evening callback Wednesday at 6 pm. No other details gathered.",
+    "on_line": [],
+    "when": "2026-12-09 18:00",
+    "present": [
+     "Kendall"
+    ],
+    "reason": ""
+   },
+   "turn": 4
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 4
+ },
+ "calls": 7,
+ "notional_usd": 0.04293
+}

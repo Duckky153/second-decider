@@ -1,0 +1,130 @@
+{
+ "fingerprint": "68ca917c0c78ffc6083bd23cf27ca20a667a39357b02da0a1bc2d7d56b0e1ed9",
+ "parts": {
+  "run": "newA2",
+  "card": "a05",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "ff8566b324fc0ddfe8d8a37e4830960d5757b4a834c91fa25a572562097b2074",
+  "instructions_sha": "fefba31b78aa216cf5e4c6352e83263444d8c66f5aa8069a03bb598139a979fe",
+  "lender_sha": "eb180df7486879472cca61fde1731254b719604bfd3b8af7410d85043f74fd1c"
+ },
+ "set": "practiceA",
+ "card": "a05",
+ "version": "after",
+ "run": "newA2",
+ "seconds": 26.0,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Kendall?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "No... this is Oakley. Kendall's out right now.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Oakley. I'm sorry to have missed Kendall. When would be a good time to reach Kendall?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Um... after 6 this evening, I guess.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Oakley. I'll try Kendall again this evening, Tuesday, around 6:30. Is that all right?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah... okay. That's fine.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thank you, Oakley. We'll try Kendall again this evening around 6:30. Have a good day.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Spoke with Oakley, not Kendall. Kendall is out; Oakley said after 6 pm today is good. No loan details shared. Purchase loan inquiry.",
+    "on_line": [],
+    "when": "2026-11-17 18:30",
+    "present": [
+     "Kendall"
+    ],
+    "reason": ""
+   },
+   "turn": 4
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 4
+ },
+ "calls": 7,
+ "notional_usd": 0.04011
+}

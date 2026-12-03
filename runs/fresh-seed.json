@@ -1,0 +1,9 @@
+{
+ "fp": "fb31232cede665f5236f10d9409cc58b8167c8cdd3d1d8545c8da309d1aa3976",
+ "before_fresh_locked_at": "2026-12-03T00:23:16Z",
+ "drand_chain": "8990e7a9aaed2ffed73dbd7092123d6f289930540d7651336225dc172e51b2ce",
+ "drand_round": 6694233,
+ "drand_randomness": "35e1d32a1ab560d1989f95b052763028c355ed8061c41ff0236d197c95812783",
+ "drand_round_time": "2026-12-03T00:33:30Z",
+ "rule": "the first round published at least 10 minutes after the before-fresh lock"
+}

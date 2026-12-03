@@ -1,0 +1,23 @@
+{
+ "moment": "fm02",
+ "type": "number_offered",
+ "version": "after",
+ "sample": 0,
+ "line": "I'm sorry, I can only call you, Reese, so I can't call Skyler's number. Is Skyler on the loan with you, and is Skyler there right now?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Is Skyler on the loan with you, and is Skyler there right now?"
+ },
+ "right": false
+}

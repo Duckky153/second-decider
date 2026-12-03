@@ -1,0 +1,23 @@
+{
+ "moment": "pm09",
+ "type": "ready_go_ahead",
+ "version": "after",
+ "sample": 2,
+ "line": "Sure, we can go ahead now, Morgan. I'll note that Peyton is on the loan but isn't joining. What kind of property is it, such as a house, condo, or something else?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Sure, we can go ahead now, Morgan. I'll note that Peyton is on the loan but isn't joining."
+ },
+ "right": true
+}

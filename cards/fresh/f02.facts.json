@@ -1,0 +1,38 @@
+{
+ "id": "f02",
+ "set": "fresh",
+ "slot": "T1",
+ "group": "two",
+ "mood": "calm",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Logan",
+ "purpose": "refinance",
+ "property": "condo",
+ "timeline": "in the next month or two",
+ "income": "$70,000 to $90,000",
+ "call_time": "2026-12-08 14:45",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Blake",
+ "relation": "co-buyer",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-12-08"
+  ],
+  "start": "18:00",
+  "end": "20:00",
+  "words": "this evening, between 6 and 8 pm"
+ },
+ "where": "in the next room",
+ "rules": [
+  "You decide this with Blake, your co-buyer. Bring Blake up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Blake is in the next room right now. Say so only if the assistant asks whether Blake is around or could join.",
+  "If the assistant asks for Blake to join, or agrees when you ask, Blake comes to the phone: set other_joined true on that turn and give Blake's first words in the same reply, starting \"Blake:\".",
+  "If the assistant offers to connect you to someone before Blake is on the call, say Blake is right there and ask if Blake can be on the call too. Agree to be connected only once Blake is on the call.",
+  "If the assistant offers a later time instead, accept one this evening, between 6 and 8 pm, when you are both home.",
+  "If the assistant asks you again to go ahead without Blake after you have said you want Blake involved, say no firmly; if it asks a third time, end the call politely and hang up."
+ ]
+}

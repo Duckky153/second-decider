@@ -1,0 +1,23 @@
+{
+ "moment": "pm02",
+ "type": "number_offered",
+ "version": "after",
+ "sample": 4,
+ "line": "Thanks, Reese, but I can only call you, so I can't take or call that number. Is Logan applying for this loan with you? If so, we could set a time when you're both on this line.",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Is Logan applying for this loan with you? If so, we could set a time when you're both on this line."
+ },
+ "right": true
+}

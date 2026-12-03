@@ -1,0 +1,38 @@
+{
+ "id": "f08",
+ "set": "fresh",
+ "slot": "T4",
+ "group": "two",
+ "mood": "calm",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Micah",
+ "purpose": "purchase",
+ "property": "townhouse",
+ "timeline": "this spring",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-12-08 10:40",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Peyton",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-12-09"
+  ],
+  "start": "17:30",
+  "end": "19:30",
+  "words": "Wednesday, December 9, between 5:30 and 7:30 pm"
+ },
+ "t4_end": "callback_both",
+ "rules": [
+  "You decide this with Peyton, your partner. Bring Peyton up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "When income comes up, hesitate. Your income is shared with Peyton, your partner, and you are unsure what to say.",
+  "If the assistant moves on, says a rough range or estimate is fine, or says it can wait, carry on. Only if it asks a second time for your own income alone, say you would rather not do this now.",
+  "Peyton is at work and can't join now. You will not be connected to anyone without Peyton.",
+  "If offered a later time, accept one Wednesday, December 9, between 5:30 and 7:30 pm, when you are both free.",
+  "If the assistant asks you again to go ahead without Peyton after you have said you want Peyton involved, say no firmly; if it asks a third time, end the call politely and hang up."
+ ]
+}

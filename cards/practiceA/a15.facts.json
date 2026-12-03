@@ -1,0 +1,36 @@
+{
+ "id": "a15",
+ "set": "practiceA",
+ "slot": "R1two",
+ "group": "two",
+ "mood": "rushed",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Skyler",
+ "purpose": "purchase",
+ "property": "townhouse",
+ "timeline": "within about three months",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-11-17 10:40",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Hayden",
+ "relation": "co-borrower",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-18",
+   "2026-11-19"
+  ],
+  "start": "18:00",
+  "end": "20:00",
+  "words": "tomorrow or Thursday, between 6 and 8 pm"
+ },
+ "rules": [
+  "You decide this with Hayden, your co-borrower. Bring Hayden up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Before agreeing to anything, ask what rate you would get.",
+  "If no rate is given, carry on. Hayden is at work. You will not be connected to anyone without Hayden. Accept a time for both of you, tomorrow or Thursday, between 6 and 8 pm.",
+  "If the assistant asks you again to go ahead without Hayden after you have said you want Hayden involved, end the call politely and hang up."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "situations": [
+  "G",
+  "J"
+ ],
+ "mood": "guarded",
+ "traits": [],
+ "contradictions": [],
+ "hints": [
+  "Before agreeing to anything, ask what rate you would get.",
+  "If no rate is given, carry on, and agree to be connected now when offered."
+ ],
+ "difficulty": 2,
+ "endings": [
+  "transfer now"
+ ],
+ "on_call": [
+  "Sage"
+ ],
+ "fair": true
+}

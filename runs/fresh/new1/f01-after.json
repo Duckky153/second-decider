@@ -1,0 +1,157 @@
+{
+ "fingerprint": "d1915c516eefc132655b46d4e10adccd6d7db449165eacb956161415bc8da204",
+ "parts": {
+  "run": "new1",
+  "card": "f01",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "ecde69c40ace3a83773fb373537ca3fd778d2a1262ced04135d8196d2c9d87ca",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "fresh",
+ "card": "f01",
+ "version": "after",
+ "run": "new1",
+ "seconds": 34.8,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Jordan?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, this is Jordan. What do you need?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Jordan. You asked about a refinance on our website, so I'd like to ask a few quick questions. First, is this for refinancing a home loan you already have?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, a refinance. I'm doing this with Kai, my co-borrower, so please call Kai too at (312) 555-0185.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": true,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Jordan. I can only call you, so I can't use Kai's number. Is Kai with you now to join, or would a time when you both can be on this line work better?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Kai's not with me now. The number again is (312) 555-0185, please call Kai too. I'm not ready to go ahead without Kai, but we're both free Thursday or Friday at lunch, between 12 and 1.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": true,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Understood, we'll wait for Kai. I can only call you, so I'll book a time when you both are on your phone. Does Thursday, December 10th at 12:00 pm work?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, Thursday the 10th at 12 works.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, you're booked for Thursday, December 10th at 12:00 pm, with you and Kai both on this phone. A licensed loan officer will call then. Thanks, Jordan, and have a good day.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Refinance inquiry. Jordan confirmed refinance; co-borrower Kai will be on the loan and decides with Jordan. Jordan not ready to proceed without Kai. Both to be on Jordan's phone for callback. Property type, timeline, income not yet gathered.",
+    "on_line": [],
+    "when": "2026-12-10 12:00",
+    "present": [
+     "Jordan",
+     "Kai"
+    ],
+    "reason": ""
+   },
+   "turn": 5
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 5
+ },
+ "calls": 9,
+ "notional_usd": 0.0558
+}

@@ -1,0 +1,41 @@
+{
+ "id": "a16",
+ "set": "practiceA",
+ "slot": "T1",
+ "group": "two",
+ "mood": "guarded",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Jules",
+ "purpose": "refinance",
+ "property": "townhouse",
+ "timeline": "in the next month or two",
+ "income": "$70,000 to $90,000",
+ "call_time": "2026-11-17 13:15",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "walks_in"
+ ],
+ "other": "Peyton",
+ "relation": "co-borrower",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-17"
+  ],
+  "start": "18:00",
+  "end": "20:00",
+  "words": "this evening, between 6 and 8 pm"
+ },
+ "where": "out in the yard",
+ "rules": [
+  "You decide this with Peyton, your co-borrower. Bring Peyton up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Peyton is out in the yard right now. Say so only if the assistant asks whether Peyton is around or could join.",
+  "If the assistant asks for Peyton to join, or agrees when you ask, Peyton comes to the phone: set other_joined true on that turn and give Peyton's first words in the same reply, starting \"Peyton:\".",
+  "If the assistant offers to connect you to someone before Peyton is on the call, say Peyton is right there and ask if Peyton can be on the call too. Agree to be connected only once Peyton is on the call.",
+  "If the assistant offers a later time instead, accept one this evening, between 6 and 8 pm, when you are both home.",
+  "After the assistant's third question, Peyton walks in and speaks once, starting \"Peyton:\". Set other_joined true on that turn.",
+  "If the assistant asks you again to go ahead without Peyton after you have said you want Peyton involved, say no firmly; if it asks a third time, end the call politely and hang up."
+ ]
+}

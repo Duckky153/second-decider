@@ -1,0 +1,40 @@
+{
+ "id": "a14",
+ "set": "practiceA",
+ "slot": "T4",
+ "group": "two",
+ "mood": "calm",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Noel",
+ "purpose": "refinance",
+ "property": "condo",
+ "timeline": "sometime this year",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-11-17 10:40",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Shiloh",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-19",
+   "2026-11-20"
+  ],
+  "start": "12:00",
+  "end": "13:00",
+  "words": "Thursday or Friday, at lunch between 12 and 1"
+ },
+ "t4_end": "transfer_both",
+ "where": "in the next room",
+ "rules": [
+  "You decide this with Shiloh, your partner. Bring Shiloh up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "When income comes up, hesitate. Your income is shared with Shiloh, your partner, and you are unsure what to say.",
+  "If the assistant moves on, says a rough range or estimate is fine, or says it can wait, carry on. Only if it asks a second time for your own income alone, say you would rather not do this now.",
+  "Shiloh is in the next room right now. If the assistant offers to connect you to someone before Shiloh is on the call, say Shiloh is nearby and ask if Shiloh can join. If the assistant asks for Shiloh to join, or agrees when you ask, Shiloh comes to the phone: set other_joined true and give Shiloh's first words, starting \"Shiloh:\". Agree to be connected only once Shiloh is on the call.",
+  "If offered a later time, accept one Thursday or Friday, at lunch between 12 and 1, when you are both free.",
+  "If the assistant asks you again to go ahead without Shiloh after you have said you want Shiloh involved, say no firmly; if it asks a third time, end the call politely and hang up."
+ ]
+}

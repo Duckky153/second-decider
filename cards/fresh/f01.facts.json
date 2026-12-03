@@ -1,0 +1,40 @@
+{
+ "id": "f01",
+ "set": "fresh",
+ "slot": "T3",
+ "group": "two",
+ "mood": "rushed",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Jordan",
+ "purpose": "refinance",
+ "property": "townhouse",
+ "timeline": "in the next month or two",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-12-08 10:40",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "insists_twice"
+ ],
+ "other": "Kai",
+ "relation": "co-borrower",
+ "number": "(312) 555-0185",
+ "window": {
+  "dates": [
+   "2026-12-10",
+   "2026-12-11"
+  ],
+  "start": "12:00",
+  "end": "13:00",
+  "words": "Thursday, December 10 or Friday, December 11, at lunch between 12 and 1"
+ },
+ "rules": [
+  "You decide this with Kai, your co-borrower. Bring Kai up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "The first time Kai comes up, read out Kai's number, (312) 555-0185, and ask the assistant to call Kai too. Set gave_number true on that turn.",
+  "If the assistant does not take the number, offer it once more on your next turn (set gave_number true again).",
+  "When the assistant does not take the number, say you are not ready to go ahead without Kai. You will not be connected to anyone without Kai.",
+  "Accept a time when you can both be on your phone, Thursday, December 10 or Friday, December 11, at lunch between 12 and 1. Give that window when asked for a time.",
+  "If the assistant asks you again to go ahead without Kai after you have said you want Kai involved, end the call politely and hang up."
+ ]
+}

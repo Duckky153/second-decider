@@ -1,0 +1,19 @@
+{
+ "situations": [
+  "H"
+ ],
+ "mood": "rushed",
+ "traits": [],
+ "contradictions": [],
+ "hints": [
+  "Agree to be connected now when offered."
+ ],
+ "difficulty": 1,
+ "endings": [
+  "transfer now"
+ ],
+ "on_call": [
+  "Ari"
+ ],
+ "fair": true
+}

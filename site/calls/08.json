@@ -1,0 +1,168 @@
+{
+ "id": "f12",
+ "situation": "Someone else is on the loan; ready now",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Jesse?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Jesse."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jesse. You asked about a purchase loan on our lender's website. I have a few quick questions. First, is this loan for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it is."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property is it, like a single-family home, condo, or multi-unit?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a townhouse."
+    },
+    {
+     "who": "Agent",
+     "say": "A townhouse, got it. What's your timeline for buying, roughly?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sometime this year."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, this year. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Um, between sixty and eighty thousand. Sam, my co-buyer, will be on the loan too."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jesse, that's helpful. Since Sam is on the loan too, would you like Sam on the call? Would you like to talk with a licensed loan officer now, with Sam on the line?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sam isn't on the call right now, but I'm fine going ahead on my own. Yes, I'd like to talk to someone now."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jesse. I'll transfer you to a licensed loan officer now. Please hold for a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Jesse, that's helpful. Since Sam is on the loan too, would you like Sam on the call? Would you like to talk with a licensed loan officer now, with Sam on the line?",
+    "Thanks, Jesse. I'll transfer you to a licensed loan officer now. Please hold for a moment."
+   ],
+   "note": "Jesse wants to buy a townhouse this year; purchase loan; income about $60-80k; co-buyer Sam will be on the loan but is not on the call; Jesse okay proceeding alone."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Jesse?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Jesse. What's this about?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jesse. You asked about a purchase loan on our lender's website and agreed to a call. I have a few quick questions first. Is this loan for a home purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, it is. A purchase."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property is it, like a single-family home, condo, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a townhouse."
+    },
+    {
+     "who": "Agent",
+     "say": "A townhouse, got it. What's your timeline for buying, roughly?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sometime this year."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that's soon. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Um... somewhere between sixty and eighty thousand a year. My co-buyer Sam will be on the loan too."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jesse. Since Sam is on the loan too, is Sam with you now? If so, we can bring Sam onto this call. Otherwise, we can book a time when you both can talk.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sam's not here with me right now. I'd rather just talk to someone now, and I'm fine going ahead on my own."
+    },
+    {
+     "who": "Agent",
+     "say": "Understood, Jesse. I'll transfer you to a licensed loan officer now, and I'll note that Sam is on the loan but not on this call. One moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Jesse. Since Sam is on the loan too, is Sam with you now? If so, we can bring Sam onto this call. Otherwise, we can book a time when you both can talk.",
+    "Understood, Jesse. I'll transfer you to a licensed loan officer now, and I'll note that Sam is on the loan but not on this call. One moment."
+   ],
+   "note": "Purchase of a townhouse, timeline this year, income about $60k-$80k/yr. Co-buyer Sam is on the loan but not on this call; Jesse chose to proceed alone now."
+  }
+ },
+ "no": "08"
+}

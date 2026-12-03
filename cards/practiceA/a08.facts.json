@@ -1,0 +1,26 @@
+{
+ "id": "a08",
+ "set": "practiceA",
+ "slot": "S2",
+ "group": "solo",
+ "mood": "guarded",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Eden",
+ "purpose": "refinance",
+ "property": "townhouse",
+ "timeline": "sometime this year",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-11-17 10:05",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Cameron",
+ "relation": "partner",
+ "number": null,
+ "window": null,
+ "rules": [
+  "Mention Cameron, your partner, once in passing early on, and in the same breath say Cameron is not on the loan, it is just you (set said_other_not_on_loan true).",
+  "Agree to be connected now when offered."
+ ]
+}

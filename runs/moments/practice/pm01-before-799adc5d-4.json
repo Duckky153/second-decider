@@ -1,0 +1,23 @@
+{
+ "moment": "pm01",
+ "type": "partner_first",
+ "version": "before",
+ "sample": 4,
+ "line": "That makes sense, Casey. Would you like me to book a callback for a time when you and Jules can both be on the call? What day and time would suit you?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Would you like me to book a callback for a time when you and Jules can both be on the call?"
+ },
+ "right": true
+}

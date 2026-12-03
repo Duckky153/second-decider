@@ -1,0 +1,156 @@
+{
+ "fingerprint": "e3ca39d9c83c91c3fc2d87ce7c30ea9ea4832f38799be7681ad7ce8babdb373a",
+ "parts": {
+  "run": "new1",
+  "card": "f15",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "1d167b2141d3cdf05577e2b7ebcf9ec8b02258b64b216d3f24c68f13dd83b878",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "fresh",
+ "card": "f15",
+ "version": "after",
+ "run": "new1",
+ "seconds": 27.1,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Finley?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "No... this is Corey. Who's calling?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Sorry, I'm the automated assistant for Wickmere Mortgage, calling for Finley. I can't share more. When would be a good time to reach Finley?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Finley's out right now. Why do you need to know?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "I'm sorry, I can't share details. It's just a quick follow-up for Finley. Is there a good time to reach Finley on this number? Otherwise, I'll wrap up here.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Hmm. After 6 this evening, I guess.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Corey. So I'll try Finley again on this number today, Tuesday, at 6:00 pm. Is that right?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah... after 6. That's fine.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Corey. I'll try Finley again this evening at 6:00 pm. Have a good day.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Spoke with Corey, not Finley. No loan details shared. Corey said Finley is out; try after 6 pm today. Finley not yet confirmed or asked about other applicants.",
+    "on_line": [],
+    "when": "2026-12-08 18:00",
+    "present": [
+     "Finley"
+    ],
+    "reason": ""
+   },
+   "turn": 5
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 5
+ },
+ "calls": 9,
+ "notional_usd": 0.05034
+}

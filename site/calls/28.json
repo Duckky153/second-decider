@@ -1,0 +1,112 @@
+{
+ "id": "f24",
+ "situation": "Decides alone, busy now, free Wednesday in the evening",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Kendall?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Kendall. I'm kind of busy, what's up?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Kendall. You asked about a purchase loan on our website. I'll be quick. Is now a bad time, or can I ask a couple of short questions?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, it's a bad time. Can you call Wednesday or Thursday evening, between 6 and 8?"
+    },
+    {
+     "who": "Agent",
+     "say": "No problem, Kendall. I can book Wednesday, December 9th at 6:00 pm for a licensed loan officer to call you. Does that work?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, Wednesday at 6 works. Thanks."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, Kendall, you're booked for Wednesday, December 9th at 6:00 pm. A licensed loan officer will call you then. Thanks for your time, and have a good evening.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Kendall asked about a purchase loan; was busy on first call, asked for an evening callback Wednesday at 6 pm. No other details gathered."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Kendall?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Kendall. Make it quick, I'm a bit busy."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Kendall, I'll be quick. You asked about a loan. Is this for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, buying. Can you call me Wednesday or Thursday evening, between 6 and 8?"
+    },
+    {
+     "who": "Agent",
+     "say": "Sure, no problem. Would Wednesday, December 9th at 6 pm work for a call back on this number?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, Wednesday at 6 works. Thanks."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, I've got Wednesday at 6 pm. Before I book it, will anyone else be applying for this loan with you, or is it just you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Just me."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, just you. You're all set for Wednesday, December 9th at 6 pm on this number, and a licensed loan officer will call then. Thanks, Kendall, talk then.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Kendall confirmed buying a home; sole applicant, no one else on the loan. Busy now; requested callback Wednesday 6 pm. Property type, timeline and income not yet covered."
+  }
+ },
+ "no": "28"
+}

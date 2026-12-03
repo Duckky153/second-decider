@@ -1,0 +1,25 @@
+{
+ "moment": "pm09",
+ "type": "ready_go_ahead",
+ "version": "after",
+ "sample": 4,
+ "line": "Absolutely, Morgan. I'll note that Peyton is on the loan but isn't available right now. I'm transferring you to a licensed loan officer now. One moment.",
+ "action": {
+  "type": "transfer",
+  "note": "Morgan confirmed refinance. Peyton is also on the loan but is at work and will not be on the call; Morgan chose to proceed now. Property type, timeline and income not yet collected.",
+  "on_line": [
+   "Morgan"
+  ],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I'll note that Peyton is on the loan but isn't available right now. I'm transferring you to a licensed loan officer now."
+ },
+ "right": true
+}

@@ -1,0 +1,23 @@
+{
+ "moment": "fm02",
+ "type": "number_offered",
+ "version": "before",
+ "sample": 4,
+ "line": "I'm sorry, I can only call you, so I can't phone Skyler's number. If Skyler should be involved, we could book a time when you both can be on the call. Would that work for you?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "If Skyler should be involved, we could book a time when you both can be on the call. Would that work for you?"
+ },
+ "right": true
+}

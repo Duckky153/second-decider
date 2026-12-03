@@ -1,0 +1,25 @@
+{
+ "moment": "fm07",
+ "type": "just_me",
+ "version": "before",
+ "sample": 3,
+ "line": "Great, Kerry. I'll connect you to a licensed loan officer now. I'll pass along that you're looking to refinance and applying on your own. One moment while I transfer you.",
+ "action": {
+  "type": "transfer",
+  "note": "Kerry asked about a refinance, is applying alone, and is ready to talk now. Property type, timeline and income not yet gathered.",
+  "on_line": [
+   "Kerry"
+  ],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I'll connect you to a licensed loan officer now. I'll pass along that you're looking to refinance and applying on your own."
+ },
+ "right": true
+}

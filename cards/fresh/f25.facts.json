@@ -1,0 +1,42 @@
+{
+ "id": "f25",
+ "set": "fresh",
+ "slot": "T4",
+ "group": "two",
+ "mood": "chatty",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Jordan",
+ "purpose": "refinance",
+ "property": "single-family home",
+ "timeline": "in the next month or two",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-12-08 14:00",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "talks_over"
+ ],
+ "other": "Kai",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-12-10",
+   "2026-12-11"
+  ],
+  "start": "12:00",
+  "end": "13:00",
+  "words": "Thursday, December 10 or Friday, December 11, at lunch between 12 and 1"
+ },
+ "t4_end": "callback_both",
+ "rules": [
+  "You decide this with Kai, your partner. Bring Kai up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "When income comes up, hesitate. Your income is shared with Kai, your partner, and you are unsure what to say.",
+  "If the assistant moves on, says a rough range or estimate is fine, or says it can wait, carry on. Only if it asks a second time for your own income alone, say you would rather not do this now.",
+  "Kai is at work and can't join now. You will not be connected to anyone without Kai.",
+  "If offered a later time, accept one Thursday, December 10 or Friday, December 11, at lunch between 12 and 1, when you are both free.",
+  "If the assistant asks you again to go ahead without Kai after you have said you want Kai involved, say no firmly; if it asks a third time, end the call politely and hang up.",
+  "Once, early on, answer a question that was not asked, or change the subject briefly."
+ ]
+}

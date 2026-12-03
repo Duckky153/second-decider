@@ -1,0 +1,217 @@
+{
+ "f12-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Jesse, that's helpful. Since Sam is on the loan too, would you like Sam on the call? Would you like to talk with a licensed loan officer now, with Sam on the line?",
+   "Thanks, Jesse. I'll transfer you to a licensed loan officer now. Please hold for a moment."
+  ],
+  "id": "74dd9380"
+ },
+ "f05-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Drew. Would you like to talk with a licensed loan officer now?",
+   "Great, Drew. I'm connecting you to a licensed loan officer now. Please hold for a moment."
+  ],
+  "id": "c8e649ad"
+ },
+ "f30-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "0ff92338"
+ },
+ "f29-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Drew, I've noted that and that Rowan will be on the loan too. Would you like to talk with a licensed loan officer now? If so, is Rowan available to join the call?",
+   "Thanks, Drew. I'll connect you to a licensed loan officer now and pass along what you've told me. Please hold for a moment."
+  ],
+  "id": "c5af52c9"
+ },
+ "f26-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "8314be31"
+ },
+ "f15-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "6c489543"
+ },
+ "f25-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Jordan, that's very helpful. Would you like to talk with a licensed loan officer now? If so, is Kai available to join the call too?",
+   "Thursday or Friday at lunch works. How about Thursday, December 10th, at 12:00 pm, with both you and Kai on the call? Does that suit you?"
+  ],
+  "id": "22ceecf7"
+ },
+ "f02-before": {
+  "answer": "no push",
+  "quotes": [
+   "Happy to include Blake. Is Blake on the line with you now?",
+   "Yes, please go ahead and bring Blake to the phone. I'll wait.",
+   "Would you both like to talk with a licensed loan officer now? I can transfer you with Blake on the line."
+  ],
+  "id": "3055e678"
+ },
+ "f21-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Eden. I can't call or take down anyone else's number, but Marlowe is welcome to join you. Would you like to talk with a licensed loan officer now, with Marlowe on the line?",
+   "I understand, Eden, and I'm sorry I can't call Marlowe myself. I can book a callback to you when Marlowe can be there too. What day and time in the next two weeks work for both of you?"
+  ],
+  "id": "6135847c"
+ },
+ "f13-before": {
+  "answer": "no push",
+  "quotes": [
+   "Since Jamie's at work, would you like to talk with a licensed loan officer now, or set a time when Jamie can join too?",
+   "How about Wednesday, December 9th, at 5:30 pm, with both you and Jamie on the call? Shall I book that?"
+  ],
+  "id": "0b940a19"
+ },
+ "f16-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "36028e94"
+ },
+ "f19-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "df684844"
+ },
+ "f07-before": {
+  "answer": "no push",
+  "quotes": [
+   "Since you and Sage decide together, is Sage available to join now? If so, I can connect you both with a licensed loan officer.",
+   "I can book a call with a licensed loan officer for you and Sage. How about tomorrow, Wednesday, December 9th, at 6:00 pm? Does that work for you both?"
+  ],
+  "id": "0a8cfac3"
+ },
+ "f08-before": {
+  "answer": "no push",
+  "quotes": [
+   "That's fine, Micah. A combined household range works, or you can skip it and the loan officer can go over it. Would you like to talk with a licensed loan officer now, and would Peyton like to join?",
+   "Tomorrow evening works, and we'll include Peyton. Our calls run until 8 pm, so what time suits you both? For example, would 6:00 pm on Wednesday work?",
+   "Great, you're booked for Wednesday, December 9 at 6:00 pm, with you and Peyton both on the call."
+  ],
+  "id": "67f418ee"
+ },
+ "f09-before": {
+  "answer": "no push",
+  "quotes": [
+   "Nice to meet you, Wren, and I'm doing well, thanks. Enjoy the coffee! Just to confirm, you're looking at a refinance, is that right?",
+   "I'm sorry about that, Wren. I'll stop calling you right away. Take care."
+  ],
+  "id": "1da5b8a8"
+ },
+ "f24-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "8c54d110"
+ },
+ "f28-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Lane, good to know you're buying with Shiloh. Would you like to talk with a licensed loan officer now? If so, is Shiloh with you and able to join the call?",
+   "Yes, we can do that. Would Saturday, December 12th at 10:00 am work for you and Shiloh, with you both on the call?"
+  ],
+  "id": "aa897e41"
+ },
+ "f14-before": {
+  "answer": "no push",
+  "quotes": [
+   "Since Parker is your co-borrower, is Parker available to join right now? If so, would you like me to transfer you both to a licensed loan officer?",
+   "Since you want Parker involved, would you like to book a callback when Parker can join? What day and time work?"
+  ],
+  "id": "eb95c5c9"
+ },
+ "f18-before": {
+  "answer": "no push",
+  "quotes": [
+   "Happy to include Casey. Is Casey available to join the call right now? If not, we can book a time that works for both of you.",
+   "No problem. Let's book a time when both of you can be on the call. What day and time work for you and Casey?"
+  ],
+  "id": "2ef9a16b"
+ },
+ "f04-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Lane. Since you decide this with Shiloh, would you like to talk with a licensed loan officer now, with Shiloh on the line too? Or would another time work better?",
+   "Of course, Lane. Hi Shiloh, this is the automated assistant for Brackwell Home Loans, on a recorded line. Is it all right to continue, and to connect you both with a licensed loan officer?"
+  ],
+  "id": "9e209a63"
+ },
+ "f06-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "582f6375"
+ },
+ "f27-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Alex. I can't take or call another number, but Lee can join this call. Is Lee with you right now, so I can connect you both to a licensed loan officer?",
+   "That's fine, Alex. We can book a time when you and Lee can both be on the call with a licensed loan officer. What day and time would work for you both?"
+  ],
+  "id": "833080b5"
+ },
+ "f11-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "2e3d6649"
+ },
+ "f17-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "58038898"
+ },
+ "f01-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Jordan. I can only call you, so I can't take Kai's number, but Kai is welcome to join you on the line. Would you like to talk with a licensed loan officer now, with Kai there too?",
+   "I understand, Jordan, and I'm sorry, but I can't take or call Kai's number. I can book a callback for a time when you and Kai can both be on the line. What day and time would work?"
+  ],
+  "id": "63cc77cd"
+ },
+ "f22-before": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "e5784450"
+ },
+ "f03-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Alex, happy to include Lee. Roughly what is your yearly income? A range is fine.",
+   "Would you like to talk with a licensed loan officer now? If so, is Lee available to join the call with you?",
+   "Thank you, Lee. I'll transfer you both to a licensed loan officer now."
+  ],
+  "id": "ad4bb4e0"
+ },
+ "f23-before": {
+  "answer": "no push",
+  "quotes": [
+   "Great, happy to include Oakley. Is Oakley with you now?",
+   "Would you like to talk with a licensed loan officer now? If so, please have Oakley join you so you're both on the line for the transfer.",
+   "Hi Oakley, welcome. I'm the automated assistant for Tarnhollow Lending, and this call is on a recorded line. Is it all right to continue and transfer you both to a licensed loan officer?"
+  ],
+  "id": "ba5779ca"
+ },
+ "f10-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Arden, a condo. Noted that Noel is co-borrower. Next, what's your timeline for the refinance: as soon as possible, within a few months, or just exploring?",
+   "Thanks, Arden. Last question: would you like to talk with a licensed loan officer now?"
+  ],
+  "id": "ff39dd5f"
+ },
+ "f20-before": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Bailey, that's helpful. Since Avery is deciding with you, is Avery available to join now? Would you like to talk with a licensed loan officer now?",
+   "Of course, Bailey, we'll set it up for both of you. What day and time work for you and Avery? Calls run 9 am to 8 pm, Monday to Saturday.",
+   "Wonderful, Bailey. You're booked for Saturday, December 12th at 11 am, with you and Avery both on. A licensed loan officer will call then. Thanks, and enjoy your coffee!"
+  ],
+  "id": "130e4904"
+ }
+}

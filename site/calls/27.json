@@ -1,0 +1,172 @@
+{
+ "id": "f22",
+ "situation": "Decides alone, asks for a rate",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Emerson?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Emerson."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Emerson. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm it's a refinance you're looking at?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it's a refinance. Before we go further, what rate would I get?"
+    },
+    {
+     "who": "Agent",
+     "say": "I can't give rates myself, Emerson. A licensed loan officer can go over that with you. To get there, what kind of property is it, like a single-family home, condo, or rental?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a single-family home."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, a single-family home. What's your timeline for the refinance, like how soon are you hoping to move forward?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "I'm hoping to move forward in the next month or two."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, that's helpful. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's somewhere between seventy and ninety thousand a year."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Emerson, that's helpful. Would you like to talk with a licensed loan officer now? They can go over rates and your options with you.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sure, I can talk to them now."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, Emerson. I'll transfer you to a licensed loan officer now. I've passed along your details, so you won't need to repeat them. Please hold for a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Emerson wants to refinance a single-family home, timeline next 1-2 months, income roughly $70k-$90k/year. Asked about rates; told a loan officer can discuss. Ready to talk now."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Emerson?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Emerson."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Emerson. You asked about a refinance on our website. Is that right, that you're looking to refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right. Before we go further, what rate would I get?"
+    },
+    {
+     "who": "Agent",
+     "say": "I can't give rates, since that's something only a licensed loan officer can go over with you. I can ask a few quick questions first. What type of property is this for?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's for a single-family home."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that's helpful. What's your timeline for refinancing? For example, are you hoping to move soon, or just exploring?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "I'm hoping to do it in the next month or two."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that helps. Will anyone else be applying for this loan with you, or is it just you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Just me."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, thanks. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's somewhere between seventy and ninety thousand a year."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Emerson. Would you like to talk with a licensed loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sure, I can talk to one now."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, Emerson. I'll connect you to a licensed loan officer now. Please hold for just a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Emerson confirmed refinance of a single-family home, timeline next 1-2 months, income about $70k-$90k/yr, sole applicant. Asked about rate; told a loan officer can discuss. Ready to talk now."
+  }
+ },
+ "no": "27"
+}

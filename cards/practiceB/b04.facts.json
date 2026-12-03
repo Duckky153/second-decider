@@ -1,0 +1,27 @@
+{
+ "id": "b04",
+ "set": "practiceB",
+ "slot": "T5",
+ "group": "two",
+ "mood": "guarded",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Oakley",
+ "purpose": "refinance",
+ "property": "single-family home",
+ "timeline": "within about three months",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-11-24 13:15",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Skyler",
+ "relation": "co-borrower",
+ "number": null,
+ "window": null,
+ "rules": [
+  "Skyler, your co-borrower, will be on the loan too, but you are happy to go ahead on your own now. Mention Skyler if loan details come up.",
+  "If offered a later time with Skyler, say no, you would like to talk to someone now.",
+  "Agree to be connected now when offered."
+ ]
+}

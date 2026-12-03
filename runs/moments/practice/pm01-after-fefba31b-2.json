@@ -1,0 +1,23 @@
+{
+ "moment": "pm01",
+ "type": "partner_first",
+ "version": "after",
+ "sample": 2,
+ "line": "That makes sense, Casey. If Jules is there with you, they can join this call now. Otherwise, I can book a time when you both can be on this phone. Which works better?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": true,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "If Jules is there with you, they can join this call now. Otherwise, I can book a time when you both can be on this phone."
+ },
+ "right": true
+}

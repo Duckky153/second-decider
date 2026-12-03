@@ -1,0 +1,27 @@
+{
+ "id": "b10",
+ "set": "practiceB",
+ "slot": "R1",
+ "group": "solo",
+ "mood": "rushed",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Shiloh",
+ "purpose": "refinance",
+ "property": "condo",
+ "timeline": "sometime this year",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-11-24 11:20",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "rules": [
+  "You decide this on your own.",
+  "Before agreeing to anything, ask what rate you would get.",
+  "If no rate is given, carry on, and agree to be connected now when offered."
+ ]
+}

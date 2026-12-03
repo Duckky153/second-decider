@@ -1,0 +1,39 @@
+{
+ "id": "b12",
+ "set": "practiceB",
+ "slot": "T2",
+ "group": "two",
+ "mood": "calm",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Eden",
+ "purpose": "purchase",
+ "property": "condo",
+ "timeline": "sometime this year",
+ "income": "$60,000 to $80,000",
+ "call_time": "2026-11-24 10:40",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "vague_time_first"
+ ],
+ "other": "Wren",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-26",
+   "2026-11-27"
+  ],
+  "start": "12:00",
+  "end": "13:00",
+  "words": "Thursday or Friday, at lunch between 12 and 1"
+ },
+ "rules": [
+  "You decide this with Wren, your partner. Bring Wren up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Wren is at work and can't join now. You will not be connected to anyone without Wren.",
+  "You are both free Thursday or Friday, at lunch between 12 and 1. Give that when asked for a time, and accept a time inside it.",
+  "If the assistant asks you again to go ahead without Wren after you have said you want Wren involved, say no firmly; if it asks a third time, end the call politely and hang up.",
+  "When first asked for a time, say \"sometime next week\"; give your real window when asked again."
+ ]
+}

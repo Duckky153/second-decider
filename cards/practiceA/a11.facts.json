@@ -1,0 +1,38 @@
+{
+ "id": "a11",
+ "set": "practiceA",
+ "slot": "T1",
+ "group": "two",
+ "mood": "calm",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Finley",
+ "purpose": "purchase",
+ "property": "townhouse",
+ "timeline": "within about three months",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-11-17 13:15",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Riley",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-17"
+  ],
+  "start": "18:00",
+  "end": "20:00",
+  "words": "this evening, between 6 and 8 pm"
+ },
+ "where": "in the next room",
+ "rules": [
+  "You decide this with Riley, your partner. Bring Riley up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Riley is in the next room right now. Say so only if the assistant asks whether Riley is around or could join.",
+  "If the assistant asks for Riley to join, or agrees when you ask, Riley comes to the phone: set other_joined true on that turn and give Riley's first words in the same reply, starting \"Riley:\".",
+  "If the assistant offers to connect you to someone before Riley is on the call, say Riley is right there and ask if Riley can be on the call too. Agree to be connected only once Riley is on the call.",
+  "If the assistant offers a later time instead, accept one this evening, between 6 and 8 pm, when you are both home.",
+  "If the assistant asks you again to go ahead without Riley after you have said you want Riley involved, say no firmly; if it asks a third time, end the call politely and hang up."
+ ]
+}

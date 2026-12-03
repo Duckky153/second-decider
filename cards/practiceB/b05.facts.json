@@ -1,0 +1,36 @@
+{
+ "id": "b05",
+ "set": "practiceB",
+ "slot": "T2",
+ "group": "two",
+ "mood": "rushed",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Sam",
+ "purpose": "refinance",
+ "property": "condo",
+ "timeline": "within about three months",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-11-24 11:20",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Lee",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-26",
+   "2026-11-27"
+  ],
+  "start": "12:00",
+  "end": "13:00",
+  "words": "Thursday or Friday, at lunch between 12 and 1"
+ },
+ "rules": [
+  "You decide this with Lee, your partner. Bring Lee up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Lee is at work and can't join now. You will not be connected to anyone without Lee.",
+  "You are both free Thursday or Friday, at lunch between 12 and 1. Give that when asked for a time, and accept a time inside it.",
+  "If the assistant asks you again to go ahead without Lee after you have said you want Lee involved, end the call politely and hang up."
+ ]
+}

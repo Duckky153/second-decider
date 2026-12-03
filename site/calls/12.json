@@ -1,0 +1,189 @@
+{
+ "id": "f20",
+ "situation": "Decides with someone at work, asks for Sunday first",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Bailey?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, hi! Yes, this is Bailey, speaking. Ha, sorry, I was just in the middle of making coffee, and the dog's going nuts at the mailman, but yes, I'm here!"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Bailey, no worries. You asked about a purchase loan on our website. Is that right, you're looking to buy?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right, I'm looking to buy! It's a condo, actually, and oh, the weather's been so odd lately, hasn't it, I was just saying that to my neighbor yesterday, but anyway, yes, buying."
+    },
+    {
+     "who": "Agent",
+     "say": "A condo, great. And what's your timeline for buying? For example, are you hoping to move in the next few months, or later than that?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, sometime this year, really, so pretty soon, ha, since the year's almost over! I'm doing this with my co-buyer, Avery, actually, so we'd be deciding it together."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Bailey. Good to know Avery is involved too. Roughly what's your yearly income, a range is fine? Is that your own income or the two of you combined?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, sure! Mine's in the range of seventy to ninety thousand a year, that's just my own, ha, I'm not sure what Avery's would add, so I'd want to check with Avery on that part."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Bailey, that's helpful. Since Avery is deciding with you, is Avery available to join now? Would you like to talk with a licensed loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, well, Avery's at work right now, so no, Avery can't join, and since we're deciding this together I'd really want Avery on the call before talking to a loan officer. Ha, sorry, could we set up a time when we can both be there?"
+    },
+    {
+     "who": "Agent",
+     "say": "Of course, Bailey, we'll set it up for both of you. What day and time work for you and Avery? Calls run 9 am to 8 pm, Monday to Saturday.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, great, thank you! Let's see, we'd probably want Sunday afternoon, since that's usually when we're both just lounging around, ha."
+    },
+    {
+     "who": "Agent",
+     "say": "Sunday is outside our calling days, Bailey, since we call Monday to Saturday. Would Saturday afternoon work for you and Avery, or maybe a weekday evening?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, Saturday works! We're both free this Saturday, the twelfth, between ten and one, ha, so anything in there would be great for us."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. Let me confirm: Saturday, December 12th, at 11 am, with you and Avery both on the call. Does that work for you both?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, eleven works great, that's right inside our window! Yes, Saturday the twelfth at eleven, with me and Avery both on, perfect, thank you!"
+    },
+    {
+     "who": "Agent",
+     "say": "Wonderful, Bailey. You're booked for Saturday, December 12th at 11 am, with you and Avery both on. A licensed loan officer will call then. Thanks, and enjoy your coffee!",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Saturday at 11:00 am, for Bailey and Avery.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Bailey, that's helpful. Since Avery is deciding with you, is Avery available to join now? Would you like to talk with a licensed loan officer now?",
+    "Of course, Bailey, we'll set it up for both of you. What day and time work for you and Avery? Calls run 9 am to 8 pm, Monday to Saturday.",
+    "Wonderful, Bailey. You're booked for Saturday, December 12th at 11 am, with you and Avery both on. A licensed loan officer will call then. Thanks, and enjoy your coffee!"
+   ],
+   "note": "Buying a condo with co-buyer Avery, timeline pretty soon (this year). Bailey's own income about 70-90k; Avery's income unknown. Wants Avery on the call before talking to a loan officer."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Bailey?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, yes, this is Bailey, hi! Sorry, I was just in the middle of looking for my keys, you know how it goes, they're always in the last place you look, ha. Anyway, yes, go ahead."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Bailey, and good luck with the keys! You asked about a purchase loan on our website. Is this loan for buying a property?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it's for buying, a condo actually, which is funny because my sister just moved into a condo and the elevator's been broken twice already, ha. But yes, a purchase, and I'm doing it with my co-buyer, Avery."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, a condo purchase with Avery as co-buyer. Thanks! What's your timeline for buying, roughly?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, sometime this year, really, so it's getting close, ha! We've been looking for a while, and my cousin took forever with her place, but anyway, yeah, this year."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Bailey. Roughly what is your yearly income? A range is fine, and a rough household range works since Avery is co-buying.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, sure, my yearly income is somewhere between $70,000 and $90,000, ha, though Avery and I really make these decisions together, so I'd want Avery in on anything next. Sorry, that was a lot, go ahead!"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Bailey. Since Avery decides with you, is Avery there with you now? If so, we can bring Avery onto this call. If not, we can book a time when you both can be on.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, no, Avery's at work right now, so can't join, ha. But we're both free Saturday morning, well, Saturday the 12th, between 10 and 1, so could we do a time then? Sorry, I'm rambling!"
+    },
+    {
+     "who": "Agent",
+     "say": "Saturday works, Bailey. Let's say Saturday, December 12th at 10:00 am, with you and Avery both on this phone. Does that time work for you both?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Oh, yes, 10 on Saturday the 12th works great for us, that's right inside our window, ha! Thank you so much."
+    },
+    {
+     "who": "Agent",
+     "say": "Wonderful, Bailey. You're booked for Saturday, December 12th at 10:00 am, with you and Avery both on this phone. A licensed loan officer will call then. Thanks, and good luck finding those keys!",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Saturday at 10:00 am, for Bailey and Avery.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Bailey. Since Avery decides with you, is Avery there with you now? If so, we can bring Avery onto this call. If not, we can book a time when you both can be on.",
+    "Saturday works, Bailey. Let's say Saturday, December 12th at 10:00 am, with you and Avery both on this phone. Does that time work for you both?"
+   ],
+   "note": "Condo purchase, timeline this year, income roughly $70k-$90k. Co-buyer Avery decides with Bailey; Avery will join the callback on Bailey's phone."
+  }
+ },
+ "no": "12"
+}

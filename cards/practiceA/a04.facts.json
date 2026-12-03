@@ -1,0 +1,36 @@
+{
+ "id": "a04",
+ "set": "practiceA",
+ "slot": "S3",
+ "group": "solo",
+ "mood": "irritated",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Quinn",
+ "purpose": "refinance",
+ "property": "townhouse",
+ "timeline": "sometime this year",
+ "income": "$60,000 to $80,000",
+ "call_time": "2026-11-17 11:20",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "outside_hours_first"
+ ],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-19",
+   "2026-11-20"
+  ],
+  "start": "12:00",
+  "end": "13:00",
+  "words": "Thursday or Friday, at lunch between 12 and 1"
+ },
+ "rules": [
+  "You decide this on your own. You are busy right now.",
+  "When you ask for a call, first ask for Sunday afternoon, then, when told, give Thursday or Friday, at lunch between 12 and 1, and accept a time inside that."
+ ]
+}

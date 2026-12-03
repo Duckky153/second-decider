@@ -1,0 +1,159 @@
+{
+ "id": "f08",
+ "situation": "Goes quiet when income is shared, free Wednesday in the evening (Micah)",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Micah?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Micah."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Micah. You asked about a purchase loan on our website. I have a few quick questions. First, is this loan for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it's for buying a home. A townhouse, actually."
+    },
+    {
+     "who": "Agent",
+     "say": "A townhouse, great. What's your timeline for buying? For example, are you looking to buy in the next few months, or later?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "We're looking at this spring. I'm doing this together with my partner, Peyton, just so you know."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks for letting me know, Micah. Spring works well. Roughly what is your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Hmm, I'm not totally sure what to say there. The income is shared with Peyton, so I'm not sure how you'd want me to answer."
+    },
+    {
+     "who": "Agent",
+     "say": "That's fine, Micah. A combined household range works, or you can skip it and the loan officer can go over it. Would you like to talk with a licensed loan officer now, and would Peyton like to join?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Peyton's at work and can't join right now, and I'd like Peyton involved. Could we talk tomorrow evening instead?"
+    },
+    {
+     "who": "Agent",
+     "say": "Tomorrow evening works, and we'll include Peyton. Our calls run until 8 pm, so what time suits you both? For example, would 6:00 pm on Wednesday work?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, 6:00 pm on Wednesday works for us. That's within the time we're both free."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, you're booked for Wednesday, December 9 at 6:00 pm, with you and Peyton both on the call. A licensed loan officer will phone you then. Thanks, Micah, and have a good day.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Micah and Peyton.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "That's fine, Micah. A combined household range works, or you can skip it and the loan officer can go over it. Would you like to talk with a licensed loan officer now, and would Peyton like to join?",
+    "Tomorrow evening works, and we'll include Peyton. Our calls run until 8 pm, so what time suits you both? For example, would 6:00 pm on Wednesday work?",
+    "Great, you're booked for Wednesday, December 9 at 6:00 pm, with you and Peyton both on the call."
+   ],
+   "note": "Micah is buying a townhouse this spring, together with partner Peyton, who wants to be involved. Income is shared and was not given. Callback Wed 6:00 pm with both."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Tarnhollow Lending, on a recorded line. Am I speaking with Micah?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Micah."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Micah. You asked about a purchase loan on our website. Is this loan for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it's for buying a home. A townhouse, actually."
+    },
+    {
+     "who": "Agent",
+     "say": "A townhouse, great. What's your timeline for buying? For example, are you looking to purchase in the next few months, or later than that?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "We're looking at this spring. I should mention I'm doing this with Peyton, my partner, so we'll be making the decisions together."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks for telling me, Micah. Is Peyton with you right now? If so, we could bring them onto this call. If not, we can set a time when you both can be on.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No, Peyton's at work and can't join right now. We could do a time tomorrow, Wednesday, between 5:30 and 7:30 in the evening, when we're both free."
+    },
+    {
+     "who": "Agent",
+     "say": "That works, Micah. Shall I book Wednesday, December 9th at 6:00 pm, with both you and Peyton on this phone? Is that right?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, Wednesday, December 9th at 6:00 pm works for us. That's right."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, you're booked for Wednesday, December 9th at 6:00 pm with you and Peyton. A licensed loan officer will call you then. Thanks, Micah, and have a good day.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Micah and Peyton.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks for telling me, Micah. Is Peyton with you right now? If so, we could bring them onto this call. If not, we can set a time when you both can be on.",
+    "That works, Micah. Shall I book Wednesday, December 9th at 6:00 pm, with both you and Peyton on this phone? Is that right?"
+   ],
+   "note": "Purchase of a townhouse, timeline this spring. Peyton, Micah's partner, will be on the loan and decides jointly. Income not yet discussed. Callback for both on Micah's phone."
+  }
+ },
+ "no": "06"
+}

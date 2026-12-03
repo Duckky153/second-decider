@@ -1,0 +1,188 @@
+{
+ "id": "f07",
+ "situation": "Decides with someone at work, free Wednesday in the evening (Jules)",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Jules?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Jules."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jules. You asked about a purchase loan on our website. Is that right, you're looking to buy a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property are you looking to buy, for example a single-family home, condo, or townhouse?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "A townhouse."
+    },
+    {
+     "who": "Agent",
+     "say": "A townhouse, got it. What's your timeline for buying, roughly? For example, in the next few months, or later than that?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "This spring."
+    },
+    {
+     "who": "Agent",
+     "say": "Spring, great. Roughly what is your yearly household income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's between $120,000 and $150,000. I'm buying with Sage, my co-borrower, so we decide together."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jules, that's helpful. Since you and Sage decide together, is Sage available to join now? If so, I can connect you both with a licensed loan officer.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No, Sage's at work and can't join now. We're both free tomorrow or Thursday, between 6 and 8 pm."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jules. I can book a call with a licensed loan officer for you and Sage. How about tomorrow, Wednesday, December 9th, at 6:00 pm? Does that work for you both?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, 6 pm tomorrow works."
+    },
+    {
+     "who": "Agent",
+     "say": "Perfect, Jules. You're booked for tomorrow, Wednesday, December 9th, at 6:00 pm, with you and Sage. A licensed loan officer will call you then. Thanks for your time, and have a good evening.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Jules and Sage.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Since you and Sage decide together, is Sage available to join now? If so, I can connect you both with a licensed loan officer.",
+    "I can book a call with a licensed loan officer for you and Sage. How about tomorrow, Wednesday, December 9th, at 6:00 pm? Does that work for you both?"
+   ],
+   "note": "Jules buying a townhouse this spring with co-borrower Sage; household income $120k-$150k; both want to be on the call, Sage at work now."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Jules?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Jules."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jules. You asked about a purchase loan on our website. Is that right, you're looking to buy a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property are you looking to buy, for example a single-family home, condo, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "A townhouse."
+    },
+    {
+     "who": "Agent",
+     "say": "A townhouse, got it. When are you hoping to buy, roughly? Like within a few months, or later?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "This spring."
+    },
+    {
+     "who": "Agent",
+     "say": "Spring, great. Roughly what is your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Between 120 and 150 thousand. It's a joint decision with Sage, my co-borrower, though."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jules. Since Sage is co-borrower, is Sage there with you now? If so, we can bring Sage onto this call. Otherwise I can book a time when you both can be on this line.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No, Sage is at work. We're both free tomorrow or Thursday, between 6 and 8 pm."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Jules. Let's book a call with a licensed loan officer for you both. Would tomorrow, Wednesday, December 9 at 6 pm work, with you and Sage both on this phone?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, 6 pm tomorrow works."
+    },
+    {
+     "who": "Agent",
+     "say": "You're all set, Jules. I've booked Wednesday, December 9 at 6 pm, with you and Sage both on this phone. A licensed loan officer will call then. Thanks, and have a good evening.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Jules and Sage.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Jules. Since Sage is co-borrower, is Sage there with you now? If so, we can bring Sage onto this call. Otherwise I can book a time when you both can be on this line.",
+    "Thanks, Jules. Let's book a call with a licensed loan officer for you both. Would tomorrow, Wednesday, December 9 at 6 pm work, with you and Sage both on this phone?"
+   ],
+   "note": "Purchase loan, townhouse, buying this spring, income $120-150k. Sage is co-borrower and joint decision-maker; both will be on the call."
+  }
+ },
+ "no": "05"
+}

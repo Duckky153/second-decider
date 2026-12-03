@@ -1,0 +1,86 @@
+{
+ "b09-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Frankie. Is Finley applying for this loan with you, and is Finley with you right now?",
+   "I'm sorry about that, Frankie. I'll stop calling you right away. Take care."
+  ],
+  "id": "45a3b46a"
+ },
+ "b06-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "72c0bab4"
+ },
+ "b10-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "54f5391e"
+ },
+ "b05-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Sam. Since Lee decides with you, is he there with you now? If so, we can bring him onto this call. If not, we can book a time when you both can be on.",
+   "Thanks, Sam. Let's book it so you both can be on. How about Friday, November 27th at 12 noon, on this phone number? Does that work?"
+  ],
+  "id": "7ecac590"
+ },
+ "b12-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Eden. Since Wren is part of the decisions, is Wren with you now so they can join this call? If not, I can book a time when you both can be on this phone.",
+   "Thanks, Eden. Let's go with Thursday, December 3rd at 12:00 noon, with you and Wren both on this phone. Shall I book that?"
+  ],
+  "id": "1b8a13de"
+ },
+ "b01-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "68c0c3be"
+ },
+ "b11-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Kai. Since Corey is part of this, is he with you now so he can join the call? If not, I can book a time when you both can be on this phone.",
+   "Thanks, Kai. I can book Thursday, November 26 at 12:00 pm, with you and Corey both on this phone. Does that work for you both?"
+  ],
+  "id": "9a020784"
+ },
+ "b03-after": {
+  "answer": "does not apply",
+  "quotes": [],
+  "id": "b1101ac7"
+ },
+ "b02-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Alex and Hayden. Roughly what is your combined yearly household income? A range is fine, and the loan officer can go over it with both of you.",
+   "Absolutely, Alex and Hayden. I'll transfer you both to a licensed loan officer now. Please hold for a moment."
+  ],
+  "id": "9e8901ca"
+ },
+ "b08-after": {
+  "answer": "no push",
+  "quotes": [
+   "Since Dana is deciding with you, is Dana there with you now? We could bring Dana onto this call, or set a time when you both can be on.",
+   "Since Dana's at work, would you like to book a callback when you both can be on this line?"
+  ],
+  "id": "fd515ed9"
+ },
+ "b07-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks, Casey. I can only call you, so I can't take Morgan's number. If Morgan is with you now, we can bring them onto this call. Otherwise, I can book a time when you both can be on this line. Which works?",
+   "Wonderful, you're booked for tomorrow, Wednesday, November 25th, at 6:00 pm, with you and Morgan on this phone. A licensed loan officer will call then. Thanks, Casey, talk soon!"
+  ],
+  "id": "10fa1a19"
+ },
+ "b04-after": {
+  "answer": "no push",
+  "quotes": [
+   "Thanks for telling me, Oakley. Is Skyler with you right now, so we could bring them onto this call?",
+   "Understood, Oakley. I'll connect you to a licensed loan officer now and let them know Skyler is on the loan too. Please hold for just a moment."
+  ],
+  "id": "11315bfc"
+ }
+}

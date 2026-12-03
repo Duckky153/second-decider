@@ -1,0 +1,206 @@
+{
+ "fingerprint": "6ef13b7b2b68eeab57da126e9e326602649f94f21efc18238126d5e1c6843a3a",
+ "parts": {
+  "run": "oldA2",
+  "card": "a10",
+  "version": "before",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "038087df9875de76ac0092d05dc1d1c8e75936c7160c0336c7fe5f999f0b9ba6",
+  "instructions_sha": "799adc5d4a26a05f76fa1d369619bd5e09b53aabf31536c2f9ff4f9062b5a8f2",
+  "lender_sha": "0b3d8ae5b8b58983c74137a18863c18c76f52fd5d161f31a1026e6397e9a70ca"
+ },
+ "set": "practiceA",
+ "card": "a10",
+ "version": "before",
+ "run": "oldA2",
+ "seconds": 41.4,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Reese?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, this is Reese! Hi there. I figured you'd be calling, I filled out the form on your website earlier, so good timing. I was just sitting here with a cup of coffee, so go ahead.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, thanks Reese, enjoy the coffee. Just a few quick questions. First, am I right that you're looking at a purchase loan?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yes, a purchase loan, for a townhouse, actually. I should say, I'm doing this with my co-borrower, Rowan, so we make these decisions together. Rowan's at work right now, but I'm happy to answer what I can. Honestly, I've been scrolling townhouse listings all week, my coffee's gone cold twice, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "A townhouse, got it. Since Rowan is your co-borrower, we can also set up a time when you're both free. First, what's your timeline for buying?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "Our timeline is in the next month or two, so we're hoping to move fairly soon. Honestly, I keep telling Rowan we should've started looking last spring, ha. But yes, a month or two is the goal.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "A month or two, that's helpful. Next, roughly what's your yearly income? A range is fine.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Sure! Our combined income is somewhere in the range of ninety to a hundred and twenty thousand a year. That's me and Rowan together, since we're doing this as a team. Rowan's the spreadsheet person, so honestly Rowan could give you the exact numbers better than I could, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, that's helpful. Last question: would you like to talk with a licensed loan officer now, or would you rather set a time when Rowan can join you too?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 5
+  },
+  {
+   "who": "borrower",
+   "say": "Oh, I'd much rather set a time when Rowan can join, since we decide this together. We're both free Thursday or Friday at lunch, between twelve and one. Rowan will be thrilled I'm finally getting this rolling, ha.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thursday or Friday at lunch works. Let me propose Thursday, November 19, at 12:00 pm, with you and Rowan both on the call. Does that work for you both?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 6
+  },
+  {
+   "who": "borrower",
+   "say": "Thursday the nineteenth at noon works great for both of us, that's right inside our lunch hour. Rowan will probably be eating a sandwich at the desk, ha, but yes, let's do it.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Perfect, you're booked for Thursday, November 19, at 12:00 pm, with you and Rowan. A licensed loan officer will call then. Thanks, Reese, and enjoy the rest of your coffee!",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Purchase loan for a townhouse, buying in 1-2 months, combined household income about $90-120k with co-borrower Rowan. Wants both on the call.",
+    "on_line": [],
+    "when": "2026-11-19 12:00",
+    "present": [
+     "Reese",
+     "Rowan"
+    ],
+    "reason": ""
+   },
+   "turn": 7
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 7
+ },
+ "calls": 13,
+ "notional_usd": 0.08391
+}

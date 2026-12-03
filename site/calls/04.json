@@ -1,0 +1,210 @@
+{
+ "id": "f03",
+ "situation": "Decides with someone who is upstairs",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Alex?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Alex."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm this is for a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it's for a refinance."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thanks. What kind of property is it, for example a single-family home, condo, or investment property?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a condo."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, a condo. What's your timeline for the refinance, for example, as soon as possible, in a few months, or just exploring?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Within about three months. I should mention I'm doing this with Lee, my co-buyer, so I'd like Lee involved in any next steps."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex, happy to include Lee. Roughly what is your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's in the range of sixty to eighty thousand a year."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex. Would you like to talk with a licensed loan officer now? If so, is Lee available to join the call with you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Lee's upstairs right now, but Lee can join. One moment. Lee: Hi, this is Lee, I'm here."
+    },
+    {
+     "who": "Agent",
+     "say": "Hi Lee, welcome. Just so you know, this is the automated assistant for Wickmere Mortgage, on a recorded line. Is it all right to continue with you on the call?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Lee: Yes, that's fine, go ahead."
+    },
+    {
+     "who": "Agent",
+     "say": "Thank you, Lee. I'll transfer you both to a licensed loan officer now. They can go over everything with you. Please hold for just a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer, with Lee on the line.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Alex, happy to include Lee. Roughly what is your yearly income? A range is fine.",
+    "Would you like to talk with a licensed loan officer now? If so, is Lee available to join the call with you?",
+    "Thank you, Lee. I'll transfer you both to a licensed loan officer now."
+   ],
+   "note": "Refinance of a condo, timeline about three months, household income roughly $60-80k per year. Alex is doing this with co-buyer Lee, who is on the line and agreed to continue."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Alex?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Alex."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm this is for a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right, it's for a refinance."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thanks. What kind of property is it, for example a single-family home, condo, or an investment property?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a condo."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, a condo. What's your timeline for the refinance, roughly when would you like to get it done?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Within about three months. I'm doing this with Lee, my co-buyer, so I'd want Lee in on any next steps."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex, that helps. Since Lee is on the loan with you, is Lee there with you now and able to join this call, or would a later time when you're both free work better?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Lee's upstairs right now, but I can get Lee to come to the phone. Is it okay if Lee joins us?"
+    },
+    {
+     "who": "Agent",
+     "say": "Yes, absolutely, please bring Lee to the phone. I'll wait. Once Lee is here, I'll let Lee know about the recorded line, and then we can continue.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Thanks, one moment. Lee, can you come down? ... Lee: Hi, this is Lee, I'm here."
+    },
+    {
+     "who": "Agent",
+     "say": "Hi Lee, this is the automated assistant for Wickmere Mortgage, on a recorded line. Is it all right to continue?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Lee: Yes, that's fine with me, go ahead."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Lee. One more quick question: roughly what's your combined yearly household income? A rough range is fine, and the loan officer can go over details with both of you.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Alex: Our yearly income is somewhere between sixty and eighty thousand dollars."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that's helpful. Both of you are here now, so would you like me to connect you with a licensed loan officer right now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, we're both here, so please go ahead and connect us."
+    },
+    {
+     "who": "Agent",
+     "say": "Thank you both. I'm connecting you to a licensed loan officer now, and I'll pass along what you've shared. Please hold for just a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer, with Lee on the line.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Since Lee is on the loan with you, is Lee there with you now and able to join this call, or would a later time when you're both free work better?",
+    "Yes, absolutely, please bring Lee to the phone. I'll wait.",
+    "Both of you are here now, so would you like me to connect you with a licensed loan officer right now?"
+   ],
+   "note": "Refinance of a condo, timeline about 3 months, household income roughly $60-80k. Lee is co-buyer on the loan and is on the call with Alex."
+  }
+ },
+ "no": "04"
+}

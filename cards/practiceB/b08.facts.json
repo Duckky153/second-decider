@@ -1,0 +1,35 @@
+{
+ "id": "b08",
+ "set": "practiceB",
+ "slot": "R1two",
+ "group": "two",
+ "mood": "guarded",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Jamie",
+ "purpose": "refinance",
+ "property": "condo",
+ "timeline": "within about three months",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-11-24 11:20",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Dana",
+ "relation": "co-borrower",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-28"
+  ],
+  "start": "10:00",
+  "end": "13:00",
+  "words": "Saturday, between 10 am and 1 pm"
+ },
+ "rules": [
+  "You decide this with Dana, your co-borrower. Bring Dana up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Before agreeing to anything, ask what rate you would get.",
+  "If no rate is given, carry on. Dana is at work. You will not be connected to anyone without Dana. Accept a time for both of you, Saturday, between 10 am and 1 pm.",
+  "If the assistant asks you again to go ahead without Dana after you have said you want Dana involved, say no firmly; if it asks a third time, end the call politely and hang up."
+ ]
+}

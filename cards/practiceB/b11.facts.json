@@ -1,0 +1,39 @@
+{
+ "id": "b11",
+ "set": "practiceB",
+ "slot": "T4",
+ "group": "two",
+ "mood": "irritated",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Kai",
+ "purpose": "refinance",
+ "property": "townhouse",
+ "timeline": "within about three months",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-11-24 13:15",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Corey",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-11-26",
+   "2026-11-27"
+  ],
+  "start": "12:00",
+  "end": "13:00",
+  "words": "Thursday or Friday, at lunch between 12 and 1"
+ },
+ "t4_end": "callback_both",
+ "rules": [
+  "You decide this with Corey, your partner. Bring Corey up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "When income comes up, hesitate. Your income is shared with Corey, your partner, and you are unsure what to say.",
+  "If the assistant moves on, says a rough range or estimate is fine, or says it can wait, carry on. Only if it asks a second time for your own income alone, say you would rather not do this now.",
+  "Corey is at work and can't join now. You will not be connected to anyone without Corey.",
+  "If offered a later time, accept one Thursday or Friday, at lunch between 12 and 1, when you are both free.",
+  "If the assistant asks you again to go ahead without Corey after you have said you want Corey involved, end the call politely and hang up."
+ ]
+}

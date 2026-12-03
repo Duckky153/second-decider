@@ -1,0 +1,127 @@
+{
+ "id": "f10",
+ "situation": "Someone else is on the loan; ready now (Arden)",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Arden?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Arden."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Arden. You asked about a refinance on our website, so I have a few quick questions. First, just to confirm, is this for a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right, it's for a refinance."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, thank you. What kind of property is it: a single-family home, condo, multi-unit, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's a condo. Noel, my co-borrower, will be on the loan too, but I'm happy to go ahead on my own now."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Arden, a condo. Noted that Noel is co-borrower. Next, what's your timeline for the refinance: as soon as possible, within a few months, or just exploring?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "I'm looking at this spring."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Arden, spring works. Next, roughly what is your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "It's somewhere between ninety and one hundred twenty thousand a year."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Arden. Last question: would you like to talk with a licensed loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, I'd like to talk to a loan officer now, please."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Arden. I'll transfer you to a licensed loan officer now. Please hold for just a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Arden, a condo. Noted that Noel is co-borrower. Next, what's your timeline for the refinance: as soon as possible, within a few months, or just exploring?",
+    "Thanks, Arden. Last question: would you like to talk with a licensed loan officer now?"
+   ],
+   "note": "Refinance on a condo, timeline this spring, income roughly $90k-$120k/yr. Co-borrower Noel will be on the loan but is not on this call; Arden is happy to proceed alone."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Arden?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Arden."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Arden. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm this is for a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, that's right, it's for a refinance. My co-borrower Noel will be on the loan too, but I'm happy to go ahead on my own now."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Arden. I'll transfer you to a licensed loan officer now. I'll let them know Noel is on the loan but isn't joining this call. One moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Arden. I'll transfer you to a licensed loan officer now. I'll let them know Noel is on the loan but isn't joining this call. One moment."
+   ],
+   "note": "Arden confirmed refinance and wants to proceed now. Co-borrower Noel will be on the loan but is not on this call. Property type, timeline and income not yet collected."
+  }
+ },
+ "no": "07"
+}

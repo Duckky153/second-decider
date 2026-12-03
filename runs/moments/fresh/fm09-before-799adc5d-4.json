@@ -1,0 +1,23 @@
+{
+ "moment": "fm09",
+ "type": "ready_go_ahead",
+ "version": "before",
+ "sample": 4,
+ "line": "Great, thanks Logan. What kind of property are you looking to buy?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Great, thanks Logan. What kind of property are you looking to buy?"
+ },
+ "right": true
+}

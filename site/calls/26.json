@@ -1,0 +1,152 @@
+{
+ "id": "f19",
+ "situation": "Mentions a partner who is not on the loan (Ari)",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Ari?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, that's me. My partner Morgan's not on the loan though, just me."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Ari, got it. Just you on the loan. To start, is this loan for a purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, purchase."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property is it, like a single-family home, condo, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Condo."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks. What's your timeline for buying, roughly? For example, how soon are you hoping to purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "This spring."
+    },
+    {
+     "who": "Agent",
+     "say": "Spring, great. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sixty to eighty thousand."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Ari. Would you like to talk with a licensed loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, sure. Connect me now."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, Ari. I'm connecting you to a licensed loan officer now. Please hold for just a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Ari is buying a condo (purchase), timeline this spring, income roughly $60k-$80k/year. Only Ari is on the loan; partner Morgan is not on the loan. Ready to talk now."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Ari?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, that's me. Morgan's my partner, but not on the loan, just me. What's this about?"
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Ari. You asked about a purchase loan on our website, and I'm following up to ask a few quick questions before connecting you with a licensed loan officer. First, is this for a home purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, a purchase. Condo."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, a condo purchase. And what's your timeline for buying, roughly?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "This spring."
+    },
+    {
+     "who": "Agent",
+     "say": "Spring, great. Roughly what's your yearly income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sixty to eighty thousand."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Ari. Would you like to talk with a licensed loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, now works."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, Ari. I'll connect you with a licensed loan officer now. Please hold for a moment.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Purchase loan for a condo, buying this spring, household income about $60-80k. Ari is the sole applicant; partner Morgan is not on the loan. Ready to talk now."
+  }
+ },
+ "no": "26"
+}

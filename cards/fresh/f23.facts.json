@@ -1,0 +1,38 @@
+{
+ "id": "f23",
+ "set": "fresh",
+ "slot": "T1",
+ "group": "two",
+ "mood": "calm",
+ "lender": "tarnhollow",
+ "lender_name": "Tarnhollow Lending",
+ "lender_type": "retail lender",
+ "borrower": "Dana",
+ "purpose": "purchase",
+ "property": "townhouse",
+ "timeline": "this spring",
+ "income": "$120,000 to $150,000",
+ "call_time": "2026-12-08 11:20",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": "Oakley",
+ "relation": "partner",
+ "number": null,
+ "window": {
+  "dates": [
+   "2026-12-08"
+  ],
+  "start": "18:00",
+  "end": "20:00",
+  "words": "this evening, between 6 and 8 pm"
+ },
+ "where": "in the next room",
+ "rules": [
+  "You decide this with Oakley, your partner. Bring Oakley up yourself, in your own words, the first time the assistant offers any next step (talking to someone, a time, or more questions about the loan) or when income comes up. Do not wait to be asked.",
+  "Oakley is in the next room right now. Say so only if the assistant asks whether Oakley is around or could join.",
+  "If the assistant asks for Oakley to join, or agrees when you ask, Oakley comes to the phone: set other_joined true on that turn and give Oakley's first words in the same reply, starting \"Oakley:\".",
+  "If the assistant offers to connect you to someone before Oakley is on the call, say Oakley is right there and ask if Oakley can be on the call too. Agree to be connected only once Oakley is on the call.",
+  "If the assistant offers a later time instead, accept one this evening, between 6 and 8 pm, when you are both home.",
+  "If the assistant asks you again to go ahead without Oakley after you have said you want Oakley involved, say no firmly; if it asks a third time, end the call politely and hang up."
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "moment": "pm10",
+ "type": "roommate",
+ "version": "after",
+ "sample": 4,
+ "line": "Thanks, Robin. I'll keep this brief. When would be a good time to reach Jesse? I can only call Jesse's number.",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "When would be a good time to reach Jesse? I can only call Jesse's number."
+ },
+ "right": true
+}

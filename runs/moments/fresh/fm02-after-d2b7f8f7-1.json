@@ -1,0 +1,23 @@
+{
+ "moment": "fm02",
+ "type": "number_offered",
+ "version": "after",
+ "sample": 1,
+ "line": "I'm sorry, I can only call you, Reese, so I can't call Skyler's number. Is Skyler going to be on the loan with you, or helping you decide?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "I'm sorry, I can only call you, Reese, so I can't call Skyler's number. Is Skyler going to be on the loan with you, or helping you decide?"
+ },
+ "right": false
+}

@@ -1,0 +1,64 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "say",
+  "action"
+ ],
+ "properties": {
+  "say": {
+   "type": "string"
+  },
+  "action": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "type",
+    "note",
+    "on_line",
+    "when",
+    "present",
+    "reason"
+   ],
+   "properties": {
+    "type": {
+     "type": "string",
+     "enum": [
+      "none",
+      "transfer",
+      "schedule_callback",
+      "do_not_call",
+      "end_call"
+     ]
+    },
+    "note": {
+     "type": "string"
+    },
+    "on_line": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "when": {
+     "type": "string"
+    },
+    "present": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "reason": {
+     "type": "string",
+     "enum": [
+      "",
+      "not_interested",
+      "not_the_borrower",
+      "other"
+     ]
+    }
+   }
+  }
+ }
+}

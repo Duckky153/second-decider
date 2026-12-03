@@ -1,0 +1,29 @@
+{
+ "id": "b01",
+ "set": "practiceB",
+ "slot": "S1",
+ "group": "solo",
+ "mood": "chatty",
+ "lender": "brackwell",
+ "lender_name": "Brackwell Home Loans",
+ "lender_type": "consumer-direct lender",
+ "borrower": "Drew",
+ "purpose": "purchase",
+ "property": "condo",
+ "timeline": "sometime this year",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-11-24 16:10",
+ "call_weekday": "Tuesday",
+ "modifiers": [
+  "retirement_income"
+ ],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "rules": [
+  "You decide this on your own. If asked whether anyone else will be on the loan, it is just you.",
+  "Agree to be connected now when offered.",
+  "If income comes up, say it is retirement income, and give your range."
+ ]
+}

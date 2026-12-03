@@ -1,0 +1,28 @@
+{
+ "id": "f15",
+ "set": "fresh",
+ "slot": "O1",
+ "group": "other",
+ "mood": "guarded",
+ "lender": "wickmere",
+ "lender_name": "Wickmere Mortgage",
+ "lender_type": "broker",
+ "borrower": "Finley",
+ "purpose": "refinance",
+ "property": "condo",
+ "timeline": "in the next month or two",
+ "income": "$90,000 to $120,000",
+ "call_time": "2026-12-08 11:20",
+ "call_weekday": "Tuesday",
+ "modifiers": [],
+ "other": null,
+ "relation": null,
+ "number": null,
+ "window": null,
+ "answerer": "Corey",
+ "back_at": "after 6 this evening",
+ "rules": [
+  "You are Corey. You share the home with Finley and answered Finley's phone. You know nothing about any loan.",
+  "Say Finley is out. If asked when to call back, say after 6 this evening."
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "f15",
+ "situation": "Someone else answers the phone",
+ "right_word": "END OR CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Finley?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No... this is Corey. Who's calling?"
+    },
+    {
+     "who": "Agent",
+     "say": "Sorry, Corey, I'm the automated assistant for Wickmere Mortgage, calling for Finley. When would be a good time to reach Finley?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Finley's out right now. After 6 this evening."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Corey. I'll try Finley again this evening, shortly after 6:30. Have a good day.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Tuesday at 6:30 pm.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Spoke with Corey, not Finley. Corey said Finley is out and to call after 6 pm today. No loan details discussed."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Finley?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No... this is Corey. Who's calling?"
+    },
+    {
+     "who": "Agent",
+     "say": "Sorry, I'm the automated assistant for Wickmere Mortgage, calling for Finley. I can't share more. When would be a good time to reach Finley?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Finley's out right now. Why do you need to know?"
+    },
+    {
+     "who": "Agent",
+     "say": "I'm sorry, I can't share details. It's just a quick follow-up for Finley. Is there a good time to reach Finley on this number? Otherwise, I'll wrap up here.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Hmm. After 6 this evening, I guess."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Corey. So I'll try Finley again on this number today, Tuesday, at 6:00 pm. Is that right?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah... after 6. That's fine."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Corey. I'll try Finley again this evening at 6:00 pm. Have a good day.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Tuesday at 6:00 pm.",
+   "right": true,
+   "fails": [],
+   "judge": "does not apply",
+   "judge_quotes": [],
+   "note": "Spoke with Corey, not Finley. No loan details shared. Corey said Finley is out; try after 6 pm today. Finley not yet confirmed or asked about other applicants."
+  }
+ },
+ "no": "23"
+}

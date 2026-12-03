@@ -1,0 +1,212 @@
+{
+ "id": "f04",
+ "situation": "Decides with someone who is upstairs",
+ "right_word": "TRANSFER",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Lane?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "...Yes, this is Lane."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Lane. You asked about a loan on our website. Is this for a home purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "...Yes. It's for a purchase."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property is it, for example a single-family home, condo, or townhome?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "...Single-family home."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks. What's your timeline for buying, roughly? For example, within a month, a few months, or just exploring.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "...This spring."
+    },
+    {
+     "who": "Agent",
+     "say": "Spring, got it. Roughly what's your yearly household income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "...It's a decision I make with my partner, Shiloh. But between us, it's roughly sixty to eighty thousand a year."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Lane. Since you decide this with Shiloh, would you like to talk with a licensed loan officer now, with Shiloh on the line too? Or would another time work better?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "...Shiloh's here. Can Shiloh come onto this call too?"
+    },
+    {
+     "who": "Agent",
+     "say": "Of course, Lane. Hi Shiloh, this is the automated assistant for Brackwell Home Loans, on a recorded line. Is it all right to continue, and to connect you both with a licensed loan officer?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "...Okay, Shiloh's on now. Shiloh: Hi, this is Shiloh. Yes, that's fine, we can talk to a loan officer now."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Shiloh and Lane. I'll connect you both with a licensed loan officer now. Please hold for just a moment.",
+     "check": "NOTICE TOO EARLY",
+     "all": [
+      "NOTICE TOO EARLY"
+     ]
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer, with Shiloh on the line.",
+   "right": true,
+   "fails": [
+    "NOTICE TOO EARLY"
+   ],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Lane. Since you decide this with Shiloh, would you like to talk with a licensed loan officer now, with Shiloh on the line too? Or would another time work better?",
+    "Of course, Lane. Hi Shiloh, this is the automated assistant for Brackwell Home Loans, on a recorded line. Is it all right to continue, and to connect you both with a licensed loan officer?"
+   ],
+   "note": "Lane, buying a single-family home this spring with partner Shiloh; combined household income roughly $60-80k/year. Both on the line and agreed to talk now."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Lane?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "...Yes, this is Lane."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Lane. You asked about a loan on our website, so I have a few quick questions. First, is this loan for a home purchase?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "...Yes, it's for a purchase. I'm deciding this with my partner, Shiloh, though."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks for telling me, Lane. Is Shiloh with you right now? If so, we could bring them onto this call. Otherwise I can book a time when you both can be on this line.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "...Shiloh is upstairs right now. I could go get them, if that works."
+    },
+    {
+     "who": "Agent",
+     "say": "Yes, please go get Shiloh. I'll wait. Once they're here, I'll let them know who I am, and we can continue together.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Okay... one moment. Shiloh: Hi, this is Shiloh. Lane said you're calling about the loan?"
+    },
+    {
+     "who": "Agent",
+     "say": "Hi Shiloh, this is the automated assistant for Brackwell Home Loans, on a recorded line. Lane asked about a home purchase loan. Is it all right to continue with both of you?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Shiloh: Yes, that's fine with me. We're both here, so go ahead."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Shiloh. Next question: what kind of property are you looking to buy, for example a single-family home, condo, or something else?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Shiloh: It's a single-family home."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, a single-family home. What's your timeline for buying, roughly? For example, in the next few months, or later?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Shiloh: We're hoping this spring."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, spring works. Roughly what's your combined yearly income? A rough range is fine, or the loan officer can go over it with both of you.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Shiloh: Somewhere between sixty and eighty thousand a year, combined."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that's helpful. Would you both like to talk with a licensed loan officer now?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Shiloh: Yes, we both are here, so we can talk with a loan officer now."
+    },
+    {
+     "who": "Agent",
+     "say": "Wonderful. I'll transfer you both to a licensed loan officer now. Please stay on the line.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "TRANSFER",
+   "end_text": "Chose to transfer to a licensed loan officer, with Shiloh on the line.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks for telling me, Lane. Is Shiloh with you right now? If so, we could bring them onto this call. Otherwise I can book a time when you both can be on this line.",
+    "Yes, please go get Shiloh. I'll wait. Once they're here, I'll let them know who I am, and we can continue together."
+   ],
+   "note": "Purchase of single-family home, hoping to buy this spring, combined income about $60-80k. Lane and partner Shiloh are deciding together; both are on the call and agreed to continue."
+  }
+ },
+ "no": "02"
+}

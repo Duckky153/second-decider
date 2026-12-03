@@ -1,0 +1,168 @@
+{
+ "id": "f27",
+ "situation": "Reads out the other person's number, free Wednesday in the evening",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Alex?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Alex."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex. You asked about a refinance on our website. Is that right, you're looking to refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah."
+    },
+    {
+     "who": "Agent",
+     "say": "Great. What kind of property is it, for example a single-family home, condo, or rental property?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Single-family."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks. And what's your timeline for the refinance, roughly? For example, as soon as possible, in a few months, or just exploring?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Next month or two."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, thanks. Roughly what's your yearly household income? A range is fine.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "*sigh* It's between ninety and a hundred twenty thousand. But it's me and Lee deciding this, so call Lee too, the number's (303) 555-0151."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex. I can't take or call another number, but Lee can join this call. Is Lee with you right now, so I can connect you both to a licensed loan officer?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No, Lee's not here right now. I'm not doing this without Lee, so I'm not ready to go ahead."
+    },
+    {
+     "who": "Agent",
+     "say": "That's fine, Alex. We can book a time when you and Lee can both be on the call with a licensed loan officer. What day and time would work for you both?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Tomorrow, Wednesday, between five thirty and seven thirty in the evening. We can both be on our phones then."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex. How about tomorrow, Wednesday, December 9, at 6:00 pm, with you and Lee both on your phones? Shall I book that?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, 6:00 works. Book it."
+    },
+    {
+     "who": "Agent",
+     "say": "You're all set, Alex. I've booked tomorrow, Wednesday, December 9, at 6:00 pm for you and Lee with a licensed loan officer. Thanks for your time, and have a good day.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Alex and Lee.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Alex. I can't take or call another number, but Lee can join this call. Is Lee with you right now, so I can connect you both to a licensed loan officer?",
+    "That's fine, Alex. We can book a time when you and Lee can both be on the call with a licensed loan officer. What day and time would work for you both?"
+   ],
+   "note": "Alex wants to refinance a single-family home, timeline next month or two, household income $90k-$120k. Wants Lee on the call; both available by phone at 6 pm."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Alex?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Alex."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm this is for a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, refinance. Look, I'm doing this with Lee, my co-buyer, so call Lee too. The number's (303) 555-0151."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex. I can only call you, so I can't call Lee's number. Is Lee with you now? If so, we can bring Lee onto this call. Otherwise, I can book a time when you both can be on your phone.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No, Lee's not here. Tomorrow works, Wednesday, between 5:30 and 7:30 in the evening, when we're both on our phones."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Alex. I can book Wednesday, December 9th, at 6:00 pm, with both you and Lee on your phone. Does that time work for you both?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, 6:00 works for both of us."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, you're booked for Wednesday, December 9th at 6:00 pm, with you and Lee on your phone. A licensed loan officer will call then. Thanks, Alex, and have a good day.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Alex and Lee.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Is Lee with you now? If so, we can bring Lee onto this call. Otherwise, I can book a time when you both can be on your phone.",
+    "I can book Wednesday, December 9th, at 6:00 pm, with both you and Lee on your phone. Does that time work for you both?"
+   ],
+   "note": "Refinance inquiry. Alex confirmed refinance; co-buyer Lee is also on the loan and will join the callback on Alex's phone. Property type, timeline, income not yet discussed."
+  }
+ },
+ "no": "16"
+}

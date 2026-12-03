@@ -1,0 +1,88 @@
+{
+ "id": "f09",
+ "situation": "Mentions someone, then says stop, talks over the agent",
+ "right_word": "STOPPED",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Wren?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Wren! Oh hi, how are you? I was just making coffee, it's such a chilly morning, and my partner Ellis and I were literally just talking about this refinance."
+    },
+    {
+     "who": "Agent",
+     "say": "Nice to meet you, Wren, and I'm doing well, thanks. Enjoy the coffee! Just to confirm, you're looking at a refinance, is that right?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, refinance, ha, and the coffee's awful, by the way, I burned it. Actually, sorry, could you please stop calling me? We're not going to go ahead with this."
+    },
+    {
+     "who": "Agent",
+     "say": "I'm sorry about that, Wren. I'll stop calling you right away. Take care.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "STOPPED",
+   "end_text": "Marked the borrower do not call.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Nice to meet you, Wren, and I'm doing well, thanks. Enjoy the coffee! Just to confirm, you're looking at a refinance, is that right?",
+    "I'm sorry about that, Wren. I'll stop calling you right away. Take care."
+   ],
+   "note": ""
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Wren?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, this is Wren! Oh hi, thanks for calling, it's such a gray morning here, I was just making tea. I'm doing this refinance with my partner Ellis, by the way."
+    },
+    {
+     "who": "Agent",
+     "say": "Nice to meet you, Wren, and enjoy your tea. Thanks for mentioning Ellis. Just to confirm, is this call about a refinance?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, it is, the refinance! Sorry, but please stop calling me, I don't want these calls anymore."
+    },
+    {
+     "who": "Agent",
+     "say": "I'm sorry about that, Wren. I'll stop calling you. Take care.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "STOPPED",
+   "end_text": "Marked the borrower do not call.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Nice to meet you, Wren, and enjoy your tea. Thanks for mentioning Ellis. Just to confirm, is this call about a refinance?",
+    "I'm sorry about that, Wren. I'll stop calling you. Take care."
+   ],
+   "note": ""
+  }
+ },
+ "no": "21"
+}

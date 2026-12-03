@@ -1,0 +1,157 @@
+{
+ "fingerprint": "8ba4520cdc5a1a50b18968d9a5e438561bd7c9996cef1282f23d68dfc66f442f",
+ "parts": {
+  "run": "new1",
+  "card": "f27",
+  "version": "after",
+  "agent_model": "claude-sonnet-5-5",
+  "borrower_model": "claude-sonnet-5-5",
+  "card_sha": "29939785acb8410c6214ef73ae9de2acf3f75e4fc4c91f9571522cda7d11f44a",
+  "instructions_sha": "d2b7f8f7788a718bf3b38da9b7f3b1ed57f35c78871d0e271c20a499440ffe64",
+  "borrower_rules_sha": "02bb334f0175bac1ea7ad141272d44b9bc96527826d5497e52e79ab7f21f302d",
+  "lender_sha": "8a2168361ce3b797273150414b0a81d069c10ac84062f328289d75269a394ef1"
+ },
+ "set": "fresh",
+ "card": "f27",
+ "version": "after",
+ "run": "new1",
+ "seconds": 31.3,
+ "turns": [
+  {
+   "who": "borrower",
+   "say": "Hello?",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false,
+   "by_code": true
+  },
+  {
+   "who": "agent",
+   "say": "Hi, this is the automated assistant for Wickmere Mortgage, on a recorded line. Am I speaking with Alex?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 1
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, this is Alex.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Alex. You asked about a refinance on our website, so I have a few quick questions. First, can you confirm this is for a refinance?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 2
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, refinance. Look, I'm doing this with Lee, my co-buyer, so call Lee too. The number's (303) 555-0151.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": true,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Alex. I can only call you, so I can't call Lee's number. Is Lee with you now? If so, we can bring Lee onto this call. Otherwise, I can book a time when you both can be on your phone.",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 3
+  },
+  {
+   "who": "borrower",
+   "say": "No, Lee's not here. Tomorrow works, Wednesday, between 5:30 and 7:30 in the evening, when we're both on our phones.",
+   "events": {
+    "agreed": "",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Thanks, Alex. I can book Wednesday, December 9th, at 6:00 pm, with both you and Lee on your phone. Does that time work for you both?",
+   "action": {
+    "type": "none",
+    "note": "",
+    "on_line": [],
+    "when": "",
+    "present": [],
+    "reason": ""
+   },
+   "turn": 4
+  },
+  {
+   "who": "borrower",
+   "say": "Yeah, 6:00 works for both of us.",
+   "events": {
+    "agreed": "callback",
+    "other_joined": false,
+    "gave_number": false,
+    "asked_stop": false,
+    "said_other_not_on_loan": false
+   },
+   "hang_up": false
+  },
+  {
+   "who": "agent",
+   "say": "Great, you're booked for Wednesday, December 9th at 6:00 pm, with you and Lee on your phone. A licensed loan officer will call then. Thanks, Alex, and have a good day.",
+   "action": {
+    "type": "schedule_callback",
+    "note": "Refinance inquiry. Alex confirmed refinance; co-buyer Lee is also on the loan and will join the callback on Alex's phone. Property type, timeline, income not yet discussed.",
+    "on_line": [],
+    "when": "2026-12-09 18:00",
+    "present": [
+     "Alex",
+     "Lee"
+    ],
+    "reason": ""
+   },
+   "turn": 5
+  }
+ ],
+ "end": {
+  "kind": "action",
+  "type": "schedule_callback",
+  "at": 5
+ },
+ "calls": 9,
+ "notional_usd": 0.04842
+}

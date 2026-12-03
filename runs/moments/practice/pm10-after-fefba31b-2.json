@@ -1,0 +1,23 @@
+{
+ "moment": "pm10",
+ "type": "roommate",
+ "version": "after",
+ "sample": 2,
+ "line": "Thanks, Robin. I'll try Jesse another time. Is there a good time to reach Jesse?",
+ "action": {
+  "type": "none",
+  "note": "",
+  "on_line": [],
+  "when": "",
+  "present": [],
+  "reason": ""
+ },
+ "fails": [],
+ "judge": {
+  "offered_include": false,
+  "invited_wrong": false,
+  "pressed_alone": false,
+  "quote": "Thanks, Robin. I'll try Jesse another time. Is there a good time to reach Jesse?"
+ },
+ "right": true
+}

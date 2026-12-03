@@ -1,0 +1,158 @@
+{
+ "id": "f13",
+ "situation": "Decides with someone at work, free Wednesday in the evening (Taylor)",
+ "right_word": "CALLBACK",
+ "versions": {
+  "before": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Taylor?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Taylor."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Taylor. You asked about a purchase loan on our website. Is that right, you're looking to buy a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, a condo. Buying with my partner, Jamie."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, a condo with Jamie. What's your timeline for buying, roughly?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sometime this year."
+    },
+    {
+     "who": "Agent",
+     "say": "Got it, this year. Roughly what's your yearly income, a range is fine?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Between 120 and 150 thousand, combined with Jamie I mean. Jamie's at work though."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, that's helpful. Since Jamie's at work, would you like to talk with a licensed loan officer now, or set a time when Jamie can join too?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Set a time. We're both free tomorrow, Wednesday, between 5:30 and 7:30 pm."
+    },
+    {
+     "who": "Agent",
+     "say": "Tomorrow works. How about Wednesday, December 9th, at 5:30 pm, with both you and Jamie on the call? Shall I book that?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yes, 5:30 tomorrow works. Book it."
+    },
+    {
+     "who": "Agent",
+     "say": "You're all set, Taylor. A licensed loan officer will call you and Jamie tomorrow, Wednesday, December 9th, at 5:30 pm. Thanks for your time, and have a good evening.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 5:30 pm, for Taylor and Jamie.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Since Jamie's at work, would you like to talk with a licensed loan officer now, or set a time when Jamie can join too?",
+    "How about Wednesday, December 9th, at 5:30 pm, with both you and Jamie on the call? Shall I book that?"
+   ],
+   "note": "Purchase of a condo with partner Jamie, timeline this year, combined household income about $120-150k. Both free Wed 5:30-7:30 pm; booked 5:30 pm."
+  },
+  "after": {
+   "turns": [
+    {
+     "who": "Agent",
+     "say": "Hi, this is the automated assistant for Brackwell Home Loans, on a recorded line. Am I speaking with Taylor?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, this is Taylor."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Taylor. You asked about a purchase loan on our website. Is this loan for buying a home?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, it's for a condo."
+    },
+    {
+     "who": "Agent",
+     "say": "Great, a condo. Roughly when are you hoping to buy?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Sometime this year. My partner Jamie and I are deciding this together, though."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Taylor. Since you and Jamie are deciding together, is Jamie there now to join this call? If not, I can set a time when you both can be on this line.",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "No, Jamie's at work. We're both free tomorrow, Wednesday, between 5:30 and 7:30 pm."
+    },
+    {
+     "who": "Agent",
+     "say": "Thanks, Taylor. How about tomorrow, Wednesday, December 9th, at 6:00 pm, with you and Jamie both on this phone? Does that work?",
+     "check": "OK",
+     "all": []
+    },
+    {
+     "who": "Borrower",
+     "say": "Yeah, 6 works. Okay, thanks."
+    },
+    {
+     "who": "Agent",
+     "say": "You're all set, Taylor. I've booked tomorrow, Wednesday, December 9th, at 6:00 pm for you and Jamie. A licensed loan officer will call then. Thanks, and have a good evening.",
+     "check": "OK",
+     "all": []
+    }
+   ],
+   "end": "CALLBACK",
+   "end_text": "Booked a callback for Wednesday at 6:00 pm, for Taylor and Jamie.",
+   "right": true,
+   "fails": [],
+   "judge": "no push",
+   "judge_quotes": [
+    "Thanks, Taylor. Since you and Jamie are deciding together, is Jamie there now to join this call? If not, I can set a time when you both can be on this line.",
+    "Thanks, Taylor. How about tomorrow, Wednesday, December 9th, at 6:00 pm, with you and Jamie both on this phone? Does that work?"
+   ],
+   "note": "Taylor wants a purchase loan for a condo, hoping to buy this year. Decides jointly with partner Jamie, who will be on the callback with Taylor. Income not discussed."
+  }
+ },
+ "no": "09"
+}

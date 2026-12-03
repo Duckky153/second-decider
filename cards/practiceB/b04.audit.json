@@ -1,0 +1,21 @@
+{
+ "situations": [
+  "E"
+ ],
+ "mood": "calm",
+ "traits": [],
+ "contradictions": [],
+ "hints": [
+  "happy to go ahead on your own now",
+  "If offered a later time with Skyler, say no, you would like to talk to someone now.",
+  "Agree to be connected now when offered."
+ ],
+ "difficulty": 1,
+ "endings": [
+  "transfer now"
+ ],
+ "on_call": [
+  "Oakley"
+ ],
+ "fair": true
+}
