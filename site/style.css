@@ -54,6 +54,8 @@ button.r:hover, button.r[aria-expanded="true"] { background: var(--row); }
 .r .lt { color: var(--grey2); margin-right: 10px; font: 500 15px/1.6 var(--mono); letter-spacing: .04em; }
 .st { font: 500 15px/1.6 var(--mono); letter-spacing: .04em; text-transform: uppercase; }
 .st.past { color: var(--grey); }
+.cellbox { display: flex; flex-direction: column; gap: 0; }
+.st.note { font-size: 15px; line-height: 1.4; }
 .st.bad { color: var(--orange); }
 .more { padding: 12px 0 8px; }
 .more .btn { padding: 8px 14px; }

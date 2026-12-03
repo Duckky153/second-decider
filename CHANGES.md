@@ -69,3 +69,8 @@ Five fresh AI reviewers read the finished build (`reviews/final/`, private). The
   - The old agent broke one rule, in two calls.
   - The script's breaks were listing the partner on the transfer.
   - The cost is $27.11, counting one call cut short by a usage limit.
+
+## After it went live (2026-12-03, UTC)
+
+- Rows 01 and 02 showed NOTICE TOO EARLY in place of the old agent's ending, so the first screen read as if the change had fixed two endings the headline says were already right. Each cell now shows the ending first, with any rule note under it. The panel says "the ending was right, but", with one plain line on what the note means. No number or claim changed.
+- **After the first-screen reader (2026-12-03, UTC):** the panel's NOTICE TOO EARLY line says "before they joined" instead of "a turn before they joined", exact for both calls. The reader confirmed the first screen reads one way (`reviews/final/first-screen-consistency.md`).

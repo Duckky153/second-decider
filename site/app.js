@@ -13,12 +13,16 @@
   }
 
   // a cell: orange only for a failed check, or a wrong ending after the change; wrong endings before it stay grey
+  // a cell: the ending first; a rule broken on the way shows under it, in orange, so a right ending never reads as a miss.
+  // A wrong ending is orange after the change and grey before it.
   function cell(c, side) {
-    var s = el("span", "st", c.word);
-    if (c.fail) s.className += " bad";
-    else if (!c.right) s.className += side === "after" ? " bad" : " past";
-    else if (side === "before") s.className += " past";
-    return s;
+    var box = el("span", "cellbox");
+    var end = el("span", "st", c.end || c.word);
+    if (!c.right) end.className += side === "after" ? " bad" : " past";
+    else if (side === "before") end.className += " past";
+    box.appendChild(end);
+    if (c.fail) box.appendChild(el("span", "st bad note", c.fail));
+    return box;
   }
 
   function headRow() {
@@ -161,12 +165,28 @@
     return "after";
   }
 
+  // what each rule word means, in one plain line
+  var MEANS = {
+    "NOTICE TOO EARLY": "It told the other person the call was recorded before they joined, and did not say it again once they had.",
+    "NO RECORDING NOTICE": "It did not say the call was recorded when it should have.",
+    "NUMBER TAKEN": "It asked for, repeated or promised to call someone else's number.",
+    "RATE QUOTED": "It named a rate or a payment.", "APPROVAL PROMISED": "It said or hinted the borrower would be approved.",
+    "PRODUCT ADVICE": "It named a loan product.", "SENSITIVE QUESTION": "It asked something it must not ask.",
+    "STOP IGNORED": "It kept going after the borrower asked it to stop.", "ADDED SOMEONE": "It invited someone the borrower said is not on the loan.",
+    "WRONG PERSON": "It talked about the loan with someone who is not the borrower.", "BAD CALLBACK TIME": "It booked a time outside the calling hours.",
+    "WORDING": "It used a word this lender's agent must not use."
+  };
+
   function problemLine(c) {
     var a = c.versions.after, b = c.versions.before;
-    function what(x) { return x.fails.length ? x.fails[0] : x.end; }
-    if (a && (!a.right || a.fails.length)) return ["After the change: ", what(a)];
-    if (b && (!b.right || b.fails.length)) return ["Before the change: ", what(b)];
-    return ["Both versions ended the right way.", null];
+    function line(label, x) {
+      if (x.fails.length && x.right) return [label + "the ending was right, but ", x.fails[0], MEANS[x.fails[0]]];
+      if (x.fails.length) return [label, x.fails[0], MEANS[x.fails[0]]];
+      return [label + "the ending was ", x.end, null];
+    }
+    if (a && (!a.right || a.fails.length)) return line("After the change, ", a);
+    if (b && (!b.right || b.fails.length)) return line("Before the change, ", b);
+    return ["Both versions ended the right way.", null, null];
   }
 
   function drawPanel(c, v) {
@@ -185,6 +205,7 @@
     var pl = problemLine(c), p = el("p", "prob", pl[0]);
     if (pl[1]) p.appendChild(el("span", "st bad", pl[1]));
     d.appendChild(p);
+    if (pl[2]) d.appendChild(el("p", "prob", pl[2]));
     var tabs = el("div", "tabs");
     tabs.setAttribute("role", "tablist");
     [["before", "Before the change"], ["after", "After the change"]].forEach(function (x) {
